@@ -1596,7 +1596,7 @@ class AMFusion(WavSet):
         elif self.target_bandwidth > 0:
             f_offsets = np.linspace(-self.target_bandwidth/2,
                                 self.target_bandwidth/2, 101)
-            with temp_seed(wav_set_idx):
+            with temp_seed(int(row['index'])):
                 phases = np.random.uniform(0, 2*np.pi, size=len(f_offsets))
             ramp = 0.005
             target_bandwidth = self.target_bandwidth
@@ -1937,7 +1937,7 @@ class AMDetect(WavSet):
         elif self.target_bandwidth > 0:
             f_offsets = np.linspace(-self.target_bandwidth/2,
                                 self.target_bandwidth/2, 101)
-            with temp_seed(wav_set_idx):
+            with temp_seed(int(row['index'])):
                 phases = np.random.uniform(0, 2*np.pi, size=len(f_offsets))
             ramp = 0.005
             target_bandwidth = self.target_bandwidth
@@ -2970,7 +2970,7 @@ class BandpassNoise(WavSet):
         if self.bandwidth > 0:
             Noffsets = int(self.bandwidth * 400 + 1)
             f_offsets = np.linspace(-self.bandwidth/2, self.bandwidth/2, Noffsets)
-            with temp_seed(wav_set_idx):
+            with temp_seed(int(row['index'])):
                 phases = np.random.uniform(0, 2*np.pi, size=len(f_offsets))
         else:
             f_offsets = [0]
