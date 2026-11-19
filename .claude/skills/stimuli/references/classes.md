@@ -77,12 +77,10 @@ dispense_duration, dispense_1_duration, dispense_2_duration, event_name`.
 Example: `01Stream-0-3-1_ferretb2001R-0-3-2-0dB`.
 This must stay in sync with `nems_lbhb.baphy_io.psi_nfb_epoch_name`.
 
-## CategorySet(FgBgSet): runclass CAT
+## CategorySet: runclass CAT (removed)
 
-Ferret vocalization vs. speech categorization (Satya). It is built by `configure_category_stimuli` in
-`wav_set_manifest.enaml` from several `MCWavFileSet`s (`FgSet, BgSet, CatchFgSet, CatchBgSet, OAnoiseSet`).
-`get_stim_list()`/`get_stim_list_no_catch()` at the top of the file choose trials from hard-coded `h:/sounds/Categories/...`
-or `/auto/users/satya/...` paths, using the **global** `np.random`. Trial params include `fg_name`/`bg_name`.
+CAT (ferret vocalization vs. speech categorization) is no longer run, and `CategorySet`, its manifest and its
+preferences were removed in November 2026. To regenerate the stimuli of an old CAT run, use a psilbhb from before then.
 
 ## BigNat: runclass BNT (and the NFC continuous background)
 

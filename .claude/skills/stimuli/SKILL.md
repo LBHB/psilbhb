@@ -27,7 +27,6 @@ plus psiaudio for calibration and resampling.
 | `FgBgSet` | NFB | NFB, NFB-passive, NFC (+ `BigNat` continuous bg) | wav dirs `fg_path`/`bg_path`/`prb_bg_path` |
 | `BigNat` | BNT | BNT; NFC continuous background (`prefix='background_'`) | wav dir `sound_path` |
 | `VowelSet` | BVP / VGN / VOW (by `n_response` 0/1/≥2) | BVP, VGN, VOW | wav dir, matched by name prefix |
-| `CategorySet(FgBgSet)` | CAT | CAT (own `CategorySetManifest`) | several `MCWavFileSet`s |
 | `AMFusion` | AMF | AMF | synthesized AM tones |
 | `AMDetect` | AMD | AMD, AMD-passive | synthesized AM tones |
 | `BinauralTone` | BLT | BLT | synthesized tones |
@@ -61,7 +60,7 @@ WavSet(controller=None, n_response=0, output_cal=None, n_output=2, prefix='', fs
   Pass `wav_set_idx=` to get a stimulus with no trial-sequence side effects. This is how
   nems_db regenerates every distinct stimulus.
 - Subclasses implement `update`, `_trial_waveform` and `_trial_parameters`.
-  `FgBgSet`, `CategorySet`, `AMFusion`, `AMDetect` and `BandpassNoise` override `trial_waveform` directly, so they
+  `FgBgSet`, `AMFusion`, `AMDetect` and `BandpassNoise` override `trial_waveform` directly, so they
   **skip** the base calibration step below and scale levels themselves.
 - `default_parameters` entries with `'type': 'Result'` are display/log-only and are not passed to the constructor.
   Subclasses append `WavSet.default_parameters` (`primary_channel`, `random_seed`, `ramp`, `replace_background`).

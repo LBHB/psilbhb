@@ -5,7 +5,7 @@ LBHB's behavior and physiology paradigms for
 
 The package provides:
 
-* the paradigms (`psilbhb.paradigms.lbhb`): NFB, NFC, NTD, CAT, VOW, AMF, AMD,
+* the paradigms (`psilbhb.paradigms.lbhb`): NFB, NFC, NTD, VOW, AMF, AMD,
   FTC, BNT and the rest;
 * the stimulus generators they use (`psilbhb.stim`);
 * the rigs' IO manifests (`config/psi/io`: weasel, badger, …), plus a
@@ -211,7 +211,7 @@ do, so the paradigms find what they expect:
 * The speakers are calibrated at 120 dB SPL for 1 Vrms, and the microphones
   read the same way. Levels are therefore reported at their nominal values,
   but the sounds play far quieter than on a rig rather than dangerously loud.
-* Paradigms that play the lab's sound libraries (NFB, NFC, NTD, CAT, BNT, …)
+* Paradigms that play the lab's sound libraries (NFB, NFC, NTD, BNT, …)
   need those files. Their saved preferences point to folders on the rigs, so
   copy the sounds and change the paths in the settings to run them locally.
   The paradigms with synthetic stimuli (AMF, AMD, FTC, …) run as they are.
