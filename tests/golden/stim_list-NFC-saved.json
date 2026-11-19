@@ -1,0 +1,39 @@
+{
+ "class": "FgBgSet",
+ "stim_list": {
+  "SA": [
+   0
+  ],
+  "bg_channel": [
+   1
+  ],
+  "bg_index": [
+   0
+  ],
+  "bg_level": [
+   55
+  ],
+  "fg_channel": [
+   0
+  ],
+  "fg_delay": [
+   0.0
+  ],
+  "fg_go": [
+   1
+  ],
+  "fg_index": [
+   0
+  ],
+  "fg_level": [
+   55
+  ],
+  "index": [
+   0
+  ],
+  "migrate_trial": [
+   false
+  ]
+ },
+ "trial_wav_idx": []
+}

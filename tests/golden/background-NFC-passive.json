@@ -1,0 +1,70 @@
+[
+ [
+  "continuous_0",
+  1.0,
+  {
+   "background_current_full_rep": 1,
+   "background_event_name": "seq0005.wav",
+   "background_s1_channel": 0,
+   "background_s1_name": "seq0005.wav",
+   "background_s1idx": 3,
+   "background_s2_channel": 1,
+   "background_s2_name": "x_silence.wav",
+   "background_s2idx": -1,
+   "background_trial_idx": 1,
+   "background_trial_is_repeat": 0,
+   "background_wav_set_idx": 3
+  }
+ ],
+ [
+  "continuous_0",
+  1.0,
+  {
+   "background_current_full_rep": 1,
+   "background_event_name": "seq0007.wav",
+   "background_s1_channel": 0,
+   "background_s1_name": "seq0007.wav",
+   "background_s1idx": 5,
+   "background_s2_channel": 1,
+   "background_s2_name": "x_silence.wav",
+   "background_s2idx": -1,
+   "background_trial_idx": 2,
+   "background_trial_is_repeat": 0,
+   "background_wav_set_idx": 5
+  }
+ ],
+ [
+  "continuous_1",
+  1.0,
+  {
+   "background_current_full_rep": 1,
+   "background_event_name": "seq0005.wav",
+   "background_s1_channel": 0,
+   "background_s1_name": "seq0005.wav",
+   "background_s1idx": 3,
+   "background_s2_channel": 1,
+   "background_s2_name": "x_silence.wav",
+   "background_s2idx": -1,
+   "background_trial_idx": 1,
+   "background_trial_is_repeat": 0,
+   "background_wav_set_idx": 3
+  }
+ ],
+ [
+  "continuous_1",
+  1.0,
+  {
+   "background_current_full_rep": 1,
+   "background_event_name": "seq0007.wav",
+   "background_s1_channel": 0,
+   "background_s1_name": "seq0007.wav",
+   "background_s1idx": 5,
+   "background_s2_channel": 1,
+   "background_s2_name": "x_silence.wav",
+   "background_s2idx": -1,
+   "background_trial_idx": 2,
+   "background_trial_is_repeat": 0,
+   "background_wav_set_idx": 5
+  }
+ ]
+]

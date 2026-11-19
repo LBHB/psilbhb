@@ -1,0 +1,7471 @@
+{
+ "columns": [
+  "catch_set",
+  "correct",
+  "current_full_rep",
+  "duration",
+  "early_np_to_duration",
+  "event_name",
+  "hold_duration",
+  "iti_duration",
+  "keep_lights_on",
+  "level",
+  "manual_control",
+  "mono_pairs",
+  "nogo_attenuation",
+  "non_target_set",
+  "np_duration",
+  "np_start",
+  "post_silence",
+  "pre_silence",
+  "primary_channel",
+  "ramp",
+  "random_seed",
+  "repeat_count",
+  "repeat_incorrect",
+  "repeat_isi",
+  "replace_background",
+  "response",
+  "response_condition",
+  "response_duration",
+  "response_end",
+  "response_side",
+  "response_start",
+  "response_time",
+  "response_ts",
+  "response_window",
+  "s1_channel",
+  "s1_name",
+  "s1idx",
+  "s2_channel",
+  "s2_name",
+  "s2idx",
+  "score",
+  "snr",
+  "sound_path",
+  "stim_cat",
+  "switch_channels",
+  "tar_to_cat_ratio",
+  "target_delay",
+  "target_set",
+  "this_level",
+  "this_name",
+  "to_duration",
+  "training_mode",
+  "trial_idx",
+  "trial_is_repeat",
+  "trial_number",
+  "trial_start",
+  "ts_stim",
+  "ts_stim_1",
+  "ts_stim_2",
+  "water_dispense_1_duration",
+  "water_dispense_2_duration",
+  "wav_set_idx"
+ ],
+ "constant": {
+  "catch_set": [
+   "04_AW_106+07_EE_106"
+  ],
+  "duration": 0.24,
+  "early_np_to_duration": 1.0,
+  "hold_duration": 0.0,
+  "iti_duration": 0.1,
+  "keep_lights_on": false,
+  "level": 60,
+  "manual_control": false,
+  "mono_pairs": false,
+  "nogo_attenuation": 0,
+  "non_target_set": [
+   "10_OO_106",
+   "07_EE_106+01_AE_106"
+  ],
+  "np_duration": 0.25,
+  "post_silence": 0.0,
+  "pre_silence": 0.0,
+  "primary_channel": 0,
+  "ramp": 10,
+  "random_seed": 0,
+  "repeat_count": 2,
+  "repeat_incorrect": 2,
+  "repeat_isi": 0.2,
+  "replace_background": false,
+  "response_duration": 3.0,
+  "response_end": 2,
+  "response_start": 0,
+  "response_window": [
+   0,
+   2
+  ],
+  "s1_channel": 0,
+  "s2_channel": 1,
+  "snr": 10,
+  "sound_path": "<sounds>/vowels",
+  "switch_channels": true,
+  "tar_to_cat_ratio": 2,
+  "target_delay": 0.5,
+  "target_set": [
+   "01_AE_106",
+   "13_EH_106+07_EE_106"
+  ],
+  "this_level": 60,
+  "to_duration": 1.0,
+  "training_mode": false,
+  "water_dispense_1_duration": 1,
+  "water_dispense_2_duration": 1
+ },
+ "trials": [
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     0.05
+    ],
+    [
+     "np_duration_elapsed",
+     0.3
+    ],
+    [
+     "trial_start",
+     0.3
+    ],
+    [
+     "hold_start",
+     0.3
+    ],
+    [
+     "hold_duration_elapsed",
+     0.3
+    ],
+    [
+     "response_start",
+     0.3
+    ],
+    [
+     "np_end",
+     0.35
+    ],
+    [
+     "response_2_start",
+     0.39999999999999997
+    ],
+    [
+     "response_end",
+     0.39999999999999997
+    ],
+    [
+     "trial_end",
+     0.39999999999999997
+    ],
+    [
+     "to_start",
+     0.39999999999999997
+    ],
+    [
+     "to_start",
+     0.39999999999999997
+    ],
+    [
+     "response_2_end",
+     0.44999999999999996
+    ],
+    [
+     "to_start",
+     0.44999999999999996
+    ],
+    [
+     "to_duration_elapsed",
+     1.45
+    ],
+    [
+     "to_end",
+     1.45
+    ],
+    [
+     "iti_start",
+     1.45
+    ],
+    [
+     "iti_duration_elapsed",
+     1.55
+    ],
+    [
+     "iti_end",
+     1.55
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "np_start": 0.05,
+    "response": "spout_2",
+    "response_condition": 1,
+    "response_side": 2,
+    "response_time": 0.09999999999999998,
+    "response_ts": 0.39999999999999997,
+    "s1_name": "13_EH_106.wav:0",
+    "s1idx": 8,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 1,
+    "stim_cat": "T",
+    "this_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "trial_idx": 1,
+    "trial_is_repeat": 0,
+    "trial_number": 1,
+    "trial_start": 0.3,
+    "ts_stim": 0.8,
+    "ts_stim_1": 0.8,
+    "ts_stim_2": 0.8,
+    "wav_set_idx": 1
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     0.8,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 0.8
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 0.8
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     1.6
+    ],
+    [
+     "np_duration_elapsed",
+     1.85
+    ],
+    [
+     "trial_start",
+     1.85
+    ],
+    [
+     "hold_start",
+     1.85
+    ],
+    [
+     "hold_duration_elapsed",
+     1.85
+    ],
+    [
+     "response_start",
+     1.85
+    ],
+    [
+     "np_end",
+     1.9000000000000001
+    ],
+    [
+     "response_1_start",
+     1.9500000000000002
+    ],
+    [
+     "response_end",
+     1.9500000000000002
+    ],
+    [
+     "deliver_reward_1",
+     1.9500000000000002
+    ],
+    [
+     "trial_end",
+     1.9500000000000002
+    ],
+    [
+     "response_1_end",
+     2.0
+    ],
+    [
+     "iti_start",
+     2.0
+    ],
+    [
+     "iti_duration_elapsed",
+     2.1
+    ],
+    [
+     "iti_end",
+     2.1
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "np_start": 1.6,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.10000000000000009,
+    "response_ts": 1.9500000000000002,
+    "s1_name": "13_EH_106.wav:0",
+    "s1idx": 8,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "trial_idx": 2,
+    "trial_is_repeat": 1,
+    "trial_number": 2,
+    "trial_start": 1.85,
+    "ts_stim": 2.35,
+    "ts_stim_1": 2.35,
+    "ts_stim_2": 2.35,
+    "wav_set_idx": 1
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     2.35,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 2.35
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 2.35
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     2.15
+    ],
+    [
+     "np_duration_elapsed",
+     2.4
+    ],
+    [
+     "trial_start",
+     2.4
+    ],
+    [
+     "hold_start",
+     2.4
+    ],
+    [
+     "hold_duration_elapsed",
+     2.4
+    ],
+    [
+     "response_start",
+     2.4
+    ],
+    [
+     "np_end",
+     2.4499999999999997
+    ],
+    [
+     "response_2_start",
+     2.4999999999999996
+    ],
+    [
+     "response_end",
+     2.4999999999999996
+    ],
+    [
+     "deliver_reward_2",
+     2.4999999999999996
+    ],
+    [
+     "trial_end",
+     2.4999999999999996
+    ],
+    [
+     "response_2_end",
+     2.5499999999999994
+    ],
+    [
+     "iti_start",
+     2.5499999999999994
+    ],
+    [
+     "iti_duration_elapsed",
+     2.6499999999999995
+    ],
+    [
+     "iti_end",
+     2.6499999999999995
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "10_OO_106.wav:0++N",
+    "np_start": 2.15,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.09999999999999964,
+    "response_ts": 2.4999999999999996,
+    "s1_name": "10_OO_106.wav:0",
+    "s1idx": 6,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "10_OO_106.wav:0++N",
+    "trial_idx": 3,
+    "trial_is_repeat": 0,
+    "trial_number": 3,
+    "trial_start": 2.4,
+    "ts_stim": 2.9,
+    "ts_stim_1": 2.9,
+    "ts_stim_2": 2.9,
+    "wav_set_idx": 6
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     2.9,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 2.9
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 2.9
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     2.6999999999999993
+    ],
+    [
+     "np_duration_elapsed",
+     2.9499999999999993
+    ],
+    [
+     "trial_start",
+     2.9499999999999993
+    ],
+    [
+     "hold_start",
+     2.9499999999999993
+    ],
+    [
+     "hold_duration_elapsed",
+     2.9499999999999993
+    ],
+    [
+     "response_start",
+     2.9499999999999993
+    ],
+    [
+     "np_end",
+     2.999999999999999
+    ],
+    [
+     "response_duration_elapsed",
+     5.999999999999999
+    ],
+    [
+     "response_end",
+     5.999999999999999
+    ],
+    [
+     "trial_end",
+     5.999999999999999
+    ],
+    [
+     "to_start",
+     5.999999999999999
+    ],
+    [
+     "to_start",
+     5.999999999999999
+    ],
+    [
+     "to_duration_elapsed",
+     6.999999999999999
+    ],
+    [
+     "to_end",
+     6.999999999999999
+    ],
+    [
+     "iti_start",
+     6.999999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     7.099999999999999
+    ],
+    [
+     "iti_end",
+     7.099999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "04_AW_106.wav:0+07_EE_106.wav:1+C",
+    "np_start": 2.6999999999999993,
+    "response": "no_response",
+    "response_condition": -1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "04_AW_106.wav:0",
+    "s1idx": 2,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 0,
+    "stim_cat": "C",
+    "this_name": "04_AW_106.wav:0+07_EE_106.wav:1+C",
+    "trial_idx": 4,
+    "trial_is_repeat": 0,
+    "trial_number": 4,
+    "trial_start": 2.9499999999999993,
+    "ts_stim": 3.4499999999999993,
+    "ts_stim_1": 3.4499999999999993,
+    "ts_stim_2": 3.4499999999999993,
+    "wav_set_idx": 8
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     3.4499999999999993,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 3.4499999999999993
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 3.4499999999999993
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     7.149999999999999
+    ],
+    [
+     "np_end",
+     7.199999999999998
+    ],
+    [
+     "np_start",
+     7.249999999999998
+    ],
+    [
+     "np_duration_elapsed",
+     7.499999999999998
+    ],
+    [
+     "trial_start",
+     7.499999999999998
+    ],
+    [
+     "hold_start",
+     7.499999999999998
+    ],
+    [
+     "hold_duration_elapsed",
+     7.499999999999998
+    ],
+    [
+     "response_start",
+     7.499999999999998
+    ],
+    [
+     "np_end",
+     7.549999999999998
+    ],
+    [
+     "response_duration_elapsed",
+     10.549999999999997
+    ],
+    [
+     "response_end",
+     10.549999999999997
+    ],
+    [
+     "trial_end",
+     10.549999999999997
+    ],
+    [
+     "to_start",
+     10.549999999999997
+    ],
+    [
+     "to_start",
+     10.549999999999997
+    ],
+    [
+     "to_duration_elapsed",
+     11.549999999999997
+    ],
+    [
+     "to_end",
+     11.549999999999997
+    ],
+    [
+     "iti_start",
+     11.549999999999997
+    ],
+    [
+     "iti_duration_elapsed",
+     11.649999999999997
+    ],
+    [
+     "iti_end",
+     11.649999999999997
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "04_AW_106.wav:0+07_EE_106.wav:1+C",
+    "np_start": 7.249999999999998,
+    "response": "no_response",
+    "response_condition": -1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "04_AW_106.wav:0",
+    "s1idx": 2,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 0,
+    "stim_cat": "C",
+    "this_name": "04_AW_106.wav:0+07_EE_106.wav:1+C",
+    "trial_idx": 5,
+    "trial_is_repeat": 1,
+    "trial_number": 5,
+    "trial_start": 7.499999999999998,
+    "ts_stim": 7.999999999999998,
+    "ts_stim_1": 7.999999999999998,
+    "ts_stim_2": 7.999999999999998,
+    "wav_set_idx": 8
+   },
+   "short_poke": true,
+   "sync": [
+    [
+     7.999999999999998,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 7.999999999999998
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 7.999999999999998
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     11.699999999999998
+    ],
+    [
+     "np_duration_elapsed",
+     11.949999999999998
+    ],
+    [
+     "trial_start",
+     11.949999999999998
+    ],
+    [
+     "hold_start",
+     11.949999999999998
+    ],
+    [
+     "hold_duration_elapsed",
+     11.949999999999998
+    ],
+    [
+     "response_start",
+     11.949999999999998
+    ],
+    [
+     "np_end",
+     11.999999999999998
+    ],
+    [
+     "response_duration_elapsed",
+     14.999999999999998
+    ],
+    [
+     "response_end",
+     14.999999999999998
+    ],
+    [
+     "trial_end",
+     14.999999999999998
+    ],
+    [
+     "to_start",
+     14.999999999999998
+    ],
+    [
+     "to_start",
+     14.999999999999998
+    ],
+    [
+     "to_duration_elapsed",
+     15.999999999999998
+    ],
+    [
+     "to_end",
+     15.999999999999998
+    ],
+    [
+     "iti_start",
+     15.999999999999998
+    ],
+    [
+     "iti_duration_elapsed",
+     16.099999999999998
+    ],
+    [
+     "iti_end",
+     16.099999999999998
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "04_AW_106.wav:0+07_EE_106.wav:1+C",
+    "np_start": 11.699999999999998,
+    "response": "no_response",
+    "response_condition": -1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "04_AW_106.wav:0",
+    "s1idx": 2,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 0,
+    "stim_cat": "C",
+    "this_name": "04_AW_106.wav:0+07_EE_106.wav:1+C",
+    "trial_idx": 6,
+    "trial_is_repeat": 1,
+    "trial_number": 6,
+    "trial_start": 11.949999999999998,
+    "ts_stim": 12.449999999999998,
+    "ts_stim_1": 12.449999999999998,
+    "ts_stim_2": 12.449999999999998,
+    "wav_set_idx": 8
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     12.449999999999998,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 12.449999999999998
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 12.449999999999998
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     16.15
+    ],
+    [
+     "np_duration_elapsed",
+     16.4
+    ],
+    [
+     "trial_start",
+     16.4
+    ],
+    [
+     "hold_start",
+     16.4
+    ],
+    [
+     "hold_duration_elapsed",
+     16.4
+    ],
+    [
+     "response_start",
+     16.4
+    ],
+    [
+     "np_end",
+     16.45
+    ],
+    [
+     "response_1_start",
+     16.5
+    ],
+    [
+     "response_end",
+     16.5
+    ],
+    [
+     "deliver_reward_1",
+     16.5
+    ],
+    [
+     "trial_end",
+     16.5
+    ],
+    [
+     "response_1_end",
+     16.55
+    ],
+    [
+     "iti_start",
+     16.55
+    ],
+    [
+     "iti_duration_elapsed",
+     16.650000000000002
+    ],
+    [
+     "iti_end",
+     16.650000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "04_AW_106.wav:0+07_EE_106.wav:1+C",
+    "np_start": 16.15,
+    "response": "spout_1",
+    "response_condition": -1,
+    "response_side": 1,
+    "response_time": 0.10000000000000142,
+    "response_ts": 16.5,
+    "s1_name": "04_AW_106.wav:0",
+    "s1idx": 2,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 2,
+    "stim_cat": "C",
+    "this_name": "04_AW_106.wav:0+07_EE_106.wav:1+C",
+    "trial_idx": 7,
+    "trial_is_repeat": 1,
+    "trial_number": 7,
+    "trial_start": 16.4,
+    "ts_stim": 16.9,
+    "ts_stim_1": 16.9,
+    "ts_stim_2": 16.9,
+    "wav_set_idx": 8
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     16.9,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 16.9
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 16.9
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     16.700000000000003
+    ],
+    [
+     "np_duration_elapsed",
+     16.950000000000003
+    ],
+    [
+     "trial_start",
+     16.950000000000003
+    ],
+    [
+     "hold_start",
+     16.950000000000003
+    ],
+    [
+     "hold_duration_elapsed",
+     16.950000000000003
+    ],
+    [
+     "response_start",
+     16.950000000000003
+    ],
+    [
+     "np_end",
+     17.000000000000004
+    ],
+    [
+     "response_1_start",
+     17.050000000000004
+    ],
+    [
+     "response_end",
+     17.050000000000004
+    ],
+    [
+     "deliver_reward_1",
+     17.050000000000004
+    ],
+    [
+     "trial_end",
+     17.050000000000004
+    ],
+    [
+     "response_1_end",
+     17.100000000000005
+    ],
+    [
+     "iti_start",
+     17.100000000000005
+    ],
+    [
+     "iti_duration_elapsed",
+     17.200000000000006
+    ],
+    [
+     "iti_end",
+     17.200000000000006
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "np_start": 16.700000000000003,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.10000000000000142,
+    "response_ts": 17.050000000000004,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "13_EH_106.wav:1",
+    "s2idx": 8,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "trial_idx": 8,
+    "trial_is_repeat": 0,
+    "trial_number": 8,
+    "trial_start": 16.950000000000003,
+    "ts_stim": 17.450000000000003,
+    "ts_stim_1": 17.450000000000003,
+    "ts_stim_2": 17.450000000000003,
+    "wav_set_idx": 10
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     17.450000000000003,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 17.450000000000003
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 17.450000000000003
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     17.250000000000007
+    ],
+    [
+     "np_duration_elapsed",
+     17.500000000000007
+    ],
+    [
+     "trial_start",
+     17.500000000000007
+    ],
+    [
+     "hold_start",
+     17.500000000000007
+    ],
+    [
+     "hold_duration_elapsed",
+     17.500000000000007
+    ],
+    [
+     "response_start",
+     17.500000000000007
+    ],
+    [
+     "np_end",
+     17.550000000000008
+    ],
+    [
+     "response_2_start",
+     17.60000000000001
+    ],
+    [
+     "response_end",
+     17.60000000000001
+    ],
+    [
+     "deliver_reward_2",
+     17.60000000000001
+    ],
+    [
+     "trial_end",
+     17.60000000000001
+    ],
+    [
+     "response_2_end",
+     17.65000000000001
+    ],
+    [
+     "iti_start",
+     17.65000000000001
+    ],
+    [
+     "iti_duration_elapsed",
+     17.75000000000001
+    ],
+    [
+     "iti_end",
+     17.75000000000001
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "np_start": 17.250000000000007,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.10000000000000142,
+    "response_ts": 17.60000000000001,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "trial_idx": 9,
+    "trial_is_repeat": 0,
+    "trial_number": 9,
+    "trial_start": 17.500000000000007,
+    "ts_stim": 18.000000000000007,
+    "ts_stim_1": 18.000000000000007,
+    "ts_stim_2": 18.000000000000007,
+    "wav_set_idx": 14
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     18.000000000000007,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 18.000000000000007
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 18.000000000000007
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     17.80000000000001
+    ],
+    [
+     "np_duration_elapsed",
+     18.05000000000001
+    ],
+    [
+     "trial_start",
+     18.05000000000001
+    ],
+    [
+     "hold_start",
+     18.05000000000001
+    ],
+    [
+     "hold_duration_elapsed",
+     18.05000000000001
+    ],
+    [
+     "response_start",
+     18.05000000000001
+    ],
+    [
+     "np_end",
+     18.100000000000012
+    ],
+    [
+     "response_2_start",
+     18.150000000000013
+    ],
+    [
+     "response_end",
+     18.150000000000013
+    ],
+    [
+     "deliver_reward_2",
+     18.150000000000013
+    ],
+    [
+     "trial_end",
+     18.150000000000013
+    ],
+    [
+     "response_2_end",
+     18.200000000000014
+    ],
+    [
+     "iti_start",
+     18.200000000000014
+    ],
+    [
+     "iti_duration_elapsed",
+     18.300000000000015
+    ],
+    [
+     "iti_end",
+     18.300000000000015
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "10_OO_106.wav:0++N",
+    "np_start": 17.80000000000001,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.10000000000000142,
+    "response_ts": 18.150000000000013,
+    "s1_name": "10_OO_106.wav:0",
+    "s1idx": 6,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "10_OO_106.wav:0++N",
+    "trial_idx": 10,
+    "trial_is_repeat": 0,
+    "trial_number": 10,
+    "trial_start": 18.05000000000001,
+    "ts_stim": 18.55000000000001,
+    "ts_stim_1": 18.55000000000001,
+    "ts_stim_2": 18.55000000000001,
+    "wav_set_idx": 4
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     18.55000000000001,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 18.55000000000001
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 18.55000000000001
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     18.350000000000016
+    ],
+    [
+     "np_duration_elapsed",
+     18.600000000000016
+    ],
+    [
+     "trial_start",
+     18.600000000000016
+    ],
+    [
+     "hold_start",
+     18.600000000000016
+    ],
+    [
+     "hold_duration_elapsed",
+     18.600000000000016
+    ],
+    [
+     "response_start",
+     18.600000000000016
+    ],
+    [
+     "np_end",
+     18.650000000000016
+    ],
+    [
+     "response_2_start",
+     18.700000000000017
+    ],
+    [
+     "response_end",
+     18.700000000000017
+    ],
+    [
+     "trial_end",
+     18.700000000000017
+    ],
+    [
+     "to_start",
+     18.700000000000017
+    ],
+    [
+     "to_start",
+     18.700000000000017
+    ],
+    [
+     "response_2_end",
+     18.750000000000018
+    ],
+    [
+     "to_start",
+     18.750000000000018
+    ],
+    [
+     "to_duration_elapsed",
+     19.750000000000018
+    ],
+    [
+     "to_end",
+     19.750000000000018
+    ],
+    [
+     "iti_start",
+     19.750000000000018
+    ],
+    [
+     "iti_duration_elapsed",
+     19.85000000000002
+    ],
+    [
+     "iti_end",
+     19.85000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 18.350000000000016,
+    "response": "spout_2",
+    "response_condition": 1,
+    "response_side": 2,
+    "response_time": 0.10000000000000142,
+    "response_ts": 18.700000000000017,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 1,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 11,
+    "trial_is_repeat": 0,
+    "trial_number": 11,
+    "trial_start": 18.600000000000016,
+    "ts_stim": 19.100000000000016,
+    "ts_stim_1": 19.100000000000016,
+    "ts_stim_2": 19.100000000000016,
+    "wav_set_idx": 2
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     19.100000000000016,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 19.100000000000016
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 19.100000000000016
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     19.90000000000002
+    ],
+    [
+     "np_duration_elapsed",
+     20.15000000000002
+    ],
+    [
+     "trial_start",
+     20.15000000000002
+    ],
+    [
+     "hold_start",
+     20.15000000000002
+    ],
+    [
+     "hold_duration_elapsed",
+     20.15000000000002
+    ],
+    [
+     "response_start",
+     20.15000000000002
+    ],
+    [
+     "np_end",
+     20.20000000000002
+    ],
+    [
+     "response_1_start",
+     20.25000000000002
+    ],
+    [
+     "response_end",
+     20.25000000000002
+    ],
+    [
+     "deliver_reward_1",
+     20.25000000000002
+    ],
+    [
+     "trial_end",
+     20.25000000000002
+    ],
+    [
+     "response_1_end",
+     20.300000000000022
+    ],
+    [
+     "iti_start",
+     20.300000000000022
+    ],
+    [
+     "iti_duration_elapsed",
+     20.400000000000023
+    ],
+    [
+     "iti_end",
+     20.400000000000023
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 19.90000000000002,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.10000000000000142,
+    "response_ts": 20.25000000000002,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 12,
+    "trial_is_repeat": 1,
+    "trial_number": 12,
+    "trial_start": 20.15000000000002,
+    "ts_stim": 20.65000000000002,
+    "ts_stim_1": 20.65000000000002,
+    "ts_stim_2": 20.65000000000002,
+    "wav_set_idx": 2
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     20.65000000000002,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 20.65000000000002
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 20.65000000000002
+    }
+   ]
+  },
+  {
+   "action": "repoke",
+   "events": [
+    [
+     "np_start",
+     20.450000000000024
+    ],
+    [
+     "np_duration_elapsed",
+     20.700000000000024
+    ],
+    [
+     "trial_start",
+     20.700000000000024
+    ],
+    [
+     "hold_start",
+     20.700000000000024
+    ],
+    [
+     "hold_duration_elapsed",
+     20.700000000000024
+    ],
+    [
+     "response_start",
+     20.700000000000024
+    ],
+    [
+     "np_end",
+     20.750000000000025
+    ],
+    [
+     "np_start",
+     20.800000000000026
+    ],
+    [
+     "np_end",
+     20.850000000000026
+    ],
+    [
+     "response_duration_elapsed",
+     23.850000000000026
+    ],
+    [
+     "response_end",
+     23.850000000000026
+    ],
+    [
+     "trial_end",
+     23.850000000000026
+    ],
+    [
+     "to_start",
+     23.850000000000026
+    ],
+    [
+     "to_start",
+     23.850000000000026
+    ],
+    [
+     "to_duration_elapsed",
+     24.850000000000026
+    ],
+    [
+     "to_end",
+     24.850000000000026
+    ],
+    [
+     "iti_start",
+     24.850000000000026
+    ],
+    [
+     "iti_duration_elapsed",
+     24.950000000000028
+    ],
+    [
+     "iti_end",
+     24.950000000000028
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "np_start": 20.450000000000024,
+    "response": "no_response",
+    "response_condition": 2,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 0,
+    "stim_cat": "N",
+    "this_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "trial_idx": 13,
+    "trial_is_repeat": 0,
+    "trial_number": 13,
+    "trial_start": 20.700000000000024,
+    "ts_stim": 21.200000000000024,
+    "ts_stim_1": 21.200000000000024,
+    "ts_stim_2": 21.200000000000024,
+    "wav_set_idx": 16
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     21.200000000000024,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 21.200000000000024
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 21.200000000000024
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     25.00000000000003
+    ],
+    [
+     "np_duration_elapsed",
+     25.25000000000003
+    ],
+    [
+     "trial_start",
+     25.25000000000003
+    ],
+    [
+     "hold_start",
+     25.25000000000003
+    ],
+    [
+     "hold_duration_elapsed",
+     25.25000000000003
+    ],
+    [
+     "response_start",
+     25.25000000000003
+    ],
+    [
+     "np_end",
+     25.30000000000003
+    ],
+    [
+     "response_1_start",
+     25.35000000000003
+    ],
+    [
+     "response_end",
+     25.35000000000003
+    ],
+    [
+     "trial_end",
+     25.35000000000003
+    ],
+    [
+     "to_start",
+     25.35000000000003
+    ],
+    [
+     "to_start",
+     25.35000000000003
+    ],
+    [
+     "response_1_end",
+     25.40000000000003
+    ],
+    [
+     "to_start",
+     25.40000000000003
+    ],
+    [
+     "to_duration_elapsed",
+     26.40000000000003
+    ],
+    [
+     "to_end",
+     26.40000000000003
+    ],
+    [
+     "iti_start",
+     26.40000000000003
+    ],
+    [
+     "iti_duration_elapsed",
+     26.500000000000032
+    ],
+    [
+     "iti_end",
+     26.500000000000032
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "np_start": 25.00000000000003,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.10000000000000142,
+    "response_ts": 25.35000000000003,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "trial_idx": 14,
+    "trial_is_repeat": 1,
+    "trial_number": 14,
+    "trial_start": 25.25000000000003,
+    "ts_stim": 25.75000000000003,
+    "ts_stim_1": 25.75000000000003,
+    "ts_stim_2": 25.75000000000003,
+    "wav_set_idx": 16
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     25.75000000000003,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 25.75000000000003
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 25.75000000000003
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     26.550000000000033
+    ],
+    [
+     "np_duration_elapsed",
+     26.800000000000033
+    ],
+    [
+     "trial_start",
+     26.800000000000033
+    ],
+    [
+     "hold_start",
+     26.800000000000033
+    ],
+    [
+     "hold_duration_elapsed",
+     26.800000000000033
+    ],
+    [
+     "response_start",
+     26.800000000000033
+    ],
+    [
+     "np_end",
+     26.850000000000033
+    ],
+    [
+     "response_2_start",
+     26.900000000000034
+    ],
+    [
+     "response_end",
+     26.900000000000034
+    ],
+    [
+     "deliver_reward_2",
+     26.900000000000034
+    ],
+    [
+     "trial_end",
+     26.900000000000034
+    ],
+    [
+     "response_2_end",
+     26.950000000000035
+    ],
+    [
+     "iti_start",
+     26.950000000000035
+    ],
+    [
+     "iti_duration_elapsed",
+     27.050000000000036
+    ],
+    [
+     "iti_end",
+     27.050000000000036
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "np_start": 26.550000000000033,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.10000000000000142,
+    "response_ts": 26.900000000000034,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "trial_idx": 15,
+    "trial_is_repeat": 1,
+    "trial_number": 15,
+    "trial_start": 26.800000000000033,
+    "ts_stim": 27.300000000000033,
+    "ts_stim_1": 27.300000000000033,
+    "ts_stim_2": 27.300000000000033,
+    "wav_set_idx": 16
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     27.300000000000033,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 27.300000000000033
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 27.300000000000033
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     27.100000000000037
+    ],
+    [
+     "np_duration_elapsed",
+     27.350000000000037
+    ],
+    [
+     "trial_start",
+     27.350000000000037
+    ],
+    [
+     "hold_start",
+     27.350000000000037
+    ],
+    [
+     "hold_duration_elapsed",
+     27.350000000000037
+    ],
+    [
+     "response_start",
+     27.350000000000037
+    ],
+    [
+     "np_end",
+     27.400000000000038
+    ],
+    [
+     "response_duration_elapsed",
+     30.400000000000038
+    ],
+    [
+     "response_end",
+     30.400000000000038
+    ],
+    [
+     "trial_end",
+     30.400000000000038
+    ],
+    [
+     "to_start",
+     30.400000000000038
+    ],
+    [
+     "to_start",
+     30.400000000000038
+    ],
+    [
+     "to_duration_elapsed",
+     31.400000000000038
+    ],
+    [
+     "to_end",
+     31.400000000000038
+    ],
+    [
+     "iti_start",
+     31.400000000000038
+    ],
+    [
+     "iti_duration_elapsed",
+     31.50000000000004
+    ],
+    [
+     "iti_end",
+     31.50000000000004
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+04_AW_106.wav:1+C",
+    "np_start": 27.100000000000037,
+    "response": "no_response",
+    "response_condition": -1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "04_AW_106.wav:1",
+    "s2idx": 2,
+    "score": 0,
+    "stim_cat": "C",
+    "this_name": "07_EE_106.wav:0+04_AW_106.wav:1+C",
+    "trial_idx": 16,
+    "trial_is_repeat": 0,
+    "trial_number": 16,
+    "trial_start": 27.350000000000037,
+    "ts_stim": 27.850000000000037,
+    "ts_stim_1": 27.850000000000037,
+    "ts_stim_2": 27.850000000000037,
+    "wav_set_idx": 17
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     27.850000000000037,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 27.850000000000037
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 27.850000000000037
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     31.55000000000004
+    ],
+    [
+     "np_duration_elapsed",
+     31.80000000000004
+    ],
+    [
+     "trial_start",
+     31.80000000000004
+    ],
+    [
+     "hold_start",
+     31.80000000000004
+    ],
+    [
+     "hold_duration_elapsed",
+     31.80000000000004
+    ],
+    [
+     "response_start",
+     31.80000000000004
+    ],
+    [
+     "np_end",
+     31.85000000000004
+    ],
+    [
+     "response_duration_elapsed",
+     34.85000000000004
+    ],
+    [
+     "response_end",
+     34.85000000000004
+    ],
+    [
+     "trial_end",
+     34.85000000000004
+    ],
+    [
+     "to_start",
+     34.85000000000004
+    ],
+    [
+     "to_start",
+     34.85000000000004
+    ],
+    [
+     "to_duration_elapsed",
+     35.85000000000004
+    ],
+    [
+     "to_end",
+     35.85000000000004
+    ],
+    [
+     "iti_start",
+     35.85000000000004
+    ],
+    [
+     "iti_duration_elapsed",
+     35.95000000000004
+    ],
+    [
+     "iti_end",
+     35.95000000000004
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+04_AW_106.wav:1+C",
+    "np_start": 31.55000000000004,
+    "response": "no_response",
+    "response_condition": -1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "04_AW_106.wav:1",
+    "s2idx": 2,
+    "score": 0,
+    "stim_cat": "C",
+    "this_name": "07_EE_106.wav:0+04_AW_106.wav:1+C",
+    "trial_idx": 17,
+    "trial_is_repeat": 1,
+    "trial_number": 17,
+    "trial_start": 31.80000000000004,
+    "ts_stim": 32.30000000000004,
+    "ts_stim_1": 32.30000000000004,
+    "ts_stim_2": 32.30000000000004,
+    "wav_set_idx": 17
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     32.30000000000004,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 32.30000000000004
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 32.30000000000004
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     36.000000000000036
+    ],
+    [
+     "np_duration_elapsed",
+     36.250000000000036
+    ],
+    [
+     "trial_start",
+     36.250000000000036
+    ],
+    [
+     "hold_start",
+     36.250000000000036
+    ],
+    [
+     "hold_duration_elapsed",
+     36.250000000000036
+    ],
+    [
+     "response_start",
+     36.250000000000036
+    ],
+    [
+     "np_end",
+     36.30000000000003
+    ],
+    [
+     "response_duration_elapsed",
+     39.30000000000003
+    ],
+    [
+     "response_end",
+     39.30000000000003
+    ],
+    [
+     "trial_end",
+     39.30000000000003
+    ],
+    [
+     "to_start",
+     39.30000000000003
+    ],
+    [
+     "to_start",
+     39.30000000000003
+    ],
+    [
+     "to_duration_elapsed",
+     40.30000000000003
+    ],
+    [
+     "to_end",
+     40.30000000000003
+    ],
+    [
+     "iti_start",
+     40.30000000000003
+    ],
+    [
+     "iti_duration_elapsed",
+     40.400000000000034
+    ],
+    [
+     "iti_end",
+     40.400000000000034
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+04_AW_106.wav:1+C",
+    "np_start": 36.000000000000036,
+    "response": "no_response",
+    "response_condition": -1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "04_AW_106.wav:1",
+    "s2idx": 2,
+    "score": 0,
+    "stim_cat": "C",
+    "this_name": "07_EE_106.wav:0+04_AW_106.wav:1+C",
+    "trial_idx": 18,
+    "trial_is_repeat": 1,
+    "trial_number": 18,
+    "trial_start": 36.250000000000036,
+    "ts_stim": 36.750000000000036,
+    "ts_stim_1": 36.750000000000036,
+    "ts_stim_2": 36.750000000000036,
+    "wav_set_idx": 17
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     36.750000000000036,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 36.750000000000036
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 36.750000000000036
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     40.45000000000003
+    ],
+    [
+     "np_duration_elapsed",
+     40.70000000000003
+    ],
+    [
+     "trial_start",
+     40.70000000000003
+    ],
+    [
+     "hold_start",
+     40.70000000000003
+    ],
+    [
+     "hold_duration_elapsed",
+     40.70000000000003
+    ],
+    [
+     "response_start",
+     40.70000000000003
+    ],
+    [
+     "np_end",
+     40.75000000000003
+    ],
+    [
+     "response_1_start",
+     40.800000000000026
+    ],
+    [
+     "response_end",
+     40.800000000000026
+    ],
+    [
+     "deliver_reward_1",
+     40.800000000000026
+    ],
+    [
+     "trial_end",
+     40.800000000000026
+    ],
+    [
+     "response_1_end",
+     40.85000000000002
+    ],
+    [
+     "iti_start",
+     40.85000000000002
+    ],
+    [
+     "iti_duration_elapsed",
+     40.950000000000024
+    ],
+    [
+     "iti_end",
+     40.950000000000024
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+04_AW_106.wav:1+C",
+    "np_start": 40.45000000000003,
+    "response": "spout_1",
+    "response_condition": -1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 40.800000000000026,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "04_AW_106.wav:1",
+    "s2idx": 2,
+    "score": 2,
+    "stim_cat": "C",
+    "this_name": "07_EE_106.wav:0+04_AW_106.wav:1+C",
+    "trial_idx": 19,
+    "trial_is_repeat": 1,
+    "trial_number": 19,
+    "trial_start": 40.70000000000003,
+    "ts_stim": 41.20000000000003,
+    "ts_stim_1": 41.20000000000003,
+    "ts_stim_2": 41.20000000000003,
+    "wav_set_idx": 17
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     41.20000000000003,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 41.20000000000003
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 41.20000000000003
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     41.00000000000002
+    ],
+    [
+     "np_end",
+     41.05000000000002
+    ],
+    [
+     "np_start",
+     41.100000000000016
+    ],
+    [
+     "np_duration_elapsed",
+     41.350000000000016
+    ],
+    [
+     "trial_start",
+     41.350000000000016
+    ],
+    [
+     "hold_start",
+     41.350000000000016
+    ],
+    [
+     "hold_duration_elapsed",
+     41.350000000000016
+    ],
+    [
+     "response_start",
+     41.350000000000016
+    ],
+    [
+     "np_end",
+     41.40000000000001
+    ],
+    [
+     "response_1_start",
+     41.45000000000001
+    ],
+    [
+     "response_end",
+     41.45000000000001
+    ],
+    [
+     "deliver_reward_1",
+     41.45000000000001
+    ],
+    [
+     "trial_end",
+     41.45000000000001
+    ],
+    [
+     "response_1_end",
+     41.50000000000001
+    ],
+    [
+     "iti_start",
+     41.50000000000001
+    ],
+    [
+     "iti_duration_elapsed",
+     41.60000000000001
+    ],
+    [
+     "iti_end",
+     41.60000000000001
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "+01_AE_106.wav:1+T",
+    "np_start": 41.100000000000016,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 41.45000000000001,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "+01_AE_106.wav:1+T",
+    "trial_idx": 20,
+    "trial_is_repeat": 0,
+    "trial_number": 20,
+    "trial_start": 41.350000000000016,
+    "ts_stim": 41.850000000000016,
+    "ts_stim_1": 41.850000000000016,
+    "ts_stim_2": 41.850000000000016,
+    "wav_set_idx": 9
+   },
+   "short_poke": true,
+   "sync": [
+    [
+     41.850000000000016,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 41.850000000000016
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 41.850000000000016
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     41.650000000000006
+    ],
+    [
+     "np_duration_elapsed",
+     41.900000000000006
+    ],
+    [
+     "trial_start",
+     41.900000000000006
+    ],
+    [
+     "hold_start",
+     41.900000000000006
+    ],
+    [
+     "hold_duration_elapsed",
+     41.900000000000006
+    ],
+    [
+     "response_start",
+     41.900000000000006
+    ],
+    [
+     "np_end",
+     41.95
+    ],
+    [
+     "response_1_start",
+     42.0
+    ],
+    [
+     "response_end",
+     42.0
+    ],
+    [
+     "trial_end",
+     42.0
+    ],
+    [
+     "to_start",
+     42.0
+    ],
+    [
+     "to_start",
+     42.0
+    ],
+    [
+     "response_1_end",
+     42.05
+    ],
+    [
+     "to_start",
+     42.05
+    ],
+    [
+     "to_duration_elapsed",
+     43.05
+    ],
+    [
+     "to_end",
+     43.05
+    ],
+    [
+     "iti_start",
+     43.05
+    ],
+    [
+     "iti_duration_elapsed",
+     43.15
+    ],
+    [
+     "iti_end",
+     43.15
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "np_start": 41.650000000000006,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 42.0,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "trial_idx": 21,
+    "trial_is_repeat": 0,
+    "trial_number": 21,
+    "trial_start": 41.900000000000006,
+    "ts_stim": 42.400000000000006,
+    "ts_stim_1": 42.400000000000006,
+    "ts_stim_2": 42.400000000000006,
+    "wav_set_idx": 7
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     42.400000000000006,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 42.400000000000006
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 42.400000000000006
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     43.199999999999996
+    ],
+    [
+     "np_duration_elapsed",
+     43.449999999999996
+    ],
+    [
+     "trial_start",
+     43.449999999999996
+    ],
+    [
+     "hold_start",
+     43.449999999999996
+    ],
+    [
+     "hold_duration_elapsed",
+     43.449999999999996
+    ],
+    [
+     "response_start",
+     43.449999999999996
+    ],
+    [
+     "np_end",
+     43.49999999999999
+    ],
+    [
+     "response_1_start",
+     43.54999999999999
+    ],
+    [
+     "response_end",
+     43.54999999999999
+    ],
+    [
+     "trial_end",
+     43.54999999999999
+    ],
+    [
+     "to_start",
+     43.54999999999999
+    ],
+    [
+     "to_start",
+     43.54999999999999
+    ],
+    [
+     "response_1_end",
+     43.59999999999999
+    ],
+    [
+     "to_start",
+     43.59999999999999
+    ],
+    [
+     "to_duration_elapsed",
+     44.59999999999999
+    ],
+    [
+     "to_end",
+     44.59999999999999
+    ],
+    [
+     "iti_start",
+     44.59999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     44.69999999999999
+    ],
+    [
+     "iti_end",
+     44.69999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "np_start": 43.199999999999996,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 43.54999999999999,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "trial_idx": 22,
+    "trial_is_repeat": 1,
+    "trial_number": 22,
+    "trial_start": 43.449999999999996,
+    "ts_stim": 43.949999999999996,
+    "ts_stim_1": 43.949999999999996,
+    "ts_stim_2": 43.949999999999996,
+    "wav_set_idx": 7
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     43.949999999999996,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 43.949999999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 43.949999999999996
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     44.749999999999986
+    ],
+    [
+     "np_duration_elapsed",
+     44.999999999999986
+    ],
+    [
+     "trial_start",
+     44.999999999999986
+    ],
+    [
+     "hold_start",
+     44.999999999999986
+    ],
+    [
+     "hold_duration_elapsed",
+     44.999999999999986
+    ],
+    [
+     "response_start",
+     44.999999999999986
+    ],
+    [
+     "np_end",
+     45.04999999999998
+    ],
+    [
+     "response_duration_elapsed",
+     48.04999999999998
+    ],
+    [
+     "response_end",
+     48.04999999999998
+    ],
+    [
+     "trial_end",
+     48.04999999999998
+    ],
+    [
+     "to_start",
+     48.04999999999998
+    ],
+    [
+     "to_start",
+     48.04999999999998
+    ],
+    [
+     "to_duration_elapsed",
+     49.04999999999998
+    ],
+    [
+     "to_end",
+     49.04999999999998
+    ],
+    [
+     "iti_start",
+     49.04999999999998
+    ],
+    [
+     "iti_duration_elapsed",
+     49.149999999999984
+    ],
+    [
+     "iti_end",
+     49.149999999999984
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "np_start": 44.749999999999986,
+    "response": "no_response",
+    "response_condition": 2,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 0,
+    "stim_cat": "N",
+    "this_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "trial_idx": 23,
+    "trial_is_repeat": 1,
+    "trial_number": 23,
+    "trial_start": 44.999999999999986,
+    "ts_stim": 45.499999999999986,
+    "ts_stim_1": 45.499999999999986,
+    "ts_stim_2": 45.499999999999986,
+    "wav_set_idx": 7
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     45.499999999999986,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 45.499999999999986
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 45.499999999999986
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     49.19999999999998
+    ],
+    [
+     "np_duration_elapsed",
+     49.44999999999998
+    ],
+    [
+     "trial_start",
+     49.44999999999998
+    ],
+    [
+     "hold_start",
+     49.44999999999998
+    ],
+    [
+     "hold_duration_elapsed",
+     49.44999999999998
+    ],
+    [
+     "response_start",
+     49.44999999999998
+    ],
+    [
+     "np_end",
+     49.49999999999998
+    ],
+    [
+     "response_1_start",
+     49.549999999999976
+    ],
+    [
+     "response_end",
+     49.549999999999976
+    ],
+    [
+     "trial_end",
+     49.549999999999976
+    ],
+    [
+     "to_start",
+     49.549999999999976
+    ],
+    [
+     "to_start",
+     49.549999999999976
+    ],
+    [
+     "response_1_end",
+     49.59999999999997
+    ],
+    [
+     "to_start",
+     49.59999999999997
+    ],
+    [
+     "to_duration_elapsed",
+     50.59999999999997
+    ],
+    [
+     "to_end",
+     50.59999999999997
+    ],
+    [
+     "iti_start",
+     50.59999999999997
+    ],
+    [
+     "iti_duration_elapsed",
+     50.699999999999974
+    ],
+    [
+     "iti_end",
+     50.699999999999974
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "np_start": 49.19999999999998,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 49.549999999999976,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "trial_idx": 24,
+    "trial_is_repeat": 1,
+    "trial_number": 24,
+    "trial_start": 49.44999999999998,
+    "ts_stim": 49.94999999999998,
+    "ts_stim_1": 49.94999999999998,
+    "ts_stim_2": 49.94999999999998,
+    "wav_set_idx": 7
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     49.94999999999998,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 49.94999999999998
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 49.94999999999998
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     50.74999999999997
+    ],
+    [
+     "np_duration_elapsed",
+     50.99999999999997
+    ],
+    [
+     "trial_start",
+     50.99999999999997
+    ],
+    [
+     "hold_start",
+     50.99999999999997
+    ],
+    [
+     "hold_duration_elapsed",
+     50.99999999999997
+    ],
+    [
+     "response_start",
+     50.99999999999997
+    ],
+    [
+     "np_end",
+     51.04999999999997
+    ],
+    [
+     "response_2_start",
+     51.099999999999966
+    ],
+    [
+     "response_end",
+     51.099999999999966
+    ],
+    [
+     "deliver_reward_2",
+     51.099999999999966
+    ],
+    [
+     "trial_end",
+     51.099999999999966
+    ],
+    [
+     "response_2_end",
+     51.14999999999996
+    ],
+    [
+     "iti_start",
+     51.14999999999996
+    ],
+    [
+     "iti_duration_elapsed",
+     51.249999999999964
+    ],
+    [
+     "iti_end",
+     51.249999999999964
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "np_start": 50.74999999999997,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 51.099999999999966,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "trial_idx": 25,
+    "trial_is_repeat": 1,
+    "trial_number": 25,
+    "trial_start": 50.99999999999997,
+    "ts_stim": 51.49999999999997,
+    "ts_stim_1": 51.49999999999997,
+    "ts_stim_2": 51.49999999999997,
+    "wav_set_idx": 7
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     51.49999999999997,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 51.49999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 51.49999999999997
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     51.29999999999996
+    ],
+    [
+     "np_duration_elapsed",
+     51.54999999999996
+    ],
+    [
+     "trial_start",
+     51.54999999999996
+    ],
+    [
+     "hold_start",
+     51.54999999999996
+    ],
+    [
+     "hold_duration_elapsed",
+     51.54999999999996
+    ],
+    [
+     "response_start",
+     51.54999999999996
+    ],
+    [
+     "np_end",
+     51.59999999999996
+    ],
+    [
+     "response_1_start",
+     51.649999999999956
+    ],
+    [
+     "response_end",
+     51.649999999999956
+    ],
+    [
+     "trial_end",
+     51.649999999999956
+    ],
+    [
+     "to_start",
+     51.649999999999956
+    ],
+    [
+     "to_start",
+     51.649999999999956
+    ],
+    [
+     "response_1_end",
+     51.69999999999995
+    ],
+    [
+     "to_start",
+     51.69999999999995
+    ],
+    [
+     "to_duration_elapsed",
+     52.69999999999995
+    ],
+    [
+     "to_end",
+     52.69999999999995
+    ],
+    [
+     "iti_start",
+     52.69999999999995
+    ],
+    [
+     "iti_duration_elapsed",
+     52.799999999999955
+    ],
+    [
+     "iti_end",
+     52.799999999999955
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 51.29999999999996,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 51.649999999999956,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 26,
+    "trial_is_repeat": 0,
+    "trial_number": 26,
+    "trial_start": 51.54999999999996,
+    "ts_stim": 52.04999999999996,
+    "ts_stim_1": 52.04999999999996,
+    "ts_stim_2": 52.04999999999996,
+    "wav_set_idx": 13
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     52.04999999999996,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 52.04999999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 52.04999999999996
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     52.84999999999995
+    ],
+    [
+     "np_duration_elapsed",
+     53.09999999999995
+    ],
+    [
+     "trial_start",
+     53.09999999999995
+    ],
+    [
+     "hold_start",
+     53.09999999999995
+    ],
+    [
+     "hold_duration_elapsed",
+     53.09999999999995
+    ],
+    [
+     "response_start",
+     53.09999999999995
+    ],
+    [
+     "np_end",
+     53.14999999999995
+    ],
+    [
+     "response_2_start",
+     53.199999999999946
+    ],
+    [
+     "response_end",
+     53.199999999999946
+    ],
+    [
+     "deliver_reward_2",
+     53.199999999999946
+    ],
+    [
+     "trial_end",
+     53.199999999999946
+    ],
+    [
+     "response_2_end",
+     53.24999999999994
+    ],
+    [
+     "iti_start",
+     53.24999999999994
+    ],
+    [
+     "iti_duration_elapsed",
+     53.349999999999945
+    ],
+    [
+     "iti_end",
+     53.349999999999945
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 52.84999999999995,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 53.199999999999946,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 27,
+    "trial_is_repeat": 1,
+    "trial_number": 27,
+    "trial_start": 53.09999999999995,
+    "ts_stim": 53.59999999999995,
+    "ts_stim_1": 53.59999999999995,
+    "ts_stim_2": 53.59999999999995,
+    "wav_set_idx": 13
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     53.59999999999995,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 53.59999999999995
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 53.59999999999995
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     53.39999999999994
+    ],
+    [
+     "np_end",
+     53.44999999999994
+    ],
+    [
+     "np_start",
+     53.499999999999936
+    ],
+    [
+     "np_duration_elapsed",
+     53.749999999999936
+    ],
+    [
+     "trial_start",
+     53.749999999999936
+    ],
+    [
+     "hold_start",
+     53.749999999999936
+    ],
+    [
+     "hold_duration_elapsed",
+     53.749999999999936
+    ],
+    [
+     "response_start",
+     53.749999999999936
+    ],
+    [
+     "np_end",
+     53.79999999999993
+    ],
+    [
+     "response_1_start",
+     53.84999999999993
+    ],
+    [
+     "response_end",
+     53.84999999999993
+    ],
+    [
+     "deliver_reward_1",
+     53.84999999999993
+    ],
+    [
+     "trial_end",
+     53.84999999999993
+    ],
+    [
+     "response_1_end",
+     53.89999999999993
+    ],
+    [
+     "iti_start",
+     53.89999999999993
+    ],
+    [
+     "iti_duration_elapsed",
+     53.99999999999993
+    ],
+    [
+     "iti_end",
+     53.99999999999993
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "+01_AE_106.wav:1+T",
+    "np_start": 53.499999999999936,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 53.84999999999993,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "+01_AE_106.wav:1+T",
+    "trial_idx": 28,
+    "trial_is_repeat": 0,
+    "trial_number": 28,
+    "trial_start": 53.749999999999936,
+    "ts_stim": 54.249999999999936,
+    "ts_stim_1": 54.249999999999936,
+    "ts_stim_2": 54.249999999999936,
+    "wav_set_idx": 11
+   },
+   "short_poke": true,
+   "sync": [
+    [
+     54.249999999999936,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 54.249999999999936
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 54.249999999999936
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     54.049999999999926
+    ],
+    [
+     "np_duration_elapsed",
+     54.299999999999926
+    ],
+    [
+     "trial_start",
+     54.299999999999926
+    ],
+    [
+     "hold_start",
+     54.299999999999926
+    ],
+    [
+     "hold_duration_elapsed",
+     54.299999999999926
+    ],
+    [
+     "response_start",
+     54.299999999999926
+    ],
+    [
+     "np_end",
+     54.34999999999992
+    ],
+    [
+     "response_duration_elapsed",
+     57.34999999999992
+    ],
+    [
+     "response_end",
+     57.34999999999992
+    ],
+    [
+     "trial_end",
+     57.34999999999992
+    ],
+    [
+     "to_start",
+     57.34999999999992
+    ],
+    [
+     "to_start",
+     57.34999999999992
+    ],
+    [
+     "to_duration_elapsed",
+     58.34999999999992
+    ],
+    [
+     "to_end",
+     58.34999999999992
+    ],
+    [
+     "iti_start",
+     58.34999999999992
+    ],
+    [
+     "iti_duration_elapsed",
+     58.449999999999925
+    ],
+    [
+     "iti_end",
+     58.449999999999925
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "np_start": 54.049999999999926,
+    "response": "no_response",
+    "response_condition": 1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "13_EH_106.wav:0",
+    "s1idx": 8,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 0,
+    "stim_cat": "T",
+    "this_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "trial_idx": 29,
+    "trial_is_repeat": 0,
+    "trial_number": 29,
+    "trial_start": 54.299999999999926,
+    "ts_stim": 54.799999999999926,
+    "ts_stim_1": 54.799999999999926,
+    "ts_stim_2": 54.799999999999926,
+    "wav_set_idx": 3
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     54.799999999999926,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 54.799999999999926
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 54.799999999999926
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     58.49999999999992
+    ],
+    [
+     "np_duration_elapsed",
+     58.74999999999992
+    ],
+    [
+     "trial_start",
+     58.74999999999992
+    ],
+    [
+     "hold_start",
+     58.74999999999992
+    ],
+    [
+     "hold_duration_elapsed",
+     58.74999999999992
+    ],
+    [
+     "response_start",
+     58.74999999999992
+    ],
+    [
+     "np_end",
+     58.79999999999992
+    ],
+    [
+     "response_duration_elapsed",
+     61.79999999999992
+    ],
+    [
+     "response_end",
+     61.79999999999992
+    ],
+    [
+     "trial_end",
+     61.79999999999992
+    ],
+    [
+     "to_start",
+     61.79999999999992
+    ],
+    [
+     "to_start",
+     61.79999999999992
+    ],
+    [
+     "to_duration_elapsed",
+     62.79999999999992
+    ],
+    [
+     "to_end",
+     62.79999999999992
+    ],
+    [
+     "iti_start",
+     62.79999999999992
+    ],
+    [
+     "iti_duration_elapsed",
+     62.89999999999992
+    ],
+    [
+     "iti_end",
+     62.89999999999992
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "np_start": 58.49999999999992,
+    "response": "no_response",
+    "response_condition": 1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "13_EH_106.wav:0",
+    "s1idx": 8,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 0,
+    "stim_cat": "T",
+    "this_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "trial_idx": 30,
+    "trial_is_repeat": 1,
+    "trial_number": 30,
+    "trial_start": 58.74999999999992,
+    "ts_stim": 59.24999999999992,
+    "ts_stim_1": 59.24999999999992,
+    "ts_stim_2": 59.24999999999992,
+    "wav_set_idx": 3
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     59.24999999999992,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 59.24999999999992
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 59.24999999999992
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     62.94999999999992
+    ],
+    [
+     "np_end",
+     62.999999999999915
+    ],
+    [
+     "np_start",
+     63.04999999999991
+    ],
+    [
+     "np_duration_elapsed",
+     63.29999999999991
+    ],
+    [
+     "trial_start",
+     63.29999999999991
+    ],
+    [
+     "hold_start",
+     63.29999999999991
+    ],
+    [
+     "hold_duration_elapsed",
+     63.29999999999991
+    ],
+    [
+     "response_start",
+     63.29999999999991
+    ],
+    [
+     "np_end",
+     63.34999999999991
+    ],
+    [
+     "response_1_start",
+     63.399999999999906
+    ],
+    [
+     "response_end",
+     63.399999999999906
+    ],
+    [
+     "deliver_reward_1",
+     63.399999999999906
+    ],
+    [
+     "trial_end",
+     63.399999999999906
+    ],
+    [
+     "response_1_end",
+     63.4499999999999
+    ],
+    [
+     "iti_start",
+     63.4499999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     63.549999999999905
+    ],
+    [
+     "iti_end",
+     63.549999999999905
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "np_start": 63.04999999999991,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 63.399999999999906,
+    "s1_name": "13_EH_106.wav:0",
+    "s1idx": 8,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "13_EH_106.wav:0+07_EE_106.wav:1+T",
+    "trial_idx": 31,
+    "trial_is_repeat": 1,
+    "trial_number": 31,
+    "trial_start": 63.29999999999991,
+    "ts_stim": 63.79999999999991,
+    "ts_stim_1": 63.79999999999991,
+    "ts_stim_2": 63.79999999999991,
+    "wav_set_idx": 3
+   },
+   "short_poke": true,
+   "sync": [
+    [
+     63.79999999999991,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 63.79999999999991
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 63.79999999999991
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     63.5999999999999
+    ],
+    [
+     "np_duration_elapsed",
+     63.8499999999999
+    ],
+    [
+     "trial_start",
+     63.8499999999999
+    ],
+    [
+     "hold_start",
+     63.8499999999999
+    ],
+    [
+     "hold_duration_elapsed",
+     63.8499999999999
+    ],
+    [
+     "response_start",
+     63.8499999999999
+    ],
+    [
+     "np_end",
+     63.8999999999999
+    ],
+    [
+     "response_2_start",
+     63.949999999999896
+    ],
+    [
+     "response_end",
+     63.949999999999896
+    ],
+    [
+     "trial_end",
+     63.949999999999896
+    ],
+    [
+     "to_start",
+     63.949999999999896
+    ],
+    [
+     "to_start",
+     63.949999999999896
+    ],
+    [
+     "response_2_end",
+     63.99999999999989
+    ],
+    [
+     "to_start",
+     63.99999999999989
+    ],
+    [
+     "to_duration_elapsed",
+     64.99999999999989
+    ],
+    [
+     "to_end",
+     64.99999999999989
+    ],
+    [
+     "iti_start",
+     64.99999999999989
+    ],
+    [
+     "iti_duration_elapsed",
+     65.09999999999988
+    ],
+    [
+     "iti_end",
+     65.09999999999988
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 63.5999999999999,
+    "response": "spout_2",
+    "response_condition": 1,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 63.949999999999896,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 1,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 32,
+    "trial_is_repeat": 0,
+    "trial_number": 32,
+    "trial_start": 63.8499999999999,
+    "ts_stim": 64.34999999999991,
+    "ts_stim_1": 64.34999999999991,
+    "ts_stim_2": 64.34999999999991,
+    "wav_set_idx": 0
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     64.34999999999991,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 64.34999999999991
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 64.34999999999991
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     65.14999999999988
+    ],
+    [
+     "np_duration_elapsed",
+     65.39999999999988
+    ],
+    [
+     "trial_start",
+     65.39999999999988
+    ],
+    [
+     "hold_start",
+     65.39999999999988
+    ],
+    [
+     "hold_duration_elapsed",
+     65.39999999999988
+    ],
+    [
+     "response_start",
+     65.39999999999988
+    ],
+    [
+     "np_end",
+     65.44999999999987
+    ],
+    [
+     "response_duration_elapsed",
+     68.44999999999987
+    ],
+    [
+     "response_end",
+     68.44999999999987
+    ],
+    [
+     "trial_end",
+     68.44999999999987
+    ],
+    [
+     "to_start",
+     68.44999999999987
+    ],
+    [
+     "to_start",
+     68.44999999999987
+    ],
+    [
+     "to_duration_elapsed",
+     69.44999999999987
+    ],
+    [
+     "to_end",
+     69.44999999999987
+    ],
+    [
+     "iti_start",
+     69.44999999999987
+    ],
+    [
+     "iti_duration_elapsed",
+     69.54999999999987
+    ],
+    [
+     "iti_end",
+     69.54999999999987
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 65.14999999999988,
+    "response": "no_response",
+    "response_condition": 1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 0,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 33,
+    "trial_is_repeat": 1,
+    "trial_number": 33,
+    "trial_start": 65.39999999999988,
+    "ts_stim": 65.89999999999988,
+    "ts_stim_1": 65.89999999999988,
+    "ts_stim_2": 65.89999999999988,
+    "wav_set_idx": 0
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     65.89999999999988,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 65.89999999999988
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 65.89999999999988
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     69.59999999999987
+    ],
+    [
+     "np_duration_elapsed",
+     69.84999999999987
+    ],
+    [
+     "trial_start",
+     69.84999999999987
+    ],
+    [
+     "hold_start",
+     69.84999999999987
+    ],
+    [
+     "hold_duration_elapsed",
+     69.84999999999987
+    ],
+    [
+     "response_start",
+     69.84999999999987
+    ],
+    [
+     "np_end",
+     69.89999999999986
+    ],
+    [
+     "response_1_start",
+     69.94999999999986
+    ],
+    [
+     "response_end",
+     69.94999999999986
+    ],
+    [
+     "deliver_reward_1",
+     69.94999999999986
+    ],
+    [
+     "trial_end",
+     69.94999999999986
+    ],
+    [
+     "response_1_end",
+     69.99999999999986
+    ],
+    [
+     "iti_start",
+     69.99999999999986
+    ],
+    [
+     "iti_duration_elapsed",
+     70.09999999999985
+    ],
+    [
+     "iti_end",
+     70.09999999999985
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 69.59999999999987,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 69.94999999999986,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 34,
+    "trial_is_repeat": 1,
+    "trial_number": 34,
+    "trial_start": 69.84999999999987,
+    "ts_stim": 70.34999999999987,
+    "ts_stim_1": 70.34999999999987,
+    "ts_stim_2": 70.34999999999987,
+    "wav_set_idx": 0
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     70.34999999999987,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 70.34999999999987
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 70.34999999999987
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     70.14999999999985
+    ],
+    [
+     "np_duration_elapsed",
+     70.39999999999985
+    ],
+    [
+     "trial_start",
+     70.39999999999985
+    ],
+    [
+     "hold_start",
+     70.39999999999985
+    ],
+    [
+     "hold_duration_elapsed",
+     70.39999999999985
+    ],
+    [
+     "response_start",
+     70.39999999999985
+    ],
+    [
+     "np_end",
+     70.44999999999985
+    ],
+    [
+     "response_duration_elapsed",
+     73.44999999999985
+    ],
+    [
+     "response_end",
+     73.44999999999985
+    ],
+    [
+     "trial_end",
+     73.44999999999985
+    ],
+    [
+     "to_start",
+     73.44999999999985
+    ],
+    [
+     "to_start",
+     73.44999999999985
+    ],
+    [
+     "to_duration_elapsed",
+     74.44999999999985
+    ],
+    [
+     "to_end",
+     74.44999999999985
+    ],
+    [
+     "iti_start",
+     74.44999999999985
+    ],
+    [
+     "iti_duration_elapsed",
+     74.54999999999984
+    ],
+    [
+     "iti_end",
+     74.54999999999984
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "np_start": 70.14999999999985,
+    "response": "no_response",
+    "response_condition": 2,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 0,
+    "stim_cat": "N",
+    "this_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "trial_idx": 35,
+    "trial_is_repeat": 0,
+    "trial_number": 35,
+    "trial_start": 70.39999999999985,
+    "ts_stim": 70.89999999999985,
+    "ts_stim_1": 70.89999999999985,
+    "ts_stim_2": 70.89999999999985,
+    "wav_set_idx": 5
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     70.89999999999985,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 70.89999999999985
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 70.89999999999985
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     74.59999999999984
+    ],
+    [
+     "np_duration_elapsed",
+     74.84999999999984
+    ],
+    [
+     "trial_start",
+     74.84999999999984
+    ],
+    [
+     "hold_start",
+     74.84999999999984
+    ],
+    [
+     "hold_duration_elapsed",
+     74.84999999999984
+    ],
+    [
+     "response_start",
+     74.84999999999984
+    ],
+    [
+     "np_end",
+     74.89999999999984
+    ],
+    [
+     "response_2_start",
+     74.94999999999983
+    ],
+    [
+     "response_end",
+     74.94999999999983
+    ],
+    [
+     "deliver_reward_2",
+     74.94999999999983
+    ],
+    [
+     "trial_end",
+     74.94999999999983
+    ],
+    [
+     "response_2_end",
+     74.99999999999983
+    ],
+    [
+     "iti_start",
+     74.99999999999983
+    ],
+    [
+     "iti_duration_elapsed",
+     75.09999999999982
+    ],
+    [
+     "iti_end",
+     75.09999999999982
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "np_start": 74.59999999999984,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 74.94999999999983,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "07_EE_106.wav:0+01_AE_106.wav:1+N",
+    "trial_idx": 36,
+    "trial_is_repeat": 1,
+    "trial_number": 36,
+    "trial_start": 74.84999999999984,
+    "ts_stim": 75.34999999999984,
+    "ts_stim_1": 75.34999999999984,
+    "ts_stim_2": 75.34999999999984,
+    "wav_set_idx": 5
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     75.34999999999984,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 75.34999999999984
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 75.34999999999984
+    }
+   ]
+  },
+  {
+   "action": "repoke",
+   "events": [
+    [
+     "np_start",
+     75.14999999999982
+    ],
+    [
+     "np_duration_elapsed",
+     75.39999999999982
+    ],
+    [
+     "trial_start",
+     75.39999999999982
+    ],
+    [
+     "hold_start",
+     75.39999999999982
+    ],
+    [
+     "hold_duration_elapsed",
+     75.39999999999982
+    ],
+    [
+     "response_start",
+     75.39999999999982
+    ],
+    [
+     "np_end",
+     75.44999999999982
+    ],
+    [
+     "np_start",
+     75.49999999999982
+    ],
+    [
+     "np_end",
+     75.54999999999981
+    ],
+    [
+     "response_duration_elapsed",
+     78.54999999999981
+    ],
+    [
+     "response_end",
+     78.54999999999981
+    ],
+    [
+     "trial_end",
+     78.54999999999981
+    ],
+    [
+     "to_start",
+     78.54999999999981
+    ],
+    [
+     "to_start",
+     78.54999999999981
+    ],
+    [
+     "to_duration_elapsed",
+     79.54999999999981
+    ],
+    [
+     "to_end",
+     79.54999999999981
+    ],
+    [
+     "iti_start",
+     79.54999999999981
+    ],
+    [
+     "iti_duration_elapsed",
+     79.6499999999998
+    ],
+    [
+     "iti_end",
+     79.6499999999998
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 75.14999999999982,
+    "response": "no_response",
+    "response_condition": 2,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 0,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 37,
+    "trial_is_repeat": 0,
+    "trial_number": 37,
+    "trial_start": 75.39999999999982,
+    "ts_stim": 75.89999999999982,
+    "ts_stim_1": 75.89999999999982,
+    "ts_stim_2": 75.89999999999982,
+    "wav_set_idx": 15
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     75.89999999999982,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 75.89999999999982
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 75.89999999999982
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     79.6999999999998
+    ],
+    [
+     "np_end",
+     79.7499999999998
+    ],
+    [
+     "np_start",
+     79.7999999999998
+    ],
+    [
+     "np_duration_elapsed",
+     80.0499999999998
+    ],
+    [
+     "trial_start",
+     80.0499999999998
+    ],
+    [
+     "hold_start",
+     80.0499999999998
+    ],
+    [
+     "hold_duration_elapsed",
+     80.0499999999998
+    ],
+    [
+     "response_start",
+     80.0499999999998
+    ],
+    [
+     "np_end",
+     80.0999999999998
+    ],
+    [
+     "response_1_start",
+     80.14999999999979
+    ],
+    [
+     "response_end",
+     80.14999999999979
+    ],
+    [
+     "trial_end",
+     80.14999999999979
+    ],
+    [
+     "to_start",
+     80.14999999999979
+    ],
+    [
+     "to_start",
+     80.14999999999979
+    ],
+    [
+     "response_1_end",
+     80.19999999999979
+    ],
+    [
+     "to_start",
+     80.19999999999979
+    ],
+    [
+     "to_duration_elapsed",
+     81.19999999999979
+    ],
+    [
+     "to_end",
+     81.19999999999979
+    ],
+    [
+     "iti_start",
+     81.19999999999979
+    ],
+    [
+     "iti_duration_elapsed",
+     81.29999999999978
+    ],
+    [
+     "iti_end",
+     81.29999999999978
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 79.7999999999998,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 80.14999999999979,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 38,
+    "trial_is_repeat": 1,
+    "trial_number": 38,
+    "trial_start": 80.0499999999998,
+    "ts_stim": 80.5499999999998,
+    "ts_stim_1": 80.5499999999998,
+    "ts_stim_2": 80.5499999999998,
+    "wav_set_idx": 15
+   },
+   "short_poke": true,
+   "sync": [
+    [
+     80.5499999999998,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 80.5499999999998
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 80.5499999999998
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     81.34999999999978
+    ],
+    [
+     "np_duration_elapsed",
+     81.59999999999978
+    ],
+    [
+     "trial_start",
+     81.59999999999978
+    ],
+    [
+     "hold_start",
+     81.59999999999978
+    ],
+    [
+     "hold_duration_elapsed",
+     81.59999999999978
+    ],
+    [
+     "response_start",
+     81.59999999999978
+    ],
+    [
+     "np_end",
+     81.64999999999978
+    ],
+    [
+     "response_1_start",
+     81.69999999999978
+    ],
+    [
+     "response_end",
+     81.69999999999978
+    ],
+    [
+     "trial_end",
+     81.69999999999978
+    ],
+    [
+     "to_start",
+     81.69999999999978
+    ],
+    [
+     "to_start",
+     81.69999999999978
+    ],
+    [
+     "response_1_end",
+     81.74999999999977
+    ],
+    [
+     "to_start",
+     81.74999999999977
+    ],
+    [
+     "to_duration_elapsed",
+     82.74999999999977
+    ],
+    [
+     "to_end",
+     82.74999999999977
+    ],
+    [
+     "iti_start",
+     82.74999999999977
+    ],
+    [
+     "iti_duration_elapsed",
+     82.84999999999977
+    ],
+    [
+     "iti_end",
+     82.84999999999977
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 81.34999999999978,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 81.69999999999978,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 39,
+    "trial_is_repeat": 1,
+    "trial_number": 39,
+    "trial_start": 81.59999999999978,
+    "ts_stim": 82.09999999999978,
+    "ts_stim_1": 82.09999999999978,
+    "ts_stim_2": 82.09999999999978,
+    "wav_set_idx": 15
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     82.09999999999978,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 82.09999999999978
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 82.09999999999978
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     82.89999999999976
+    ],
+    [
+     "np_duration_elapsed",
+     83.14999999999976
+    ],
+    [
+     "trial_start",
+     83.14999999999976
+    ],
+    [
+     "hold_start",
+     83.14999999999976
+    ],
+    [
+     "hold_duration_elapsed",
+     83.14999999999976
+    ],
+    [
+     "response_start",
+     83.14999999999976
+    ],
+    [
+     "np_end",
+     83.19999999999976
+    ],
+    [
+     "response_duration_elapsed",
+     86.19999999999976
+    ],
+    [
+     "response_end",
+     86.19999999999976
+    ],
+    [
+     "trial_end",
+     86.19999999999976
+    ],
+    [
+     "to_start",
+     86.19999999999976
+    ],
+    [
+     "to_start",
+     86.19999999999976
+    ],
+    [
+     "to_duration_elapsed",
+     87.19999999999976
+    ],
+    [
+     "to_end",
+     87.19999999999976
+    ],
+    [
+     "iti_start",
+     87.19999999999976
+    ],
+    [
+     "iti_duration_elapsed",
+     87.29999999999976
+    ],
+    [
+     "iti_end",
+     87.29999999999976
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 82.89999999999976,
+    "response": "no_response",
+    "response_condition": 2,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 0,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 40,
+    "trial_is_repeat": 1,
+    "trial_number": 40,
+    "trial_start": 83.14999999999976,
+    "ts_stim": 83.64999999999976,
+    "ts_stim_1": 83.64999999999976,
+    "ts_stim_2": 83.64999999999976,
+    "wav_set_idx": 15
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     83.64999999999976,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 83.64999999999976
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 83.64999999999976
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     87.34999999999975
+    ],
+    [
+     "np_duration_elapsed",
+     87.59999999999975
+    ],
+    [
+     "trial_start",
+     87.59999999999975
+    ],
+    [
+     "hold_start",
+     87.59999999999975
+    ],
+    [
+     "hold_duration_elapsed",
+     87.59999999999975
+    ],
+    [
+     "response_start",
+     87.59999999999975
+    ],
+    [
+     "np_end",
+     87.64999999999975
+    ],
+    [
+     "response_1_start",
+     87.69999999999975
+    ],
+    [
+     "response_end",
+     87.69999999999975
+    ],
+    [
+     "trial_end",
+     87.69999999999975
+    ],
+    [
+     "to_start",
+     87.69999999999975
+    ],
+    [
+     "to_start",
+     87.69999999999975
+    ],
+    [
+     "response_1_end",
+     87.74999999999974
+    ],
+    [
+     "to_start",
+     87.74999999999974
+    ],
+    [
+     "to_duration_elapsed",
+     88.74999999999974
+    ],
+    [
+     "to_end",
+     88.74999999999974
+    ],
+    [
+     "iti_start",
+     88.74999999999974
+    ],
+    [
+     "iti_duration_elapsed",
+     88.84999999999974
+    ],
+    [
+     "iti_end",
+     88.84999999999974
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 87.34999999999975,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 87.69999999999975,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 41,
+    "trial_is_repeat": 1,
+    "trial_number": 41,
+    "trial_start": 87.59999999999975,
+    "ts_stim": 88.09999999999975,
+    "ts_stim_1": 88.09999999999975,
+    "ts_stim_2": 88.09999999999975,
+    "wav_set_idx": 15
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     88.09999999999975,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 88.09999999999975
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 88.09999999999975
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     88.89999999999974
+    ],
+    [
+     "np_duration_elapsed",
+     89.14999999999974
+    ],
+    [
+     "trial_start",
+     89.14999999999974
+    ],
+    [
+     "hold_start",
+     89.14999999999974
+    ],
+    [
+     "hold_duration_elapsed",
+     89.14999999999974
+    ],
+    [
+     "response_start",
+     89.14999999999974
+    ],
+    [
+     "np_end",
+     89.19999999999973
+    ],
+    [
+     "response_1_start",
+     89.24999999999973
+    ],
+    [
+     "response_end",
+     89.24999999999973
+    ],
+    [
+     "trial_end",
+     89.24999999999973
+    ],
+    [
+     "to_start",
+     89.24999999999973
+    ],
+    [
+     "to_start",
+     89.24999999999973
+    ],
+    [
+     "response_1_end",
+     89.29999999999973
+    ],
+    [
+     "to_start",
+     89.29999999999973
+    ],
+    [
+     "to_duration_elapsed",
+     90.29999999999973
+    ],
+    [
+     "to_end",
+     90.29999999999973
+    ],
+    [
+     "iti_start",
+     90.29999999999973
+    ],
+    [
+     "iti_duration_elapsed",
+     90.39999999999972
+    ],
+    [
+     "iti_end",
+     90.39999999999972
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 88.89999999999974,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 89.24999999999973,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 42,
+    "trial_is_repeat": 1,
+    "trial_number": 42,
+    "trial_start": 89.14999999999974,
+    "ts_stim": 89.64999999999974,
+    "ts_stim_1": 89.64999999999974,
+    "ts_stim_2": 89.64999999999974,
+    "wav_set_idx": 15
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     89.64999999999974,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 89.64999999999974
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 89.64999999999974
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     90.44999999999972
+    ],
+    [
+     "np_end",
+     90.49999999999972
+    ],
+    [
+     "np_start",
+     90.54999999999971
+    ],
+    [
+     "np_duration_elapsed",
+     90.79999999999971
+    ],
+    [
+     "trial_start",
+     90.79999999999971
+    ],
+    [
+     "hold_start",
+     90.79999999999971
+    ],
+    [
+     "hold_duration_elapsed",
+     90.79999999999971
+    ],
+    [
+     "response_start",
+     90.79999999999971
+    ],
+    [
+     "np_end",
+     90.84999999999971
+    ],
+    [
+     "response_duration_elapsed",
+     93.84999999999971
+    ],
+    [
+     "response_end",
+     93.84999999999971
+    ],
+    [
+     "trial_end",
+     93.84999999999971
+    ],
+    [
+     "to_start",
+     93.84999999999971
+    ],
+    [
+     "to_start",
+     93.84999999999971
+    ],
+    [
+     "to_duration_elapsed",
+     94.84999999999971
+    ],
+    [
+     "to_end",
+     94.84999999999971
+    ],
+    [
+     "iti_start",
+     94.84999999999971
+    ],
+    [
+     "iti_duration_elapsed",
+     94.9499999999997
+    ],
+    [
+     "iti_end",
+     94.9499999999997
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 90.54999999999971,
+    "response": "no_response",
+    "response_condition": 2,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 0,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 43,
+    "trial_is_repeat": 1,
+    "trial_number": 43,
+    "trial_start": 90.79999999999971,
+    "ts_stim": 91.29999999999971,
+    "ts_stim_1": 91.29999999999971,
+    "ts_stim_2": 91.29999999999971,
+    "wav_set_idx": 15
+   },
+   "short_poke": true,
+   "sync": [
+    [
+     91.29999999999971,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 91.29999999999971
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 91.29999999999971
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     94.9999999999997
+    ],
+    [
+     "np_duration_elapsed",
+     95.2499999999997
+    ],
+    [
+     "trial_start",
+     95.2499999999997
+    ],
+    [
+     "hold_start",
+     95.2499999999997
+    ],
+    [
+     "hold_duration_elapsed",
+     95.2499999999997
+    ],
+    [
+     "response_start",
+     95.2499999999997
+    ],
+    [
+     "np_end",
+     95.2999999999997
+    ],
+    [
+     "response_duration_elapsed",
+     98.2999999999997
+    ],
+    [
+     "response_end",
+     98.2999999999997
+    ],
+    [
+     "trial_end",
+     98.2999999999997
+    ],
+    [
+     "to_start",
+     98.2999999999997
+    ],
+    [
+     "to_start",
+     98.2999999999997
+    ],
+    [
+     "to_duration_elapsed",
+     99.2999999999997
+    ],
+    [
+     "to_end",
+     99.2999999999997
+    ],
+    [
+     "iti_start",
+     99.2999999999997
+    ],
+    [
+     "iti_duration_elapsed",
+     99.3999999999997
+    ],
+    [
+     "iti_end",
+     99.3999999999997
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 94.9999999999997,
+    "response": "no_response",
+    "response_condition": 2,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 0,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 44,
+    "trial_is_repeat": 1,
+    "trial_number": 44,
+    "trial_start": 95.2499999999997,
+    "ts_stim": 95.7499999999997,
+    "ts_stim_1": 95.7499999999997,
+    "ts_stim_2": 95.7499999999997,
+    "wav_set_idx": 15
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     95.7499999999997,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 95.7499999999997
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 95.7499999999997
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     99.44999999999969
+    ],
+    [
+     "np_duration_elapsed",
+     99.69999999999969
+    ],
+    [
+     "trial_start",
+     99.69999999999969
+    ],
+    [
+     "hold_start",
+     99.69999999999969
+    ],
+    [
+     "hold_duration_elapsed",
+     99.69999999999969
+    ],
+    [
+     "response_start",
+     99.69999999999969
+    ],
+    [
+     "np_end",
+     99.74999999999969
+    ],
+    [
+     "response_2_start",
+     99.79999999999968
+    ],
+    [
+     "response_end",
+     99.79999999999968
+    ],
+    [
+     "deliver_reward_2",
+     99.79999999999968
+    ],
+    [
+     "trial_end",
+     99.79999999999968
+    ],
+    [
+     "response_2_end",
+     99.84999999999968
+    ],
+    [
+     "iti_start",
+     99.84999999999968
+    ],
+    [
+     "iti_duration_elapsed",
+     99.94999999999968
+    ],
+    [
+     "iti_end",
+     99.94999999999968
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 1,
+    "event_name": "+10_OO_106.wav:1+N",
+    "np_start": 99.44999999999969,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 99.79999999999968,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "10_OO_106.wav:1",
+    "s2idx": 6,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "+10_OO_106.wav:1+N",
+    "trial_idx": 45,
+    "trial_is_repeat": 1,
+    "trial_number": 45,
+    "trial_start": 99.69999999999969,
+    "ts_stim": 100.19999999999969,
+    "ts_stim_1": 100.19999999999969,
+    "ts_stim_2": 100.19999999999969,
+    "wav_set_idx": 15
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     100.19999999999969,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 100.19999999999969
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 100.19999999999969
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     99.99999999999967
+    ],
+    [
+     "np_duration_elapsed",
+     100.24999999999967
+    ],
+    [
+     "trial_start",
+     100.24999999999967
+    ],
+    [
+     "hold_start",
+     100.24999999999967
+    ],
+    [
+     "hold_duration_elapsed",
+     100.24999999999967
+    ],
+    [
+     "response_start",
+     100.24999999999967
+    ],
+    [
+     "np_end",
+     100.29999999999967
+    ],
+    [
+     "response_2_start",
+     100.34999999999967
+    ],
+    [
+     "response_end",
+     100.34999999999967
+    ],
+    [
+     "trial_end",
+     100.34999999999967
+    ],
+    [
+     "to_start",
+     100.34999999999967
+    ],
+    [
+     "to_start",
+     100.34999999999967
+    ],
+    [
+     "response_2_end",
+     100.39999999999966
+    ],
+    [
+     "to_start",
+     100.39999999999966
+    ],
+    [
+     "to_duration_elapsed",
+     101.39999999999966
+    ],
+    [
+     "to_end",
+     101.39999999999966
+    ],
+    [
+     "iti_start",
+     101.39999999999966
+    ],
+    [
+     "iti_duration_elapsed",
+     101.49999999999966
+    ],
+    [
+     "iti_end",
+     101.49999999999966
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 2,
+    "event_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "np_start": 99.99999999999967,
+    "response": "spout_2",
+    "response_condition": 1,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 100.34999999999967,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "13_EH_106.wav:1",
+    "s2idx": 8,
+    "score": 1,
+    "stim_cat": "T",
+    "this_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "trial_idx": 46,
+    "trial_is_repeat": 0,
+    "trial_number": 46,
+    "trial_start": 100.24999999999967,
+    "ts_stim": 100.74999999999967,
+    "ts_stim_1": 100.74999999999967,
+    "ts_stim_2": 100.74999999999967,
+    "wav_set_idx": 12
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     100.74999999999967,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 100.74999999999967
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 100.74999999999967
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     101.54999999999966
+    ],
+    [
+     "np_end",
+     101.59999999999965
+    ],
+    [
+     "np_start",
+     101.64999999999965
+    ],
+    [
+     "np_duration_elapsed",
+     101.89999999999965
+    ],
+    [
+     "trial_start",
+     101.89999999999965
+    ],
+    [
+     "hold_start",
+     101.89999999999965
+    ],
+    [
+     "hold_duration_elapsed",
+     101.89999999999965
+    ],
+    [
+     "response_start",
+     101.89999999999965
+    ],
+    [
+     "np_end",
+     101.94999999999965
+    ],
+    [
+     "response_1_start",
+     101.99999999999964
+    ],
+    [
+     "response_end",
+     101.99999999999964
+    ],
+    [
+     "deliver_reward_1",
+     101.99999999999964
+    ],
+    [
+     "trial_end",
+     101.99999999999964
+    ],
+    [
+     "response_1_end",
+     102.04999999999964
+    ],
+    [
+     "iti_start",
+     102.04999999999964
+    ],
+    [
+     "iti_duration_elapsed",
+     102.14999999999964
+    ],
+    [
+     "iti_end",
+     102.14999999999964
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 2,
+    "event_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "np_start": 101.64999999999965,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 101.99999999999964,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "13_EH_106.wav:1",
+    "s2idx": 8,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "trial_idx": 47,
+    "trial_is_repeat": 1,
+    "trial_number": 47,
+    "trial_start": 101.89999999999965,
+    "ts_stim": 102.39999999999965,
+    "ts_stim_1": 102.39999999999965,
+    "ts_stim_2": 102.39999999999965,
+    "wav_set_idx": 12
+   },
+   "short_poke": true,
+   "sync": [
+    [
+     102.39999999999965,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 102.39999999999965
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 102.39999999999965
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     102.19999999999963
+    ],
+    [
+     "np_duration_elapsed",
+     102.44999999999963
+    ],
+    [
+     "trial_start",
+     102.44999999999963
+    ],
+    [
+     "hold_start",
+     102.44999999999963
+    ],
+    [
+     "hold_duration_elapsed",
+     102.44999999999963
+    ],
+    [
+     "response_start",
+     102.44999999999963
+    ],
+    [
+     "np_end",
+     102.49999999999963
+    ],
+    [
+     "response_1_start",
+     102.54999999999963
+    ],
+    [
+     "response_end",
+     102.54999999999963
+    ],
+    [
+     "deliver_reward_1",
+     102.54999999999963
+    ],
+    [
+     "trial_end",
+     102.54999999999963
+    ],
+    [
+     "response_1_end",
+     102.59999999999962
+    ],
+    [
+     "iti_start",
+     102.59999999999962
+    ],
+    [
+     "iti_duration_elapsed",
+     102.69999999999962
+    ],
+    [
+     "iti_end",
+     102.69999999999962
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 2,
+    "event_name": "+01_AE_106.wav:1+T",
+    "np_start": 102.19999999999963,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 102.54999999999963,
+    "s1_name": "",
+    "s1idx": -1,
+    "s2_name": "01_AE_106.wav:1",
+    "s2idx": 0,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "+01_AE_106.wav:1+T",
+    "trial_idx": 48,
+    "trial_is_repeat": 0,
+    "trial_number": 48,
+    "trial_start": 102.44999999999963,
+    "ts_stim": 102.94999999999963,
+    "ts_stim_1": 102.94999999999963,
+    "ts_stim_2": 102.94999999999963,
+    "wav_set_idx": 11
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     102.94999999999963,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 102.94999999999963
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 102.94999999999963
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     102.74999999999962
+    ],
+    [
+     "np_duration_elapsed",
+     102.99999999999962
+    ],
+    [
+     "trial_start",
+     102.99999999999962
+    ],
+    [
+     "hold_start",
+     102.99999999999962
+    ],
+    [
+     "hold_duration_elapsed",
+     102.99999999999962
+    ],
+    [
+     "response_start",
+     102.99999999999962
+    ],
+    [
+     "np_end",
+     103.04999999999961
+    ],
+    [
+     "response_1_start",
+     103.09999999999961
+    ],
+    [
+     "response_end",
+     103.09999999999961
+    ],
+    [
+     "deliver_reward_1",
+     103.09999999999961
+    ],
+    [
+     "trial_end",
+     103.09999999999961
+    ],
+    [
+     "response_1_end",
+     103.14999999999961
+    ],
+    [
+     "iti_start",
+     103.14999999999961
+    ],
+    [
+     "iti_duration_elapsed",
+     103.2499999999996
+    ],
+    [
+     "iti_end",
+     103.2499999999996
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 2,
+    "event_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "np_start": 102.74999999999962,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 103.09999999999961,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "13_EH_106.wav:1",
+    "s2idx": 8,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "trial_idx": 49,
+    "trial_is_repeat": 0,
+    "trial_number": 49,
+    "trial_start": 102.99999999999962,
+    "ts_stim": 103.49999999999962,
+    "ts_stim_1": 103.49999999999962,
+    "ts_stim_2": 103.49999999999962,
+    "wav_set_idx": 12
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     103.49999999999962,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 103.49999999999962
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 103.49999999999962
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     103.2999999999996
+    ],
+    [
+     "np_duration_elapsed",
+     103.5499999999996
+    ],
+    [
+     "trial_start",
+     103.5499999999996
+    ],
+    [
+     "hold_start",
+     103.5499999999996
+    ],
+    [
+     "hold_duration_elapsed",
+     103.5499999999996
+    ],
+    [
+     "response_start",
+     103.5499999999996
+    ],
+    [
+     "np_end",
+     103.5999999999996
+    ],
+    [
+     "response_1_start",
+     103.6499999999996
+    ],
+    [
+     "response_end",
+     103.6499999999996
+    ],
+    [
+     "deliver_reward_1",
+     103.6499999999996
+    ],
+    [
+     "trial_end",
+     103.6499999999996
+    ],
+    [
+     "response_1_end",
+     103.69999999999959
+    ],
+    [
+     "iti_start",
+     103.69999999999959
+    ],
+    [
+     "iti_duration_elapsed",
+     103.79999999999959
+    ],
+    [
+     "iti_end",
+     103.79999999999959
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 2,
+    "event_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "np_start": 103.2999999999996,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 103.6499999999996,
+    "s1_name": "07_EE_106.wav:0",
+    "s1idx": 4,
+    "s2_name": "13_EH_106.wav:1",
+    "s2idx": 8,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "07_EE_106.wav:0+13_EH_106.wav:1+T",
+    "trial_idx": 50,
+    "trial_is_repeat": 0,
+    "trial_number": 50,
+    "trial_start": 103.5499999999996,
+    "ts_stim": 104.0499999999996,
+    "ts_stim_1": 104.0499999999996,
+    "ts_stim_2": 104.0499999999996,
+    "wav_set_idx": 10
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     104.0499999999996,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 104.0499999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 104.0499999999996
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     103.84999999999958
+    ],
+    [
+     "np_duration_elapsed",
+     104.09999999999958
+    ],
+    [
+     "trial_start",
+     104.09999999999958
+    ],
+    [
+     "hold_start",
+     104.09999999999958
+    ],
+    [
+     "hold_duration_elapsed",
+     104.09999999999958
+    ],
+    [
+     "response_start",
+     104.09999999999958
+    ],
+    [
+     "np_end",
+     104.14999999999958
+    ],
+    [
+     "response_2_start",
+     104.19999999999958
+    ],
+    [
+     "response_end",
+     104.19999999999958
+    ],
+    [
+     "trial_end",
+     104.19999999999958
+    ],
+    [
+     "to_start",
+     104.19999999999958
+    ],
+    [
+     "to_start",
+     104.19999999999958
+    ],
+    [
+     "response_2_end",
+     104.24999999999957
+    ],
+    [
+     "to_start",
+     104.24999999999957
+    ],
+    [
+     "to_duration_elapsed",
+     105.24999999999957
+    ],
+    [
+     "to_end",
+     105.24999999999957
+    ],
+    [
+     "iti_start",
+     105.24999999999957
+    ],
+    [
+     "iti_duration_elapsed",
+     105.34999999999957
+    ],
+    [
+     "iti_end",
+     105.34999999999957
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 103.84999999999958,
+    "response": "spout_2",
+    "response_condition": 1,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 104.19999999999958,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 1,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 51,
+    "trial_is_repeat": 0,
+    "trial_number": 51,
+    "trial_start": 104.09999999999958,
+    "ts_stim": 104.59999999999958,
+    "ts_stim_1": 104.59999999999958,
+    "ts_stim_2": 104.59999999999958,
+    "wav_set_idx": 2
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     104.59999999999958,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 104.59999999999958
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 104.59999999999958
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     105.39999999999957
+    ],
+    [
+     "np_duration_elapsed",
+     105.64999999999957
+    ],
+    [
+     "trial_start",
+     105.64999999999957
+    ],
+    [
+     "hold_start",
+     105.64999999999957
+    ],
+    [
+     "hold_duration_elapsed",
+     105.64999999999957
+    ],
+    [
+     "response_start",
+     105.64999999999957
+    ],
+    [
+     "np_end",
+     105.69999999999956
+    ],
+    [
+     "response_duration_elapsed",
+     108.69999999999956
+    ],
+    [
+     "response_end",
+     108.69999999999956
+    ],
+    [
+     "trial_end",
+     108.69999999999956
+    ],
+    [
+     "to_start",
+     108.69999999999956
+    ],
+    [
+     "to_start",
+     108.69999999999956
+    ],
+    [
+     "to_duration_elapsed",
+     109.69999999999956
+    ],
+    [
+     "to_end",
+     109.69999999999956
+    ],
+    [
+     "iti_start",
+     109.69999999999956
+    ],
+    [
+     "iti_duration_elapsed",
+     109.79999999999956
+    ],
+    [
+     "iti_end",
+     109.79999999999956
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 105.39999999999957,
+    "response": "no_response",
+    "response_condition": 1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 0,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 52,
+    "trial_is_repeat": 1,
+    "trial_number": 52,
+    "trial_start": 105.64999999999957,
+    "ts_stim": 106.14999999999957,
+    "ts_stim_1": 106.14999999999957,
+    "ts_stim_2": 106.14999999999957,
+    "wav_set_idx": 2
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     106.14999999999957,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 106.14999999999957
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 106.14999999999957
+    }
+   ]
+  },
+  {
+   "action": "no_response",
+   "events": [
+    [
+     "np_start",
+     109.84999999999955
+    ],
+    [
+     "np_duration_elapsed",
+     110.09999999999955
+    ],
+    [
+     "trial_start",
+     110.09999999999955
+    ],
+    [
+     "hold_start",
+     110.09999999999955
+    ],
+    [
+     "hold_duration_elapsed",
+     110.09999999999955
+    ],
+    [
+     "response_start",
+     110.09999999999955
+    ],
+    [
+     "np_end",
+     110.14999999999955
+    ],
+    [
+     "response_duration_elapsed",
+     113.14999999999955
+    ],
+    [
+     "response_end",
+     113.14999999999955
+    ],
+    [
+     "trial_end",
+     113.14999999999955
+    ],
+    [
+     "to_start",
+     113.14999999999955
+    ],
+    [
+     "to_start",
+     113.14999999999955
+    ],
+    [
+     "to_duration_elapsed",
+     114.14999999999955
+    ],
+    [
+     "to_end",
+     114.14999999999955
+    ],
+    [
+     "iti_start",
+     114.14999999999955
+    ],
+    [
+     "iti_duration_elapsed",
+     114.24999999999955
+    ],
+    [
+     "iti_end",
+     114.24999999999955
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 109.84999999999955,
+    "response": "no_response",
+    "response_condition": 1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 0,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 53,
+    "trial_is_repeat": 1,
+    "trial_number": 53,
+    "trial_start": 110.09999999999955,
+    "ts_stim": 110.59999999999955,
+    "ts_stim_1": 110.59999999999955,
+    "ts_stim_2": 110.59999999999955,
+    "wav_set_idx": 2
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     110.59999999999955,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 110.59999999999955
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 110.59999999999955
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     114.29999999999954
+    ],
+    [
+     "np_duration_elapsed",
+     114.54999999999954
+    ],
+    [
+     "trial_start",
+     114.54999999999954
+    ],
+    [
+     "hold_start",
+     114.54999999999954
+    ],
+    [
+     "hold_duration_elapsed",
+     114.54999999999954
+    ],
+    [
+     "response_start",
+     114.54999999999954
+    ],
+    [
+     "np_end",
+     114.59999999999954
+    ],
+    [
+     "response_2_start",
+     114.64999999999954
+    ],
+    [
+     "response_end",
+     114.64999999999954
+    ],
+    [
+     "trial_end",
+     114.64999999999954
+    ],
+    [
+     "to_start",
+     114.64999999999954
+    ],
+    [
+     "to_start",
+     114.64999999999954
+    ],
+    [
+     "response_2_end",
+     114.69999999999953
+    ],
+    [
+     "to_start",
+     114.69999999999953
+    ],
+    [
+     "to_duration_elapsed",
+     115.69999999999953
+    ],
+    [
+     "to_end",
+     115.69999999999953
+    ],
+    [
+     "iti_start",
+     115.69999999999953
+    ],
+    [
+     "iti_duration_elapsed",
+     115.79999999999953
+    ],
+    [
+     "iti_end",
+     115.79999999999953
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 114.29999999999954,
+    "response": "spout_2",
+    "response_condition": 1,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 114.64999999999954,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 1,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 54,
+    "trial_is_repeat": 1,
+    "trial_number": 54,
+    "trial_start": 114.54999999999954,
+    "ts_stim": 115.04999999999954,
+    "ts_stim_1": 115.04999999999954,
+    "ts_stim_2": 115.04999999999954,
+    "wav_set_idx": 2
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     115.04999999999954,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 115.04999999999954
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 115.04999999999954
+    }
+   ]
+  },
+  {
+   "action": "repoke",
+   "events": [
+    [
+     "np_start",
+     115.84999999999953
+    ],
+    [
+     "np_duration_elapsed",
+     116.09999999999953
+    ],
+    [
+     "trial_start",
+     116.09999999999953
+    ],
+    [
+     "hold_start",
+     116.09999999999953
+    ],
+    [
+     "hold_duration_elapsed",
+     116.09999999999953
+    ],
+    [
+     "response_start",
+     116.09999999999953
+    ],
+    [
+     "np_end",
+     116.14999999999952
+    ],
+    [
+     "np_start",
+     116.19999999999952
+    ],
+    [
+     "np_end",
+     116.24999999999952
+    ],
+    [
+     "response_duration_elapsed",
+     119.24999999999952
+    ],
+    [
+     "response_end",
+     119.24999999999952
+    ],
+    [
+     "trial_end",
+     119.24999999999952
+    ],
+    [
+     "to_start",
+     119.24999999999952
+    ],
+    [
+     "to_start",
+     119.24999999999952
+    ],
+    [
+     "to_duration_elapsed",
+     120.24999999999952
+    ],
+    [
+     "to_end",
+     120.24999999999952
+    ],
+    [
+     "iti_start",
+     120.24999999999952
+    ],
+    [
+     "iti_duration_elapsed",
+     120.34999999999951
+    ],
+    [
+     "iti_end",
+     120.34999999999951
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 115.84999999999953,
+    "response": "no_response",
+    "response_condition": 1,
+    "response_side": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 0,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 55,
+    "trial_is_repeat": 1,
+    "trial_number": 55,
+    "trial_start": 116.09999999999953,
+    "ts_stim": 116.59999999999953,
+    "ts_stim_1": 116.59999999999953,
+    "ts_stim_2": 116.59999999999953,
+    "wav_set_idx": 2
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     116.59999999999953,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 116.59999999999953
+    },
+    {
+     "cancelled": true,
+     "ramp_time": null,
+     "start": 116.59999999999953
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     120.39999999999951
+    ],
+    [
+     "np_end",
+     120.4499999999995
+    ],
+    [
+     "np_start",
+     120.4999999999995
+    ],
+    [
+     "np_duration_elapsed",
+     120.7499999999995
+    ],
+    [
+     "trial_start",
+     120.7499999999995
+    ],
+    [
+     "hold_start",
+     120.7499999999995
+    ],
+    [
+     "hold_duration_elapsed",
+     120.7499999999995
+    ],
+    [
+     "response_start",
+     120.7499999999995
+    ],
+    [
+     "np_end",
+     120.7999999999995
+    ],
+    [
+     "response_1_start",
+     120.8499999999995
+    ],
+    [
+     "response_end",
+     120.8499999999995
+    ],
+    [
+     "deliver_reward_1",
+     120.8499999999995
+    ],
+    [
+     "trial_end",
+     120.8499999999995
+    ],
+    [
+     "response_1_end",
+     120.8999999999995
+    ],
+    [
+     "iti_start",
+     120.8999999999995
+    ],
+    [
+     "iti_duration_elapsed",
+     120.99999999999949
+    ],
+    [
+     "iti_end",
+     120.99999999999949
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 120.4999999999995,
+    "response": "spout_1",
+    "response_condition": 1,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 120.8499999999995,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 2,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 56,
+    "trial_is_repeat": 1,
+    "trial_number": 56,
+    "trial_start": 120.7499999999995,
+    "ts_stim": 121.2499999999995,
+    "ts_stim_1": 121.2499999999995,
+    "ts_stim_2": 121.2499999999995,
+    "wav_set_idx": 2
+   },
+   "short_poke": true,
+   "sync": [
+    [
+     121.2499999999995,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 121.2499999999995
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 121.2499999999995
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     121.04999999999949
+    ],
+    [
+     "np_duration_elapsed",
+     121.29999999999949
+    ],
+    [
+     "trial_start",
+     121.29999999999949
+    ],
+    [
+     "hold_start",
+     121.29999999999949
+    ],
+    [
+     "hold_duration_elapsed",
+     121.29999999999949
+    ],
+    [
+     "response_start",
+     121.29999999999949
+    ],
+    [
+     "np_end",
+     121.34999999999948
+    ],
+    [
+     "response_2_start",
+     121.39999999999948
+    ],
+    [
+     "response_end",
+     121.39999999999948
+    ],
+    [
+     "deliver_reward_2",
+     121.39999999999948
+    ],
+    [
+     "trial_end",
+     121.39999999999948
+    ],
+    [
+     "response_2_end",
+     121.44999999999948
+    ],
+    [
+     "iti_start",
+     121.44999999999948
+    ],
+    [
+     "iti_duration_elapsed",
+     121.54999999999947
+    ],
+    [
+     "iti_end",
+     121.54999999999947
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "np_start": 121.04999999999949,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 121.39999999999948,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "trial_idx": 57,
+    "trial_is_repeat": 0,
+    "trial_number": 57,
+    "trial_start": 121.29999999999949,
+    "ts_stim": 121.79999999999949,
+    "ts_stim_1": 121.79999999999949,
+    "ts_stim_2": 121.79999999999949,
+    "wav_set_idx": 16
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     121.79999999999949,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 121.79999999999949
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 121.79999999999949
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     121.59999999999947
+    ],
+    [
+     "np_duration_elapsed",
+     121.84999999999947
+    ],
+    [
+     "trial_start",
+     121.84999999999947
+    ],
+    [
+     "hold_start",
+     121.84999999999947
+    ],
+    [
+     "hold_duration_elapsed",
+     121.84999999999947
+    ],
+    [
+     "response_start",
+     121.84999999999947
+    ],
+    [
+     "np_end",
+     121.89999999999947
+    ],
+    [
+     "response_1_start",
+     121.94999999999946
+    ],
+    [
+     "response_end",
+     121.94999999999946
+    ],
+    [
+     "trial_end",
+     121.94999999999946
+    ],
+    [
+     "to_start",
+     121.94999999999946
+    ],
+    [
+     "to_start",
+     121.94999999999946
+    ],
+    [
+     "response_1_end",
+     121.99999999999946
+    ],
+    [
+     "to_start",
+     121.99999999999946
+    ],
+    [
+     "to_duration_elapsed",
+     122.99999999999946
+    ],
+    [
+     "to_end",
+     122.99999999999946
+    ],
+    [
+     "iti_start",
+     122.99999999999946
+    ],
+    [
+     "iti_duration_elapsed",
+     123.09999999999945
+    ],
+    [
+     "iti_end",
+     123.09999999999945
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "np_start": 121.59999999999947,
+    "response": "spout_1",
+    "response_condition": 2,
+    "response_side": 1,
+    "response_time": 0.09999999999999432,
+    "response_ts": 121.94999999999946,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 1,
+    "stim_cat": "N",
+    "this_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "trial_idx": 58,
+    "trial_is_repeat": 0,
+    "trial_number": 58,
+    "trial_start": 121.84999999999947,
+    "ts_stim": 122.34999999999947,
+    "ts_stim_1": 122.34999999999947,
+    "ts_stim_2": 122.34999999999947,
+    "wav_set_idx": 14
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     122.34999999999947,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 122.34999999999947
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 122.34999999999947
+    }
+   ]
+  },
+  {
+   "action": "correct",
+   "events": [
+    [
+     "np_start",
+     123.14999999999945
+    ],
+    [
+     "np_duration_elapsed",
+     123.39999999999945
+    ],
+    [
+     "trial_start",
+     123.39999999999945
+    ],
+    [
+     "hold_start",
+     123.39999999999945
+    ],
+    [
+     "hold_duration_elapsed",
+     123.39999999999945
+    ],
+    [
+     "response_start",
+     123.39999999999945
+    ],
+    [
+     "np_end",
+     123.44999999999945
+    ],
+    [
+     "response_2_start",
+     123.49999999999945
+    ],
+    [
+     "response_end",
+     123.49999999999945
+    ],
+    [
+     "deliver_reward_2",
+     123.49999999999945
+    ],
+    [
+     "trial_end",
+     123.49999999999945
+    ],
+    [
+     "response_2_end",
+     123.54999999999944
+    ],
+    [
+     "iti_start",
+     123.54999999999944
+    ],
+    [
+     "iti_duration_elapsed",
+     123.64999999999944
+    ],
+    [
+     "iti_end",
+     123.64999999999944
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "np_start": 123.14999999999945,
+    "response": "spout_2",
+    "response_condition": 2,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 123.49999999999945,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "07_EE_106.wav:1",
+    "s2idx": 4,
+    "score": 2,
+    "stim_cat": "N",
+    "this_name": "01_AE_106.wav:0+07_EE_106.wav:1+N",
+    "trial_idx": 59,
+    "trial_is_repeat": 1,
+    "trial_number": 59,
+    "trial_start": 123.39999999999945,
+    "ts_stim": 123.89999999999945,
+    "ts_stim_1": 123.89999999999945,
+    "ts_stim_2": 123.89999999999945,
+    "wav_set_idx": 14
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     123.89999999999945,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 123.89999999999945
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 123.89999999999945
+    }
+   ]
+  },
+  {
+   "action": "incorrect",
+   "events": [
+    [
+     "np_start",
+     123.69999999999943
+    ],
+    [
+     "np_duration_elapsed",
+     123.94999999999943
+    ],
+    [
+     "trial_start",
+     123.94999999999943
+    ],
+    [
+     "hold_start",
+     123.94999999999943
+    ],
+    [
+     "hold_duration_elapsed",
+     123.94999999999943
+    ],
+    [
+     "response_start",
+     123.94999999999943
+    ],
+    [
+     "np_end",
+     123.99999999999943
+    ],
+    [
+     "response_2_start",
+     124.04999999999943
+    ],
+    [
+     "response_end",
+     124.04999999999943
+    ],
+    [
+     "trial_end",
+     124.04999999999943
+    ],
+    [
+     "to_start",
+     124.04999999999943
+    ],
+    [
+     "to_start",
+     124.04999999999943
+    ],
+    [
+     "response_2_end",
+     124.09999999999943
+    ],
+    [
+     "to_start",
+     124.09999999999943
+    ],
+    [
+     "to_duration_elapsed",
+     125.09999999999943
+    ],
+    [
+     "to_end",
+     125.09999999999943
+    ],
+    [
+     "iti_start",
+     125.09999999999943
+    ],
+    [
+     "iti_duration_elapsed",
+     125.19999999999942
+    ],
+    [
+     "iti_end",
+     125.19999999999942
+    ],
+    [
+     "trial_ready",
+     null
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "current_full_rep": 2,
+    "event_name": "01_AE_106.wav:0++T",
+    "np_start": 123.69999999999943,
+    "response": "spout_2",
+    "response_condition": 1,
+    "response_side": 2,
+    "response_time": 0.09999999999999432,
+    "response_ts": 124.04999999999943,
+    "s1_name": "01_AE_106.wav:0",
+    "s1idx": 0,
+    "s2_name": "",
+    "s2idx": -1,
+    "score": 1,
+    "stim_cat": "T",
+    "this_name": "01_AE_106.wav:0++T",
+    "trial_idx": 60,
+    "trial_is_repeat": 0,
+    "trial_number": 60,
+    "trial_start": 123.94999999999943,
+    "ts_stim": 124.44999999999943,
+    "ts_stim_1": 124.44999999999943,
+    "ts_stim_2": 124.44999999999943,
+    "wav_set_idx": 0
+   },
+   "short_poke": false,
+   "sync": [
+    [
+     124.44999999999943,
+     0.5
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 124.44999999999943
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "start": 124.44999999999943
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1779 @@
+{
+ "actions": [
+  [
+   "context_initialized",
+   null
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   0.0
+  ],
+  [
+   "trial_duration_elapsed",
+   0.6
+  ],
+  [
+   "trial_end",
+   0.3
+  ],
+  [
+   "iti_duration_elapsed",
+   0.7
+  ],
+  [
+   "iti_end",
+   0.7
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   0.7
+  ],
+  [
+   "trial_duration_elapsed",
+   1.2999999999999998
+  ],
+  [
+   "trial_end",
+   1.0
+  ],
+  [
+   "iti_duration_elapsed",
+   1.4
+  ],
+  [
+   "iti_end",
+   1.4
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   1.4
+  ],
+  [
+   "trial_duration_elapsed",
+   2.0
+  ],
+  [
+   "trial_end",
+   1.7
+  ],
+  [
+   "iti_duration_elapsed",
+   2.1
+  ],
+  [
+   "iti_end",
+   2.1
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   2.1
+  ],
+  [
+   "trial_duration_elapsed",
+   2.7
+  ],
+  [
+   "trial_end",
+   2.4
+  ],
+  [
+   "iti_duration_elapsed",
+   2.8000000000000003
+  ],
+  [
+   "iti_end",
+   2.8000000000000003
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   2.8000000000000003
+  ],
+  [
+   "trial_duration_elapsed",
+   3.4000000000000004
+  ],
+  [
+   "trial_end",
+   3.1
+  ],
+  [
+   "iti_duration_elapsed",
+   3.5000000000000004
+  ],
+  [
+   "iti_end",
+   3.5000000000000004
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   3.5000000000000004
+  ],
+  [
+   "trial_duration_elapsed",
+   4.1000000000000005
+  ],
+  [
+   "trial_end",
+   3.8000000000000003
+  ],
+  [
+   "iti_duration_elapsed",
+   4.2
+  ],
+  [
+   "iti_end",
+   4.2
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   4.2
+  ],
+  [
+   "trial_duration_elapsed",
+   4.8
+  ],
+  [
+   "trial_end",
+   4.5
+  ],
+  [
+   "iti_duration_elapsed",
+   4.8999999999999995
+  ],
+  [
+   "iti_end",
+   4.8999999999999995
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   4.8999999999999995
+  ],
+  [
+   "trial_duration_elapsed",
+   5.499999999999999
+  ],
+  [
+   "trial_end",
+   5.199999999999999
+  ],
+  [
+   "iti_duration_elapsed",
+   5.599999999999999
+  ],
+  [
+   "iti_end",
+   5.599999999999999
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   5.599999999999999
+  ],
+  [
+   "trial_duration_elapsed",
+   6.199999999999998
+  ],
+  [
+   "trial_end",
+   5.899999999999999
+  ],
+  [
+   "iti_duration_elapsed",
+   6.299999999999998
+  ],
+  [
+   "iti_end",
+   6.299999999999998
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   6.299999999999998
+  ],
+  [
+   "trial_duration_elapsed",
+   6.899999999999998
+  ],
+  [
+   "trial_end",
+   6.599999999999998
+  ],
+  [
+   "iti_duration_elapsed",
+   6.999999999999997
+  ],
+  [
+   "iti_end",
+   6.999999999999997
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   6.999999999999997
+  ],
+  [
+   "trial_duration_elapsed",
+   7.599999999999997
+  ],
+  [
+   "trial_end",
+   7.299999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   7.699999999999997
+  ],
+  [
+   "iti_end",
+   7.699999999999997
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   7.699999999999997
+  ],
+  [
+   "trial_duration_elapsed",
+   8.299999999999997
+  ],
+  [
+   "trial_end",
+   7.9999999999999964
+  ],
+  [
+   "iti_duration_elapsed",
+   8.399999999999997
+  ],
+  [
+   "iti_end",
+   8.399999999999997
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   8.399999999999997
+  ],
+  [
+   "trial_duration_elapsed",
+   8.999999999999996
+  ],
+  [
+   "trial_end",
+   8.699999999999998
+  ],
+  [
+   "iti_duration_elapsed",
+   9.099999999999996
+  ],
+  [
+   "iti_end",
+   9.099999999999996
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   9.099999999999996
+  ],
+  [
+   "trial_duration_elapsed",
+   9.699999999999996
+  ],
+  [
+   "trial_end",
+   9.399999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   9.799999999999995
+  ],
+  [
+   "iti_end",
+   9.799999999999995
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   9.799999999999995
+  ],
+  [
+   "trial_duration_elapsed",
+   10.399999999999995
+  ],
+  [
+   "trial_end",
+   10.099999999999996
+  ],
+  [
+   "iti_duration_elapsed",
+   10.499999999999995
+  ],
+  [
+   "iti_end",
+   10.499999999999995
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   10.499999999999995
+  ],
+  [
+   "trial_duration_elapsed",
+   11.099999999999994
+  ],
+  [
+   "trial_end",
+   10.799999999999995
+  ],
+  [
+   "iti_duration_elapsed",
+   11.199999999999994
+  ],
+  [
+   "iti_end",
+   11.199999999999994
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   11.199999999999994
+  ],
+  [
+   "trial_duration_elapsed",
+   11.799999999999994
+  ],
+  [
+   "trial_end",
+   11.499999999999995
+  ],
+  [
+   "iti_duration_elapsed",
+   11.899999999999993
+  ],
+  [
+   "iti_end",
+   11.899999999999993
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   11.899999999999993
+  ],
+  [
+   "trial_duration_elapsed",
+   12.499999999999993
+  ],
+  [
+   "trial_end",
+   12.199999999999994
+  ],
+  [
+   "iti_duration_elapsed",
+   12.599999999999993
+  ],
+  [
+   "iti_end",
+   12.599999999999993
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   12.599999999999993
+  ],
+  [
+   "trial_duration_elapsed",
+   13.199999999999992
+  ],
+  [
+   "trial_end",
+   12.899999999999993
+  ],
+  [
+   "iti_duration_elapsed",
+   13.299999999999992
+  ],
+  [
+   "iti_end",
+   13.299999999999992
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   13.299999999999992
+  ],
+  [
+   "trial_duration_elapsed",
+   13.899999999999991
+  ],
+  [
+   "trial_end",
+   13.599999999999993
+  ],
+  [
+   "iti_duration_elapsed",
+   13.999999999999991
+  ],
+  [
+   "iti_end",
+   13.999999999999991
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   13.999999999999991
+  ],
+  [
+   "trial_duration_elapsed",
+   14.59999999999999
+  ],
+  [
+   "trial_end",
+   14.299999999999992
+  ],
+  [
+   "iti_duration_elapsed",
+   14.69999999999999
+  ],
+  [
+   "iti_end",
+   14.69999999999999
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   14.69999999999999
+  ],
+  [
+   "trial_duration_elapsed",
+   15.29999999999999
+  ],
+  [
+   "trial_end",
+   14.999999999999991
+  ],
+  [
+   "iti_duration_elapsed",
+   15.39999999999999
+  ],
+  [
+   "iti_end",
+   15.39999999999999
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   15.39999999999999
+  ],
+  [
+   "trial_duration_elapsed",
+   15.99999999999999
+  ],
+  [
+   "trial_end",
+   15.69999999999999
+  ],
+  [
+   "iti_duration_elapsed",
+   16.09999999999999
+  ],
+  [
+   "iti_end",
+   16.09999999999999
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   16.09999999999999
+  ],
+  [
+   "trial_duration_elapsed",
+   16.699999999999992
+  ],
+  [
+   "trial_end",
+   16.39999999999999
+  ],
+  [
+   "iti_duration_elapsed",
+   16.799999999999994
+  ],
+  [
+   "iti_end",
+   16.799999999999994
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   16.799999999999994
+  ],
+  [
+   "trial_duration_elapsed",
+   17.399999999999995
+  ],
+  [
+   "trial_end",
+   17.099999999999994
+  ],
+  [
+   "iti_duration_elapsed",
+   17.499999999999996
+  ],
+  [
+   "iti_end",
+   17.499999999999996
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   17.499999999999996
+  ],
+  [
+   "trial_duration_elapsed",
+   18.099999999999998
+  ],
+  [
+   "trial_end",
+   17.799999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   18.2
+  ],
+  [
+   "iti_end",
+   18.2
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   18.2
+  ],
+  [
+   "trial_duration_elapsed",
+   18.8
+  ],
+  [
+   "trial_end",
+   18.5
+  ],
+  [
+   "iti_duration_elapsed",
+   18.900000000000002
+  ],
+  [
+   "iti_end",
+   18.900000000000002
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   18.900000000000002
+  ],
+  [
+   "trial_duration_elapsed",
+   19.500000000000004
+  ],
+  [
+   "trial_end",
+   19.200000000000003
+  ],
+  [
+   "iti_duration_elapsed",
+   19.600000000000005
+  ],
+  [
+   "iti_end",
+   19.600000000000005
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   19.600000000000005
+  ],
+  [
+   "trial_duration_elapsed",
+   20.200000000000006
+  ],
+  [
+   "trial_end",
+   19.900000000000006
+  ],
+  [
+   "iti_duration_elapsed",
+   20.300000000000008
+  ],
+  [
+   "iti_end",
+   20.300000000000008
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   20.300000000000008
+  ],
+  [
+   "trial_duration_elapsed",
+   20.90000000000001
+  ],
+  [
+   "trial_end",
+   20.60000000000001
+  ],
+  [
+   "iti_duration_elapsed",
+   21.00000000000001
+  ],
+  [
+   "iti_end",
+   21.00000000000001
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   21.00000000000001
+  ]
+ ],
+ "columns": [
+  "bandwidth",
+  "center",
+  "count",
+  "current_full_rep",
+  "duration",
+  "event_name",
+  "iti_duration",
+  "level",
+  "octaves",
+  "post_silence",
+  "pre_silence",
+  "primary_channel",
+  "ramp",
+  "random_seed",
+  "replace_background",
+  "snr",
+  "switch_channels",
+  "target_delay",
+  "this_frequency",
+  "this_level",
+  "this_name",
+  "trial_idx",
+  "trial_number",
+  "trial_reps",
+  "trial_start",
+  "ts_stim",
+  "wav_set_idx"
+ ],
+ "constant": {
+  "bandwidth": 0.25,
+  "center": 1000,
+  "count": 9,
+  "duration": 0.1,
+  "iti_duration": 0.1,
+  "level": 50,
+  "octaves": [
+   1
+  ],
+  "post_silence": 0.1,
+  "pre_silence": 0.1,
+  "primary_channel": 0,
+  "ramp": 10,
+  "random_seed": 0,
+  "replace_background": false,
+  "snr": 10,
+  "switch_channels": false,
+  "target_delay": 0.5,
+  "this_level": 50,
+  "trial_reps": 10
+ },
+ "trials": [
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "841:0",
+    "this_frequency": 841.0,
+    "this_name": "841:0",
+    "trial_idx": 1,
+    "trial_number": 1,
+    "trial_start": 0.0,
+    "ts_stim": 0.3,
+    "wav_set_idx": 3
+   },
+   "sync": [
+    [
+     1.0,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 0.3
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 0.3
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "595:0",
+    "this_frequency": 595.0,
+    "this_name": "595:0",
+    "trial_idx": 2,
+    "trial_number": 2,
+    "trial_start": 0.7,
+    "ts_stim": 1.0,
+    "wav_set_idx": 1
+   },
+   "sync": [
+    [
+     1.7,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 1.0
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 1.0
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "1682:0",
+    "this_frequency": 1682.0,
+    "this_name": "1682:0",
+    "trial_idx": 3,
+    "trial_number": 3,
+    "trial_start": 1.4,
+    "ts_stim": 1.7,
+    "wav_set_idx": 7
+   },
+   "sync": [
+    [
+     2.4,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 1.7
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 1.7
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "1414:0",
+    "this_frequency": 1414.0,
+    "this_name": "1414:0",
+    "trial_idx": 4,
+    "trial_number": 4,
+    "trial_start": 2.1,
+    "ts_stim": 2.4,
+    "wav_set_idx": 6
+   },
+   "sync": [
+    [
+     3.1,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 2.4
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 2.4
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "2000:0",
+    "this_frequency": 2000.0,
+    "this_name": "2000:0",
+    "trial_idx": 5,
+    "trial_number": 5,
+    "trial_start": 2.8000000000000003,
+    "ts_stim": 3.1,
+    "wav_set_idx": 8
+   },
+   "sync": [
+    [
+     3.8000000000000003,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 3.1
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 3.1
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "500:0",
+    "this_frequency": 500.0,
+    "this_name": "500:0",
+    "trial_idx": 6,
+    "trial_number": 6,
+    "trial_start": 3.5000000000000004,
+    "ts_stim": 3.8000000000000003,
+    "wav_set_idx": 0
+   },
+   "sync": [
+    [
+     4.5,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 3.8000000000000003
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 3.8000000000000003
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "1000:0",
+    "this_frequency": 1000.0,
+    "this_name": "1000:0",
+    "trial_idx": 7,
+    "trial_number": 7,
+    "trial_start": 4.2,
+    "ts_stim": 4.5,
+    "wav_set_idx": 4
+   },
+   "sync": [
+    [
+     5.199999999999999,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 4.5
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 4.5
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "707:0",
+    "this_frequency": 707.0,
+    "this_name": "707:0",
+    "trial_idx": 8,
+    "trial_number": 8,
+    "trial_start": 4.8999999999999995,
+    "ts_stim": 5.199999999999999,
+    "wav_set_idx": 2
+   },
+   "sync": [
+    [
+     5.899999999999999,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 5.199999999999999
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 5.199999999999999
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 1,
+    "event_name": "1189:0",
+    "this_frequency": 1189.0,
+    "this_name": "1189:0",
+    "trial_idx": 9,
+    "trial_number": 9,
+    "trial_start": 5.599999999999999,
+    "ts_stim": 5.899999999999999,
+    "wav_set_idx": 5
+   },
+   "sync": [
+    [
+     6.599999999999998,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 5.899999999999999
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 5.899999999999999
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "1414:0",
+    "this_frequency": 1414.0,
+    "this_name": "1414:0",
+    "trial_idx": 10,
+    "trial_number": 10,
+    "trial_start": 6.299999999999998,
+    "ts_stim": 6.599999999999998,
+    "wav_set_idx": 6
+   },
+   "sync": [
+    [
+     7.299999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 6.599999999999998
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 6.599999999999998
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "2000:0",
+    "this_frequency": 2000.0,
+    "this_name": "2000:0",
+    "trial_idx": 11,
+    "trial_number": 11,
+    "trial_start": 6.999999999999997,
+    "ts_stim": 7.299999999999997,
+    "wav_set_idx": 8
+   },
+   "sync": [
+    [
+     7.9999999999999964,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 7.299999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 7.299999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "500:0",
+    "this_frequency": 500.0,
+    "this_name": "500:0",
+    "trial_idx": 12,
+    "trial_number": 12,
+    "trial_start": 7.699999999999997,
+    "ts_stim": 7.9999999999999964,
+    "wav_set_idx": 0
+   },
+   "sync": [
+    [
+     8.699999999999998,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 7.9999999999999964
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 7.9999999999999964
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "841:0",
+    "this_frequency": 841.0,
+    "this_name": "841:0",
+    "trial_idx": 13,
+    "trial_number": 13,
+    "trial_start": 8.399999999999997,
+    "ts_stim": 8.699999999999998,
+    "wav_set_idx": 3
+   },
+   "sync": [
+    [
+     9.399999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 8.699999999999998
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 8.699999999999998
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "1682:0",
+    "this_frequency": 1682.0,
+    "this_name": "1682:0",
+    "trial_idx": 14,
+    "trial_number": 14,
+    "trial_start": 9.099999999999996,
+    "ts_stim": 9.399999999999997,
+    "wav_set_idx": 7
+   },
+   "sync": [
+    [
+     10.099999999999996,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 9.399999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 9.399999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "707:0",
+    "this_frequency": 707.0,
+    "this_name": "707:0",
+    "trial_idx": 15,
+    "trial_number": 15,
+    "trial_start": 9.799999999999995,
+    "ts_stim": 10.099999999999996,
+    "wav_set_idx": 2
+   },
+   "sync": [
+    [
+     10.799999999999995,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 10.099999999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 10.099999999999996
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "595:0",
+    "this_frequency": 595.0,
+    "this_name": "595:0",
+    "trial_idx": 16,
+    "trial_number": 16,
+    "trial_start": 10.499999999999995,
+    "ts_stim": 10.799999999999995,
+    "wav_set_idx": 1
+   },
+   "sync": [
+    [
+     11.499999999999995,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 10.799999999999995
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 10.799999999999995
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "1000:0",
+    "this_frequency": 1000.0,
+    "this_name": "1000:0",
+    "trial_idx": 17,
+    "trial_number": 17,
+    "trial_start": 11.199999999999994,
+    "ts_stim": 11.499999999999995,
+    "wav_set_idx": 4
+   },
+   "sync": [
+    [
+     12.199999999999994,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 11.499999999999995
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 11.499999999999995
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 2,
+    "event_name": "1189:0",
+    "this_frequency": 1189.0,
+    "this_name": "1189:0",
+    "trial_idx": 18,
+    "trial_number": 18,
+    "trial_start": 11.899999999999993,
+    "ts_stim": 12.199999999999994,
+    "wav_set_idx": 5
+   },
+   "sync": [
+    [
+     12.899999999999993,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 12.199999999999994
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 12.199999999999994
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "1189:0",
+    "this_frequency": 1189.0,
+    "this_name": "1189:0",
+    "trial_idx": 19,
+    "trial_number": 19,
+    "trial_start": 12.599999999999993,
+    "ts_stim": 12.899999999999993,
+    "wav_set_idx": 5
+   },
+   "sync": [
+    [
+     13.599999999999993,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 12.899999999999993
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 12.899999999999993
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "595:0",
+    "this_frequency": 595.0,
+    "this_name": "595:0",
+    "trial_idx": 20,
+    "trial_number": 20,
+    "trial_start": 13.299999999999992,
+    "ts_stim": 13.599999999999993,
+    "wav_set_idx": 1
+   },
+   "sync": [
+    [
+     14.299999999999992,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 13.599999999999993
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 13.599999999999993
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "1000:0",
+    "this_frequency": 1000.0,
+    "this_name": "1000:0",
+    "trial_idx": 21,
+    "trial_number": 21,
+    "trial_start": 13.999999999999991,
+    "ts_stim": 14.299999999999992,
+    "wav_set_idx": 4
+   },
+   "sync": [
+    [
+     14.999999999999991,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 14.299999999999992
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 14.299999999999992
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "707:0",
+    "this_frequency": 707.0,
+    "this_name": "707:0",
+    "trial_idx": 22,
+    "trial_number": 22,
+    "trial_start": 14.69999999999999,
+    "ts_stim": 14.999999999999991,
+    "wav_set_idx": 2
+   },
+   "sync": [
+    [
+     15.69999999999999,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 14.999999999999991
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 14.999999999999991
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "841:0",
+    "this_frequency": 841.0,
+    "this_name": "841:0",
+    "trial_idx": 23,
+    "trial_number": 23,
+    "trial_start": 15.39999999999999,
+    "ts_stim": 15.69999999999999,
+    "wav_set_idx": 3
+   },
+   "sync": [
+    [
+     16.39999999999999,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 15.69999999999999
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 15.69999999999999
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "1682:0",
+    "this_frequency": 1682.0,
+    "this_name": "1682:0",
+    "trial_idx": 24,
+    "trial_number": 24,
+    "trial_start": 16.09999999999999,
+    "ts_stim": 16.39999999999999,
+    "wav_set_idx": 7
+   },
+   "sync": [
+    [
+     17.099999999999994,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 16.39999999999999
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 16.39999999999999
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "1414:0",
+    "this_frequency": 1414.0,
+    "this_name": "1414:0",
+    "trial_idx": 25,
+    "trial_number": 25,
+    "trial_start": 16.799999999999994,
+    "ts_stim": 17.099999999999994,
+    "wav_set_idx": 6
+   },
+   "sync": [
+    [
+     17.799999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 17.099999999999994
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 17.099999999999994
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "2000:0",
+    "this_frequency": 2000.0,
+    "this_name": "2000:0",
+    "trial_idx": 26,
+    "trial_number": 26,
+    "trial_start": 17.499999999999996,
+    "ts_stim": 17.799999999999997,
+    "wav_set_idx": 8
+   },
+   "sync": [
+    [
+     18.5,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 17.799999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 17.799999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 3,
+    "event_name": "500:0",
+    "this_frequency": 500.0,
+    "this_name": "500:0",
+    "trial_idx": 27,
+    "trial_number": 27,
+    "trial_start": 18.2,
+    "ts_stim": 18.5,
+    "wav_set_idx": 0
+   },
+   "sync": [
+    [
+     19.200000000000003,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 18.5
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 18.5
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 4,
+    "event_name": "595:0",
+    "this_frequency": 595.0,
+    "this_name": "595:0",
+    "trial_idx": 28,
+    "trial_number": 28,
+    "trial_start": 18.900000000000002,
+    "ts_stim": 19.200000000000003,
+    "wav_set_idx": 1
+   },
+   "sync": [
+    [
+     19.900000000000006,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 19.200000000000003
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 19.200000000000003
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 4,
+    "event_name": "1414:0",
+    "this_frequency": 1414.0,
+    "this_name": "1414:0",
+    "trial_idx": 29,
+    "trial_number": 29,
+    "trial_start": 19.600000000000005,
+    "ts_stim": 19.900000000000006,
+    "wav_set_idx": 6
+   },
+   "sync": [
+    [
+     20.60000000000001,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 19.900000000000006
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 19.900000000000006
+    }
+   ]
+  },
+  {
+   "log": {
+    "current_full_rep": 4,
+    "event_name": "1000:0",
+    "this_frequency": 1000.0,
+    "this_name": "1000:0",
+    "trial_idx": 30,
+    "trial_number": 30,
+    "trial_start": 20.300000000000008,
+    "ts_stim": 20.60000000000001,
+    "wav_set_idx": 4
+   },
+   "sync": [
+    [
+     21.30000000000001,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 20.60000000000001
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 14400,
+     "start": 20.60000000000001
+    }
+   ]
+  }
+ ]
+}

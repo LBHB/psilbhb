@@ -20,8 +20,10 @@ Each paradigm runs with its saved settings and with settings that give it
 more stimuli to choose from (more frequencies, distractors and probe
 trials), under each repeat mode.
 
-NFB plays the lab's sound libraries. Here it gets folders of generated
-sounds, as many as its saved settings index into.
+NFB, NFC and the vowel paradigms play the lab's sound libraries. Here they
+get folders of generated sounds (the `sounds` fixture in conftest), as many
+as their saved settings index into. NFC's continuous background is kept
+too (`test_background`).
 
 If a change is intended, rewrite the golden files with
 `pytest tests/test_behavior_golden.py --update-golden` and review the diff.
@@ -61,6 +63,15 @@ NFB_SOUNDS = {
     'bg_path': '"{sounds}/bg"',
     'prb_bg_path': '"{sounds}/prb"',
 }
+VOWEL_SOUNDS = {'sound_path': '"{sounds}/vowels"'}
+NFC_SOUNDS = {
+    'fg_path': '"{sounds}/fg"',
+    'bg_path': '"{sounds}/bg"',
+    'background_sound_path': '"{sounds}/bignat"',
+    'background_duration': '1',
+    'background_pre_silence': '0.25',
+    'background_post_silence': '0.25',
+}
 SESSIONS = {
     ('AMF', 'saved'): {},
     ('AMF', 'varied'): {
@@ -87,7 +98,44 @@ SESSIONS = {
         # FgBgSet divides by zero if none are left.
         'fg_level': '[60, 65]',
     },
+    ('VOW', 'saved'): VOWEL_SOUNDS,
+    ('VOW', 'varied'): {
+        **VOWEL_SOUNDS,
+        'target_set': "['01_AE_106', '13_EH_106+07_EE_106']",
+        'non_target_set': "['10_OO_106', '07_EE_106+01_AE_106']",
+        'catch_set': "['04_AW_106+07_EE_106']",
+        'switch_channels': 'Yes',
+        'tar_to_cat_ratio': '2',
+    },
+    # VGN has no saved preferences: its saved session runs on the defaults.
+    ('VGN', 'saved'): VOWEL_SOUNDS,
+    ('VGN', 'varied'): {
+        **VOWEL_SOUNDS,
+        'target_set': "['01_AE_106', '13_EH_106']",
+        'non_target_set': "['10_OO_106', '07_EE_106']",
+        'catch_set': "['04_AW_106']",
+        'nogo_attenuation': '10',
+        'repeat_count': '1',
+    },
+    # NFC has no saved preferences either. Its continuous background
+    # (BigNat, prefixed background_) plays 1 s sounds rather than its 18 s
+    # default so the tests stay quick.
+    ('NFC', 'saved'): NFC_SOUNDS,
+    ('NFC', 'varied'): {
+        **NFC_SOUNDS,
+        'fg_range': '[0, 1]',
+        'bg_range': '[0, 1]',
+        'fg_level': '[55, 65]',
+        'bg_level': '[55]',
+        'fg_switch_channels': 'True',
+        'background_fit_range': 'slice(2, 8)',
+        'background_test_range': 'slice(0, 2)',
+        'background_test_reps': '2',
+    },
 }
+
+#: Paradigms with a continuous background, and how much of it is kept.
+BACKGROUND_DURATION = 2.5
 
 #: psilbhb's repeat_incorrect choices.
 REPEAT_MODES = ['No', 'Early only', 'Yes']
@@ -125,6 +173,9 @@ def to_json(value, sounds):
         return 'nan'
     if isinstance(value, str):
         return value.replace(sounds.as_posix(), '<sounds>')
+    if isinstance(value, slice):
+        # e.g., BigNat's fit_range.
+        return repr(value)
     if hasattr(value, 'name') and hasattr(value, 'value'):  # Enum
         return f'{type(value).__name__}.{value.name}'
     return value
@@ -194,11 +245,6 @@ def compact(trials, sounds):
     return {'columns': columns, 'constant': constant, 'trials': trials}
 
 
-@pytest.fixture
-def update(request):
-    return request.config.getoption('--update-golden')
-
-
 def check_json(path, actual, update):
     if update:
         GOLDEN.mkdir(exist_ok=True)
@@ -252,15 +298,19 @@ def pick_stimuli(waveforms):
     return picked
 
 
-@pytest.mark.parametrize('paradigm', sorted({p for p, _ in SESSIONS}))
-def test_stimuli(paradigm, monkeypatch, sounds, update):
-    session = load(paradigm, 'varied', monkeypatch, sounds)
-    try:
-        _, waveforms = run_session(session, n_trials=20)
-    finally:
-        session.stop()
-    picked = pick_stimuli(waveforms)
-    path = GOLDEN / f'stimuli-{paradigm}.npz'
+def assert_samples_equal(actual, expected, label):
+    actual = np.asarray(actual, dtype='float32')
+    assert actual.shape == expected.shape, label
+    scale = max(np.abs(expected).max(), 1e-12)
+    np.testing.assert_allclose(actual, expected, rtol=1e-5,
+                               atol=1e-6 * scale, err_msg=label)
+
+
+def check_stimuli(path, picked, update):
+    '''
+    Compare the stimuli `picked` (wav_set_idx to samples) with the golden
+    copy at `path`.
+    '''
     if update:
         GOLDEN.mkdir(exist_ok=True)
         np.savez_compressed(
@@ -272,10 +322,49 @@ def test_stimuli(paradigm, monkeypatch, sounds, update):
     assert float(golden['fs']) == harness.FS
     assert list(golden['wav_set_idx']) == list(picked)
     for i, (idx, samples) in enumerate(picked.items()):
-        expected = golden[f'stim_{i}']
-        actual = np.asarray(samples, dtype='float32')
-        assert actual.shape == expected.shape, idx
-        scale = max(np.abs(expected).max(), 1e-12)
-        np.testing.assert_allclose(actual, expected, rtol=1e-5,
-                                   atol=1e-6 * scale,
-                                   err_msg=f'wav_set_idx {idx}')
+        assert_samples_equal(samples, golden[f'stim_{i}'],
+                             f'wav_set_idx {idx}')
+
+
+@pytest.mark.parametrize('paradigm', sorted({p for p, _ in SESSIONS}))
+def test_stimuli(paradigm, monkeypatch, sounds, update):
+    session = load(paradigm, 'varied', monkeypatch, sounds)
+    try:
+        _, waveforms = run_session(session, n_trials=20)
+    finally:
+        session.stop()
+    check_stimuli(GOLDEN / f'stimuli-{paradigm}.npz',
+                  pick_stimuli(waveforms), update)
+
+
+def check_background(name, session, sounds, update):
+    '''
+    Compare the first `BACKGROUND_DURATION` seconds of the session's
+    continuous background, and the events it logs, with the golden copies
+    (`background-<name>.npz` and `.json`).
+    '''
+    samples = session.background(BACKGROUND_DURATION)
+    assert samples is not None, 'the paradigm has no continuous background'
+    logged = to_json(session.controller.h_logged, sounds)
+    npz = GOLDEN / f'background-{name}.npz'
+    if update:
+        np.savez_compressed(npz, fs=harness.FS,
+                            samples=samples.astype('float32'))
+    expected_logged = check_json(GOLDEN / f'background-{name}.json', logged,
+                                 update)
+    golden = np.load(npz)
+    assert float(golden['fs']) == harness.FS
+    assert_samples_equal(samples, golden['samples'], 'background')
+    assert logged == expected_logged
+
+
+@pytest.mark.parametrize('paradigm', ['NFC'])
+def test_background(paradigm, monkeypatch, sounds, update):
+    '''
+    The continuous background, which plays across trials.
+    '''
+    session = load(paradigm, 'varied', monkeypatch, sounds)
+    try:
+        check_background(paradigm, session, sounds, update)
+    finally:
+        session.stop()

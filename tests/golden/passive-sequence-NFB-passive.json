@@ -1,0 +1,2094 @@
+{
+ "actions": [
+  [
+   "context_initialized",
+   null
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   0.0
+  ],
+  [
+   "trial_duration_elapsed",
+   2.3
+  ],
+  [
+   "trial_end",
+   0.3
+  ],
+  [
+   "iti_duration_elapsed",
+   2.8
+  ],
+  [
+   "iti_end",
+   2.8
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   2.8
+  ],
+  [
+   "trial_duration_elapsed",
+   5.1
+  ],
+  [
+   "trial_end",
+   3.0999999999999996
+  ],
+  [
+   "iti_duration_elapsed",
+   5.6
+  ],
+  [
+   "iti_end",
+   5.6
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   5.6
+  ],
+  [
+   "trial_duration_elapsed",
+   7.8999999999999995
+  ],
+  [
+   "trial_end",
+   5.8999999999999995
+  ],
+  [
+   "iti_duration_elapsed",
+   8.399999999999999
+  ],
+  [
+   "iti_end",
+   8.399999999999999
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   8.399999999999999
+  ],
+  [
+   "trial_duration_elapsed",
+   10.7
+  ],
+  [
+   "trial_end",
+   8.7
+  ],
+  [
+   "iti_duration_elapsed",
+   11.2
+  ],
+  [
+   "iti_end",
+   11.2
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   11.2
+  ],
+  [
+   "trial_duration_elapsed",
+   13.5
+  ],
+  [
+   "trial_end",
+   11.5
+  ],
+  [
+   "iti_duration_elapsed",
+   14.0
+  ],
+  [
+   "iti_end",
+   14.0
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   14.0
+  ],
+  [
+   "trial_duration_elapsed",
+   16.3
+  ],
+  [
+   "trial_end",
+   14.3
+  ],
+  [
+   "iti_duration_elapsed",
+   16.8
+  ],
+  [
+   "iti_end",
+   16.8
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   16.8
+  ],
+  [
+   "trial_duration_elapsed",
+   19.1
+  ],
+  [
+   "trial_end",
+   17.1
+  ],
+  [
+   "iti_duration_elapsed",
+   19.6
+  ],
+  [
+   "iti_end",
+   19.6
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   19.6
+  ],
+  [
+   "trial_duration_elapsed",
+   21.900000000000002
+  ],
+  [
+   "trial_end",
+   19.900000000000002
+  ],
+  [
+   "iti_duration_elapsed",
+   22.400000000000002
+  ],
+  [
+   "iti_end",
+   22.400000000000002
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   22.400000000000002
+  ],
+  [
+   "trial_duration_elapsed",
+   24.700000000000003
+  ],
+  [
+   "trial_end",
+   22.700000000000003
+  ],
+  [
+   "iti_duration_elapsed",
+   25.200000000000003
+  ],
+  [
+   "iti_end",
+   25.200000000000003
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   25.200000000000003
+  ],
+  [
+   "trial_duration_elapsed",
+   27.500000000000004
+  ],
+  [
+   "trial_end",
+   25.500000000000004
+  ],
+  [
+   "iti_duration_elapsed",
+   28.000000000000004
+  ],
+  [
+   "iti_end",
+   28.000000000000004
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   28.000000000000004
+  ],
+  [
+   "trial_duration_elapsed",
+   30.300000000000004
+  ],
+  [
+   "trial_end",
+   28.300000000000004
+  ],
+  [
+   "iti_duration_elapsed",
+   30.800000000000004
+  ],
+  [
+   "iti_end",
+   30.800000000000004
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   30.800000000000004
+  ],
+  [
+   "trial_duration_elapsed",
+   33.1
+  ],
+  [
+   "trial_end",
+   31.100000000000005
+  ],
+  [
+   "iti_duration_elapsed",
+   33.6
+  ],
+  [
+   "iti_end",
+   33.6
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   33.6
+  ],
+  [
+   "trial_duration_elapsed",
+   35.9
+  ],
+  [
+   "trial_end",
+   33.9
+  ],
+  [
+   "iti_duration_elapsed",
+   36.4
+  ],
+  [
+   "iti_end",
+   36.4
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   36.4
+  ],
+  [
+   "trial_duration_elapsed",
+   38.699999999999996
+  ],
+  [
+   "trial_end",
+   36.699999999999996
+  ],
+  [
+   "iti_duration_elapsed",
+   39.199999999999996
+  ],
+  [
+   "iti_end",
+   39.199999999999996
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   39.199999999999996
+  ],
+  [
+   "trial_duration_elapsed",
+   41.49999999999999
+  ],
+  [
+   "trial_end",
+   39.49999999999999
+  ],
+  [
+   "iti_duration_elapsed",
+   41.99999999999999
+  ],
+  [
+   "iti_end",
+   41.99999999999999
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   41.99999999999999
+  ],
+  [
+   "trial_duration_elapsed",
+   44.29999999999999
+  ],
+  [
+   "trial_end",
+   42.29999999999999
+  ],
+  [
+   "iti_duration_elapsed",
+   44.79999999999999
+  ],
+  [
+   "iti_end",
+   44.79999999999999
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   44.79999999999999
+  ],
+  [
+   "trial_duration_elapsed",
+   47.09999999999999
+  ],
+  [
+   "trial_end",
+   45.09999999999999
+  ],
+  [
+   "iti_duration_elapsed",
+   47.59999999999999
+  ],
+  [
+   "iti_end",
+   47.59999999999999
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   47.59999999999999
+  ],
+  [
+   "trial_duration_elapsed",
+   49.899999999999984
+  ],
+  [
+   "trial_end",
+   47.899999999999984
+  ],
+  [
+   "iti_duration_elapsed",
+   50.399999999999984
+  ],
+  [
+   "iti_end",
+   50.399999999999984
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   50.399999999999984
+  ],
+  [
+   "trial_duration_elapsed",
+   52.69999999999998
+  ],
+  [
+   "trial_end",
+   50.69999999999998
+  ],
+  [
+   "iti_duration_elapsed",
+   53.19999999999998
+  ],
+  [
+   "iti_end",
+   53.19999999999998
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   53.19999999999998
+  ],
+  [
+   "trial_duration_elapsed",
+   55.49999999999998
+  ],
+  [
+   "trial_end",
+   53.49999999999998
+  ],
+  [
+   "iti_duration_elapsed",
+   55.99999999999998
+  ],
+  [
+   "iti_end",
+   55.99999999999998
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   55.99999999999998
+  ],
+  [
+   "trial_duration_elapsed",
+   58.299999999999976
+  ],
+  [
+   "trial_end",
+   56.299999999999976
+  ],
+  [
+   "iti_duration_elapsed",
+   58.799999999999976
+  ],
+  [
+   "iti_end",
+   58.799999999999976
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   58.799999999999976
+  ],
+  [
+   "trial_duration_elapsed",
+   61.09999999999997
+  ],
+  [
+   "trial_end",
+   59.09999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   61.59999999999997
+  ],
+  [
+   "iti_end",
+   61.59999999999997
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   61.59999999999997
+  ],
+  [
+   "trial_duration_elapsed",
+   63.89999999999997
+  ],
+  [
+   "trial_end",
+   61.89999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   64.39999999999998
+  ],
+  [
+   "iti_end",
+   64.39999999999998
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   64.39999999999998
+  ],
+  [
+   "trial_duration_elapsed",
+   66.69999999999997
+  ],
+  [
+   "trial_end",
+   64.69999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   67.19999999999997
+  ],
+  [
+   "iti_end",
+   67.19999999999997
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   67.19999999999997
+  ],
+  [
+   "trial_duration_elapsed",
+   69.49999999999997
+  ],
+  [
+   "trial_end",
+   67.49999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   69.99999999999997
+  ],
+  [
+   "iti_end",
+   69.99999999999997
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   69.99999999999997
+  ],
+  [
+   "trial_duration_elapsed",
+   72.29999999999997
+  ],
+  [
+   "trial_end",
+   70.29999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   72.79999999999997
+  ],
+  [
+   "iti_end",
+   72.79999999999997
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   72.79999999999997
+  ],
+  [
+   "trial_duration_elapsed",
+   75.09999999999997
+  ],
+  [
+   "trial_end",
+   73.09999999999997
+  ],
+  [
+   "iti_duration_elapsed",
+   75.59999999999997
+  ],
+  [
+   "iti_end",
+   75.59999999999997
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   75.59999999999997
+  ],
+  [
+   "trial_duration_elapsed",
+   77.89999999999996
+  ],
+  [
+   "trial_end",
+   75.89999999999996
+  ],
+  [
+   "iti_duration_elapsed",
+   78.39999999999996
+  ],
+  [
+   "iti_end",
+   78.39999999999996
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   78.39999999999996
+  ],
+  [
+   "trial_duration_elapsed",
+   80.69999999999996
+  ],
+  [
+   "trial_end",
+   78.69999999999996
+  ],
+  [
+   "iti_duration_elapsed",
+   81.19999999999996
+  ],
+  [
+   "iti_end",
+   81.19999999999996
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   81.19999999999996
+  ],
+  [
+   "trial_duration_elapsed",
+   83.49999999999996
+  ],
+  [
+   "trial_end",
+   81.49999999999996
+  ],
+  [
+   "iti_duration_elapsed",
+   83.99999999999996
+  ],
+  [
+   "iti_end",
+   83.99999999999996
+  ],
+  [
+   "trial_ready",
+   null
+  ],
+  [
+   "trial_start",
+   83.99999999999996
+  ]
+ ],
+ "columns": [
+  "SA",
+  "bg_channel",
+  "bg_duration",
+  "bg_i",
+  "bg_level",
+  "bg_name",
+  "bg_path",
+  "bg_range",
+  "combinations",
+  "contra_n",
+  "current_full_rep",
+  "diotic_n",
+  "duration",
+  "event_name",
+  "fg_channel",
+  "fg_choice_trials",
+  "fg_delay",
+  "fg_duration",
+  "fg_i",
+  "fg_level",
+  "fg_name",
+  "fg_path",
+  "fg_range",
+  "fg_switch_channels",
+  "ipsi_n",
+  "iti_duration",
+  "migrate_fraction",
+  "migrate_start",
+  "migrate_stop",
+  "migrate_trial",
+  "norm_fixed_scale",
+  "normalization",
+  "prb_bg_path",
+  "prb_bg_range",
+  "prb_f",
+  "primary_channel",
+  "ramp",
+  "random_seed",
+  "replace_background",
+  "response_condition",
+  "response_window",
+  "reward_ambiguous_frac",
+  "reward_durations",
+  "snr",
+  "spatial_attention_block",
+  "spatial_attention_catch_ratio",
+  "spatial_attention_locus",
+  "spatial_attention_start_chan",
+  "target_delay",
+  "this_bg_level",
+  "this_fg_level",
+  "this_snr",
+  "trial_cat",
+  "trial_idx",
+  "trial_is_repeat",
+  "trial_number",
+  "trial_reps",
+  "trial_start",
+  "ts_stim",
+  "wav_set_idx"
+ ],
+ "constant": {
+  "SA": 0,
+  "bg_channel": -1,
+  "bg_duration": 2.0,
+  "bg_level": [
+   0,
+   55
+  ],
+  "bg_path": "<sounds>/bg",
+  "bg_range": [
+   10,
+   12,
+   24
+  ],
+  "combinations": "all",
+  "contra_n": 0,
+  "current_full_rep": 1,
+  "diotic_n": 1,
+  "duration": 2.0,
+  "fg_choice_trials": 0,
+  "fg_delay": 0.2,
+  "fg_duration": 2.0,
+  "fg_level": [
+   0,
+   40,
+   45,
+   50,
+   55
+  ],
+  "fg_path": "<sounds>/fg",
+  "fg_range": [
+   9,
+   12
+  ],
+  "fg_switch_channels": true,
+  "ipsi_n": 0,
+  "iti_duration": 0.5,
+  "migrate_fraction": 0.0,
+  "migrate_start": 0.1,
+  "migrate_stop": 0.6,
+  "migrate_trial": false,
+  "norm_fixed_scale": 1,
+  "normalization": "rms",
+  "prb_bg_path": "",
+  "prb_bg_range": [],
+  "prb_f": -1,
+  "primary_channel": 0,
+  "ramp": 10,
+  "random_seed": 591,
+  "replace_background": false,
+  "response_window": [
+   0.0,
+   1.0
+  ],
+  "reward_ambiguous_frac": 0.5,
+  "reward_durations": [],
+  "spatial_attention_block": 0,
+  "spatial_attention_catch_ratio": 0.1,
+  "spatial_attention_locus": 0,
+  "spatial_attention_start_chan": 0,
+  "target_delay": 0,
+  "trial_is_repeat": 0,
+  "trial_reps": 10
+ },
+ "trials": [
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_12_fg12-0.2-2-2-n15dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": 40,
+    "this_bg_level": 0,
+    "this_fg_level": 40,
+    "this_snr": 40,
+    "trial_cat": "normal",
+    "trial_idx": 1,
+    "trial_number": 1,
+    "trial_start": 0.0,
+    "ts_stim": 0.3,
+    "wav_set_idx": 51
+   },
+   "sync": [
+    [
+     3.0999999999999996,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 0.3
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 0.3
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_09_fg09-0.2-2-1-n10dB",
+    "fg_channel": 0,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 1,
+    "snr": 45,
+    "this_bg_level": 0,
+    "this_fg_level": 45,
+    "this_snr": 45,
+    "trial_cat": "normal",
+    "trial_idx": 2,
+    "trial_number": 2,
+    "trial_start": 2.8,
+    "ts_stim": 3.0999999999999996,
+    "wav_set_idx": 52
+   },
+   "sync": [
+    [
+     5.8999999999999995,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 3.0999999999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 3.0999999999999996
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 2,
+    "bg_name": "bg24.wav",
+    "event_name": "bg24-0-2-0_12_fg12-0.2-2-1-n5dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": -5,
+    "this_bg_level": 55,
+    "this_fg_level": 50,
+    "this_snr": -5,
+    "trial_cat": "normal",
+    "trial_idx": 3,
+    "trial_number": 3,
+    "trial_start": 5.6,
+    "ts_stim": 5.8999999999999995,
+    "wav_set_idx": 29
+   },
+   "sync": [
+    [
+     8.7,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 5.8999999999999995
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 5.8999999999999995
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 1,
+    "bg_name": "bg12.wav",
+    "event_name": "bg12-0-2-0_09_fg09-0.2-2-1-0dB",
+    "fg_channel": 0,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 1,
+    "snr": 0,
+    "this_bg_level": 55,
+    "this_fg_level": 55,
+    "this_snr": 0,
+    "trial_cat": "normal",
+    "trial_idx": 4,
+    "trial_number": 4,
+    "trial_start": 8.399999999999999,
+    "ts_stim": 8.7,
+    "wav_set_idx": 38
+   },
+   "sync": [
+    [
+     11.5,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 8.7
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 8.7
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 1,
+    "bg_name": "bg12.wav",
+    "event_name": "bg12-0-2-0_12_fg12-0.2-2-1-n10dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": -10,
+    "this_bg_level": 55,
+    "this_fg_level": 45,
+    "this_snr": -10,
+    "trial_cat": "normal",
+    "trial_idx": 5,
+    "trial_number": 5,
+    "trial_start": 11.2,
+    "ts_stim": 11.5,
+    "wav_set_idx": 15
+   },
+   "sync": [
+    [
+     14.3,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 11.5
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 11.5
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 2,
+    "bg_name": "bg24.wav",
+    "event_name": "bg24-0-2-0_12_fg12-0.2-2-2-0dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": 0,
+    "this_bg_level": 55,
+    "this_fg_level": 55,
+    "this_snr": 0,
+    "trial_cat": "normal",
+    "trial_idx": 6,
+    "trial_number": 6,
+    "trial_start": 14.0,
+    "ts_stim": 14.3,
+    "wav_set_idx": 47
+   },
+   "sync": [
+    [
+     17.1,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 14.3
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 14.3
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 2,
+    "bg_name": "bg24.wav",
+    "event_name": "bg24-0-2-0_12_fg12-0.2-2-2-n15dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": -15,
+    "this_bg_level": 55,
+    "this_fg_level": 40,
+    "this_snr": -15,
+    "trial_cat": "normal",
+    "trial_idx": 7,
+    "trial_number": 7,
+    "trial_start": 16.8,
+    "ts_stim": 17.1,
+    "wav_set_idx": 11
+   },
+   "sync": [
+    [
+     19.900000000000002,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 17.1
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 17.1
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 1,
+    "bg_name": "bg12.wav",
+    "event_name": "bg12-0-2-0_12_fg12-0.2-2-2-n5dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": -5,
+    "this_bg_level": 55,
+    "this_fg_level": 50,
+    "this_snr": -5,
+    "trial_cat": "normal",
+    "trial_idx": 8,
+    "trial_number": 8,
+    "trial_start": 19.6,
+    "ts_stim": 19.900000000000002,
+    "wav_set_idx": 33
+   },
+   "sync": [
+    [
+     22.700000000000003,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 19.900000000000002
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 19.900000000000002
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "bg10-0-2-0_09_fg09-0.2-2-2-0dB",
+    "fg_channel": 1,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 2,
+    "snr": 0,
+    "this_bg_level": 55,
+    "this_fg_level": 55,
+    "this_snr": 0,
+    "trial_cat": "normal",
+    "trial_idx": 9,
+    "trial_number": 9,
+    "trial_start": 22.400000000000002,
+    "ts_stim": 22.700000000000003,
+    "wav_set_idx": 42
+   },
+   "sync": [
+    [
+     25.500000000000004,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 22.700000000000003
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 22.700000000000003
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 2,
+    "bg_name": "bg24.wav",
+    "event_name": "bg24-0-2-0_12_fg12-0.2-2-2-n10dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": -10,
+    "this_bg_level": 55,
+    "this_fg_level": 45,
+    "this_snr": -10,
+    "trial_cat": "normal",
+    "trial_idx": 10,
+    "trial_number": 10,
+    "trial_start": 25.200000000000003,
+    "ts_stim": 25.500000000000004,
+    "wav_set_idx": 23
+   },
+   "sync": [
+    [
+     28.300000000000004,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 25.500000000000004
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 25.500000000000004
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "bg10-0-2-0_12_fg12-0.2-2-1-n5dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": -5,
+    "this_bg_level": 55,
+    "this_fg_level": 50,
+    "this_snr": -5,
+    "trial_cat": "normal",
+    "trial_idx": 11,
+    "trial_number": 11,
+    "trial_start": 28.000000000000004,
+    "ts_stim": 28.300000000000004,
+    "wav_set_idx": 25
+   },
+   "sync": [
+    [
+     31.100000000000005,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 28.300000000000004
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 28.300000000000004
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 1,
+    "bg_name": "bg12.wav",
+    "event_name": "bg12-0-2-0_12_fg12-0.2-2-1-n15dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": -15,
+    "this_bg_level": 55,
+    "this_fg_level": 40,
+    "this_snr": -15,
+    "trial_cat": "normal",
+    "trial_idx": 12,
+    "trial_number": 12,
+    "trial_start": 30.800000000000004,
+    "ts_stim": 31.100000000000005,
+    "wav_set_idx": 3
+   },
+   "sync": [
+    [
+     33.9,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 31.100000000000005
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 31.100000000000005
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_09_fg09-0.2-2-1-n15dB",
+    "fg_channel": 0,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 1,
+    "snr": 40,
+    "this_bg_level": 0,
+    "this_fg_level": 40,
+    "this_snr": 40,
+    "trial_cat": "normal",
+    "trial_idx": 13,
+    "trial_number": 13,
+    "trial_start": 33.6,
+    "ts_stim": 33.9,
+    "wav_set_idx": 48
+   },
+   "sync": [
+    [
+     36.699999999999996,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 33.9
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 33.9
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 1,
+    "bg_name": "bg12.wav",
+    "event_name": "bg12-0-2-0_09_fg09-0.2-2-1-n10dB",
+    "fg_channel": 0,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 1,
+    "snr": -10,
+    "this_bg_level": 55,
+    "this_fg_level": 45,
+    "this_snr": -10,
+    "trial_cat": "normal",
+    "trial_idx": 14,
+    "trial_number": 14,
+    "trial_start": 36.4,
+    "ts_stim": 36.699999999999996,
+    "wav_set_idx": 14
+   },
+   "sync": [
+    [
+     39.49999999999999,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 36.699999999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 36.699999999999996
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 1,
+    "bg_name": "bg12.wav",
+    "event_name": "bg12-0-2-0_12_fg12-0.2-2-2-0dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": 0,
+    "this_bg_level": 55,
+    "this_fg_level": 55,
+    "this_snr": 0,
+    "trial_cat": "normal",
+    "trial_idx": 15,
+    "trial_number": 15,
+    "trial_start": 39.199999999999996,
+    "ts_stim": 39.49999999999999,
+    "wav_set_idx": 45
+   },
+   "sync": [
+    [
+     42.29999999999999,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 39.49999999999999
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 39.49999999999999
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "bg10-0-2-0_12_fg12-0.2-2-2-n15dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": -15,
+    "this_bg_level": 55,
+    "this_fg_level": 40,
+    "this_snr": -15,
+    "trial_cat": "normal",
+    "trial_idx": 16,
+    "trial_number": 16,
+    "trial_start": 41.99999999999999,
+    "ts_stim": 42.29999999999999,
+    "wav_set_idx": 7
+   },
+   "sync": [
+    [
+     45.09999999999999,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 42.29999999999999
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 42.29999999999999
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_12_fg12-0.2-2-2-n5dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": 50,
+    "this_bg_level": 0,
+    "this_fg_level": 50,
+    "this_snr": 50,
+    "trial_cat": "normal",
+    "trial_idx": 17,
+    "trial_number": 17,
+    "trial_start": 44.79999999999999,
+    "ts_stim": 45.09999999999999,
+    "wav_set_idx": 59
+   },
+   "sync": [
+    [
+     47.899999999999984,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 45.09999999999999
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 45.09999999999999
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 1,
+    "bg_name": "bg12.wav",
+    "event_name": "bg12-0-2-0_null",
+    "fg_channel": -1,
+    "fg_i": 0,
+    "fg_name": "null",
+    "response_condition": 2,
+    "snr": -55,
+    "this_bg_level": 55,
+    "this_fg_level": 0,
+    "this_snr": -55,
+    "trial_cat": "catch",
+    "trial_idx": 18,
+    "trial_number": 18,
+    "trial_start": 47.59999999999999,
+    "ts_stim": 47.899999999999984,
+    "wav_set_idx": 65
+   },
+   "sync": [
+    [
+     50.69999999999998,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 47.899999999999984
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 47.899999999999984
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_09_fg09-0.2-2-2-n15dB",
+    "fg_channel": 1,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 2,
+    "snr": 40,
+    "this_bg_level": 0,
+    "this_fg_level": 40,
+    "this_snr": 40,
+    "trial_cat": "normal",
+    "trial_idx": 19,
+    "trial_number": 19,
+    "trial_start": 50.399999999999984,
+    "ts_stim": 50.69999999999998,
+    "wav_set_idx": 50
+   },
+   "sync": [
+    [
+     53.49999999999998,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 50.69999999999998
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 50.69999999999998
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_12_fg12-0.2-2-1-n5dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": 50,
+    "this_bg_level": 0,
+    "this_fg_level": 50,
+    "this_snr": 50,
+    "trial_cat": "normal",
+    "trial_idx": 20,
+    "trial_number": 20,
+    "trial_start": 53.19999999999998,
+    "ts_stim": 53.49999999999998,
+    "wav_set_idx": 57
+   },
+   "sync": [
+    [
+     56.299999999999976,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 53.49999999999998
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 53.49999999999998
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "bg10-0-2-0_12_fg12-0.2-2-1-n10dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": -10,
+    "this_bg_level": 55,
+    "this_fg_level": 45,
+    "this_snr": -10,
+    "trial_cat": "normal",
+    "trial_idx": 21,
+    "trial_number": 21,
+    "trial_start": 55.99999999999998,
+    "ts_stim": 56.299999999999976,
+    "wav_set_idx": 13
+   },
+   "sync": [
+    [
+     59.09999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 56.299999999999976
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 56.299999999999976
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "bg10-0-2-0_12_fg12-0.2-2-1-n15dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": -15,
+    "this_bg_level": 55,
+    "this_fg_level": 40,
+    "this_snr": -15,
+    "trial_cat": "normal",
+    "trial_idx": 22,
+    "trial_number": 22,
+    "trial_start": 58.799999999999976,
+    "ts_stim": 59.09999999999997,
+    "wav_set_idx": 1
+   },
+   "sync": [
+    [
+     61.89999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 59.09999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 59.09999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_12_fg12-0.2-2-1-0dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": 55,
+    "this_bg_level": 0,
+    "this_fg_level": 55,
+    "this_snr": 55,
+    "trial_cat": "normal",
+    "trial_idx": 23,
+    "trial_number": 23,
+    "trial_start": 61.59999999999997,
+    "ts_stim": 61.89999999999997,
+    "wav_set_idx": 61
+   },
+   "sync": [
+    [
+     64.69999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 61.89999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 61.89999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "bg10-0-2-0_09_fg09-0.2-2-1-n10dB",
+    "fg_channel": 0,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 1,
+    "snr": -10,
+    "this_bg_level": 55,
+    "this_fg_level": 45,
+    "this_snr": -10,
+    "trial_cat": "normal",
+    "trial_idx": 24,
+    "trial_number": 24,
+    "trial_start": 64.39999999999998,
+    "ts_stim": 64.69999999999997,
+    "wav_set_idx": 12
+   },
+   "sync": [
+    [
+     67.49999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 64.69999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 64.69999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_12_fg12-0.2-2-2-n10dB",
+    "fg_channel": 1,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 2,
+    "snr": 45,
+    "this_bg_level": 0,
+    "this_fg_level": 45,
+    "this_snr": 45,
+    "trial_cat": "normal",
+    "trial_idx": 25,
+    "trial_number": 25,
+    "trial_start": 67.19999999999997,
+    "ts_stim": 67.49999999999997,
+    "wav_set_idx": 55
+   },
+   "sync": [
+    [
+     70.29999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 67.49999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 67.49999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "bg10-0-2-0_09_fg09-0.2-2-1-n15dB",
+    "fg_channel": 0,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 1,
+    "snr": -15,
+    "this_bg_level": 55,
+    "this_fg_level": 40,
+    "this_snr": -15,
+    "trial_cat": "normal",
+    "trial_idx": 26,
+    "trial_number": 26,
+    "trial_start": 69.99999999999997,
+    "ts_stim": 70.29999999999997,
+    "wav_set_idx": 0
+   },
+   "sync": [
+    [
+     73.09999999999997,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 70.29999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 70.29999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_09_fg09-0.2-2-1-0dB",
+    "fg_channel": 0,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 1,
+    "snr": 55,
+    "this_bg_level": 0,
+    "this_fg_level": 55,
+    "this_snr": 55,
+    "trial_cat": "normal",
+    "trial_idx": 27,
+    "trial_number": 27,
+    "trial_start": 72.79999999999997,
+    "ts_stim": 73.09999999999997,
+    "wav_set_idx": 60
+   },
+   "sync": [
+    [
+     75.89999999999996,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 73.09999999999997
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 73.09999999999997
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "bg10-0-2-0_null",
+    "fg_channel": -1,
+    "fg_i": 0,
+    "fg_name": "null",
+    "response_condition": 2,
+    "snr": -55,
+    "this_bg_level": 55,
+    "this_fg_level": 0,
+    "this_snr": -55,
+    "trial_cat": "catch",
+    "trial_idx": 28,
+    "trial_number": 28,
+    "trial_start": 75.59999999999997,
+    "ts_stim": 75.89999999999996,
+    "wav_set_idx": 64
+   },
+   "sync": [
+    [
+     78.69999999999996,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 75.89999999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 75.89999999999996
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 1,
+    "bg_name": "bg12.wav",
+    "event_name": "bg12-0-2-0_12_fg12-0.2-2-1-0dB",
+    "fg_channel": 0,
+    "fg_i": 1,
+    "fg_name": "12_fg12.wav",
+    "response_condition": 1,
+    "snr": 0,
+    "this_bg_level": 55,
+    "this_fg_level": 55,
+    "this_snr": 0,
+    "trial_cat": "normal",
+    "trial_idx": 29,
+    "trial_number": 29,
+    "trial_start": 78.39999999999996,
+    "ts_stim": 78.69999999999996,
+    "wav_set_idx": 39
+   },
+   "sync": [
+    [
+     81.49999999999996,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 78.69999999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 78.69999999999996
+    }
+   ]
+  },
+  {
+   "log": {
+    "bg_i": 0,
+    "bg_name": "bg10.wav",
+    "event_name": "null_09_fg09-0.2-2-1-n5dB",
+    "fg_channel": 0,
+    "fg_i": 0,
+    "fg_name": "09_fg09.wav",
+    "response_condition": 1,
+    "snr": 50,
+    "this_bg_level": 0,
+    "this_fg_level": 50,
+    "this_snr": 50,
+    "trial_cat": "normal",
+    "trial_idx": 30,
+    "trial_number": 30,
+    "trial_start": 81.19999999999996,
+    "ts_stim": 81.49999999999996,
+    "wav_set_idx": 56
+   },
+   "sync": [
+    [
+     84.29999999999995,
+     0.05
+    ]
+   ],
+   "waveforms": [
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 81.49999999999996
+    },
+    {
+     "cancelled": false,
+     "ramp_time": null,
+     "samples": 96000,
+     "start": 81.49999999999996
+    }
+   ]
+  }
+ ]
+}

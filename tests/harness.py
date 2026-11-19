@@ -6,8 +6,9 @@ clock under the test's control.
 keyboard IO manifest, applies the paradigm's saved preferences
 (`config/psi/preferences/<paradigm>/default.preferences`, when there is one)
 and configures the stimuli, as psi does when an experiment starts. The
-controller is `HarnessPlugin`: the real `BehaviorPlugin` with these
-replaced:
+controller is the paradigm's real plugin (`BehaviorPlugin` for the N-AFC
+and go/nogo paradigms built on behavior_nafc, `PassivePlugin` for the
+passive ones) with these replaced (see `harness_plugin`):
 
 * the clock (`get_ts`), which only moves when the test moves it;
 * timers, which are fired by hand (`fire`);
@@ -16,7 +17,10 @@ replaced:
 * the outputs, which keep the waveforms they are given rather than playing
   them;
 * actions, which are recorded rather than run (so the results each trial
-  sends to the trial log are kept, and no reward is dispensed).
+  sends to the trial log are kept, and no reward is dispensed), and events
+  logged directly (e.g., each segment of a continuous background);
+* starting a continuous background's outputs: the test pulls the
+  background itself (`Session.background`).
 
 Everything else (scoring, routing, the trial log row, the stimuli and the
 trial sequence) is the paradigm's own code.
@@ -38,8 +42,13 @@ with enaml.imports():
     from psilbhb.paradigms.behavior.behavior_nafc_plugin import (
         BehaviorPlugin, NAFCEvent,
     )
+    from psilbhb.paradigms.behavior.passive import PassiveManifest
+    from psilbhb.paradigms.behavior.passive_plugin import (
+        PassiveEvent, PassivePlugin,
+    )
     from psi.application.workbench import PSIWorkbench
     from psilbhb.config.psi.io import keyboard
+    from psilbhb.paradigms.behavior import wav_set_manifest
 
 
 CONFIG = Path(__file__).parents[1] / 'src' / 'psilbhb' / 'config' / 'psi'
@@ -69,12 +78,20 @@ class FakeOutput:
 
     def __init__(self, name):
         self.name = name
+        self.fs = FS
         self.engine = SimpleNamespace(lock=_NullLock())
         self.waveforms = []
         self.triggers = []
+        #: What a continuous output plays (set by WavSetManifest's
+        #: configure_stimuli for a continuous wavset).
+        self.source = None
 
-    def add_waveform(self, samples, ramp_time=None):
+    def add_waveform(self, samples, ramp_time=None, requested_ts=None,
+                     allow_belated=False):
         waveform = FakeWaveform(samples, ramp_time)
+        if requested_ts is not None:
+            # The output starts it itself at the requested time.
+            waveform.start(requested_ts)
         self.waveforms.append(waveform)
         return waveform
 
@@ -91,82 +108,105 @@ class _NullLock:
         pass
 
 
-class HarnessPlugin(BehaviorPlugin):
+def harness_plugin(base, events):
+    '''
+    `base` (a controller plugin built on `BaseBehaviorPlugin`) with the
+    clock, timers, event handling, outputs and actions replaced (see the
+    module docstring). `events` is the plugin's event enum.
+    '''
 
-    #: Each action invoked, as (event name, timestamp).
-    h_actions = Value(factory=list)
+    class Harness(base):
 
-    #: What each trial sent to the trial log.
-    h_results = Value(factory=list)
+        #: Each action invoked, as (event name, timestamp).
+        h_actions = Value(factory=list)
 
-    h_timer = Value()
-    h_ts = Float(0.0)
-    h_outputs = Value(factory=dict)
+        #: What each trial sent to the trial log.
+        h_results = Value(factory=list)
 
-    #: The fake outputs' waveforms (the plugin requires EpochWaveforms).
-    waveforms = List()
+        h_timer = Value()
+        h_ts = Float(0.0)
+        h_outputs = Value(factory=dict)
 
-    #: Response ports the animal is touching.
-    h_held = Value(factory=set)
+        #: The fake outputs' waveforms (the plugin requires EpochWaveforms).
+        waveforms = List()
 
-    def invoke_actions(self, event_name, timestamp=None, delayed=False,
-                       cancel_existing=True, kw=None, skip_errors=False,
-                       wait=True):
-        self.h_actions.append((event_name, timestamp))
-        if event_name == 'trial_end':
-            self.h_results.append(kw['result'])
+        #: Response ports the animal is touching.
+        h_held = Value(factory=set)
 
-    def get_ts(self):
-        return self.h_ts
+        #: Each event logged directly (not through an action), as (name,
+        #: timestamp, info): e.g., each segment of a continuous background.
+        h_logged = Value(factory=list)
 
-    def get_output(self, name):
-        if name not in self.h_outputs:
-            self.h_outputs[name] = FakeOutput(name)
-        return self.h_outputs[name]
+        def invoke_actions(self, event_name, timestamp=None, delayed=False,
+                           cancel_existing=True, kw=None, skip_errors=False,
+                           wait=True):
+            self.h_actions.append((event_name, timestamp))
+            if event_name == 'trial_end':
+                self.h_results.append(kw['result'])
 
-    def handle_event(self, event, timestamp=None):
-        if event.name in ('np_start', 'np_end'):
-            self.np_active = event.name == 'np_start'
-        if event.value[:2] == ('response', 'start') and len(event.value) > 2:
-            self.h_held.add(event.value[2])
-        elif event.value[:2] == ('response', 'end') and len(event.value) > 2:
-            self.h_held.discard(event.value[2])
-        if timestamp is None:
-            timestamp = self.get_ts()
-        self._handle_event(event, timestamp)
+        def _log_event(self, event_name, timestamp, kw):
+            self.h_logged.append((event_name, timestamp, kw))
 
-    def start_event_timer(self, duration, event):
-        if isinstance(duration, str):
-            duration = self.context.get_value(duration)
-        self.h_timer = (duration, event)
+        def get_ts(self):
+            return self.h_ts
 
-    def stop_event_timer(self):
-        self.h_timer = None
+        def get_output(self, name):
+            if name not in self.h_outputs:
+                self.h_outputs[name] = FakeOutput(name)
+            return self.h_outputs[name]
 
-    # Driving the state machine.
-    def wait(self, dt):
-        self.h_ts += dt
+        def handle_event(self, event, timestamp=None):
+            if event.name in ('np_start', 'np_end'):
+                self.np_active = event.name == 'np_start'
+            if event.value[:2] == ('response', 'start') and \
+                    len(event.value) > 2:
+                self.h_held.add(event.value[2])
+            elif event.value[:2] == ('response', 'end') and \
+                    len(event.value) > 2:
+                self.h_held.discard(event.value[2])
+            if timestamp is None:
+                timestamp = self.get_ts()
+            self._handle_event(event, timestamp)
 
-    def fire(self):
-        '''
-        Let the running timer elapse.
-        '''
-        duration, event = self.h_timer
-        self.h_timer = None
-        self.h_ts += duration
-        self.handle_event(event)
+        def start_event_timer(self, duration, event):
+            if isinstance(duration, str):
+                duration = self.context.get_value(duration)
+            self.h_timer = (duration, event)
 
-    def event(self, name, dt=0.01):
-        self.h_ts += dt
-        self.handle_event(self.events[name])
+        def stop_event_timer(self):
+            self.h_timer = None
 
-    @property
-    def events(self):
-        return NAFCEvent
+        # Driving the state machine.
+        def wait(self, dt):
+            self.h_ts += dt
 
-    @property
-    def timer_name(self):
-        return None if self.h_timer is None else self.h_timer[1].name
+        def fire(self):
+            '''
+            Let the running timer elapse.
+            '''
+            duration, event = self.h_timer
+            self.h_timer = None
+            self.h_ts += duration
+            self.handle_event(event)
+
+        def event(self, name, dt=0.01):
+            self.h_ts += dt
+            self.handle_event(self.events[name])
+
+        @property
+        def events(self):
+            return events
+
+        @property
+        def timer_name(self):
+            return None if self.h_timer is None else self.h_timer[1].name
+
+    Harness.__name__ = Harness.__qualname__ = 'Harness' + base.__name__
+    return Harness
+
+
+HarnessPlugin = harness_plugin(BehaviorPlugin, NAFCEvent)
+PassiveHarnessPlugin = harness_plugin(PassivePlugin, PassiveEvent)
 
 
 def plugin_manifests(paradigm):
@@ -234,10 +274,23 @@ class Session:
         experiment starts. Each call starts a new set.
         '''
         for manifest in self.manifests:
-            if getattr(manifest, 'output_type', None) == 'epoch' and \
-                    hasattr(manifest, 'stim_class_name'):
+            if hasattr(manifest, 'stim_class_name'):
+                # WavSetManifest: the trials' stimuli (epoch) or a
+                # continuous background.
                 self.core.invoke_command(manifest.id + '.configure_stimuli')
         return self.controller.wavset
+
+    def background(self, duration):
+        '''
+        The first `duration` seconds of the continuous background on each
+        speaker (None without one), as the continuous outputs pull it.
+        '''
+        sources = [self.controller.get_output(f'continuous_output_{i+1}')
+                   .source for i in range(2)]
+        if sources[0] is None:
+            return None
+        n = int(round(duration * FS))
+        return np.stack([s.next(n) for s in sources])
 
     def start(self):
         '''
@@ -250,31 +303,46 @@ class Session:
         self.controller.stop()
 
 
-def load_paradigm(name, monkeypatch, parameters=None):
+def build_session(name, monkeypatch):
     '''
-    `name` loaded with its plugins on the keyboard IO manifest, its saved
-    preferences and then `parameters` applied (see `Session.set_parameters`)
-    and its stimuli configured.
+    `name` with its plugins registered on the keyboard IO manifest, before
+    any preferences are applied or the context is initialized.
     '''
     # The keyboard manifest's speakers run at the sound output's rate.
     monkeypatch.setattr(keyboard, 'default_output', lambda: ('', FS))
+    # A continuous background starts its outputs on the next pass of Qt's
+    # event loop. The harness pulls the background itself (see
+    # `Session.background`).
+    monkeypatch.setattr(wav_set_manifest, 'deferred_call',
+                        lambda *args, **kwargs: None)
     paradigm = paradigm_manager.get_paradigm(name)
     manifests = plugin_manifests(paradigm)
     for m in manifests:
-        if hasattr(m, 'N_response') and hasattr(m, 'factory'):
+        if isinstance(m, PassiveManifest):
+            m.factory = PassiveHarnessPlugin
+        elif hasattr(m, 'N_response') and hasattr(m, 'factory'):
             n = m.N_response
             m.factory = lambda n=n: HarnessPlugin(N_response=n)
 
     workbench = PSIWorkbench()
     workbench.register_core_plugins(
         'psilbhb.config.psi.io.keyboard.IOManifest', manifests)
-    session = Session(workbench, manifests)
+    return Session(workbench, manifests)
+
+
+def load_paradigm(name, monkeypatch, parameters=None):
+    '''
+    `name` loaded with its plugins on the keyboard IO manifest, its saved
+    preferences and then `parameters` applied (see `Session.set_parameters`)
+    and its stimuli configured.
+    '''
+    session = build_session(name, monkeypatch)
     # psi applies the saved preferences before it checks the settings, so
     # defaults that are not valid (e.g., FgBgSet's sound folders) are never
     # evaluated when there are saved preferences.
     preferences = CONFIG / 'preferences' / name / 'default.preferences'
     if preferences.exists():
-        apply_context_preferences(workbench, preferences)
+        apply_context_preferences(session.workbench, preferences)
     session.set_parameters(parameters or {}, apply=False)
     session.core.invoke_command('psi.context.initialize')
     session.context.apply_changes()
