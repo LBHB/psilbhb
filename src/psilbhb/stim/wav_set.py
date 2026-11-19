@@ -762,7 +762,9 @@ class FgBgSet(WavSet):
         {'name': 'fg_path', 'label': 'FG path', 'default': 'h:/sounds/vocalizations/v4', 'dtype': 'str'},
         {'name': 'bg_path', 'label': 'BG path', 'default': 'h:/sounds/backgrounds/v3', 'dtype': 'str'},
         # {'name': 'prb_fg_path', 'label': 'Probe FG path', 'default': '', 'dtype': 'str'},
-        {'name': 'prb_bg_path', 'label': 'Probe path', 'default': '', 'dtype': 'str'},
+        # The default is an expression for the empty string (no probes). A
+        # blank expression cannot be evaluated, so psi refuses to apply it.
+        {'name': 'prb_bg_path', 'label': 'Probe path', 'default': "''", 'dtype': 'str'},
         {'name': 'fg_range', 'label': 'FG wav indexes', 'expression': '[0]'},
         {'name': 'bg_range', 'label': 'BG wav indexes', 'expression': '[0]'},
         {'name': 'prb_bg_range', 'label': 'Probe wav indexes', 'expression': '[]'},

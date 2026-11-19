@@ -59,7 +59,7 @@ context:
         rove: false
         selected: RMS
       prb_bg_path:
-        expression: ''
+        expression: ''''''
         rove: false
       prb_bg_range:
         expression: '[]'
