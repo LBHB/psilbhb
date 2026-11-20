@@ -1,0 +1,4139 @@
+{
+ "columns": [
+  "background_1_wav_sequence_channel_config",
+  "background_1_wav_sequence_duration",
+  "background_1_wav_sequence_fit_range",
+  "background_1_wav_sequence_fit_reps",
+  "background_1_wav_sequence_level",
+  "background_1_wav_sequence_norm_fixed_scale",
+  "background_1_wav_sequence_normalization",
+  "background_1_wav_sequence_path",
+  "background_1_wav_sequence_random_seed",
+  "background_1_wav_sequence_test_range",
+  "background_1_wav_sequence_test_reps",
+  "background_wav_sequence_channel_config",
+  "background_wav_sequence_duration",
+  "background_wav_sequence_fit_range",
+  "background_wav_sequence_fit_reps",
+  "background_wav_sequence_level",
+  "background_wav_sequence_norm_fixed_scale",
+  "background_wav_sequence_normalization",
+  "background_wav_sequence_path",
+  "background_wav_sequence_random_seed",
+  "background_wav_sequence_test_range",
+  "background_wav_sequence_test_reps",
+  "correct",
+  "go_probability",
+  "hold_duration",
+  "iti_duration",
+  "keep_lights_on",
+  "manual_control",
+  "max_nogo",
+  "min_nogo",
+  "remind_trials",
+  "repeat_fa",
+  "response",
+  "response_duration",
+  "response_start",
+  "response_time",
+  "response_ts",
+  "score",
+  "snr",
+  "target_delay",
+  "target_tone_duration",
+  "target_tone_frequency",
+  "target_tone_level",
+  "target_tone_phase",
+  "target_tone_polarity",
+  "target_tone_rise_time",
+  "target_tone_start_time",
+  "to_duration",
+  "training_mode",
+  "trial_number",
+  "trial_start",
+  "trial_type",
+  "warmup_trials",
+  "water_dispense_1_duration"
+ ],
+ "constant": {
+  "background_1_wav_sequence_channel_config": 2.1,
+  "background_1_wav_sequence_duration": 18,
+  "background_1_wav_sequence_fit_range": "slice(456, 556, None)",
+  "background_1_wav_sequence_fit_reps": 1,
+  "background_1_wav_sequence_level": 65,
+  "background_1_wav_sequence_norm_fixed_scale": 25,
+  "background_1_wav_sequence_normalization": "fixed",
+  "background_1_wav_sequence_path": "E:\\sounds\\BigNat\\v2",
+  "background_1_wav_sequence_random_seed": 0,
+  "background_1_wav_sequence_test_range": "slice(3, 5, None)",
+  "background_1_wav_sequence_test_reps": 5,
+  "background_wav_sequence_channel_config": 2.2,
+  "background_wav_sequence_duration": 18,
+  "background_wav_sequence_fit_range": "slice(456, 556, None)",
+  "background_wav_sequence_fit_reps": 1,
+  "background_wav_sequence_level": 65,
+  "background_wav_sequence_norm_fixed_scale": 25,
+  "background_wav_sequence_normalization": "fixed",
+  "background_wav_sequence_path": "E:\\sounds\\BigNat\\v2",
+  "background_wav_sequence_random_seed": 0,
+  "background_wav_sequence_test_range": "slice(3, 5, None)",
+  "background_wav_sequence_test_reps": 5,
+  "go_probability": 0.8,
+  "hold_duration": 0.1,
+  "iti_duration": 0.5,
+  "keep_lights_on": true,
+  "manual_control": false,
+  "max_nogo": 2,
+  "min_nogo": 0,
+  "remind_trials": 0,
+  "repeat_fa": true,
+  "response_duration": 5,
+  "snr": -400,
+  "target_delay": 0.5,
+  "target_tone_duration": 1,
+  "target_tone_frequency": 1400,
+  "target_tone_level": -335,
+  "target_tone_phase": 0,
+  "target_tone_polarity": 1,
+  "target_tone_rise_time": 0.025,
+  "target_tone_start_time": 0.0,
+  "to_duration": 1.0,
+  "training_mode": false,
+  "warmup_trials": 0,
+  "water_dispense_1_duration": 0.5
+ },
+ "trials": [
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     0.1
+    ],
+    [
+     "response_start",
+     0.1
+    ],
+    [
+     "reward_start",
+     0.15000000000000002
+    ],
+    [
+     "response_end",
+     0.15000000000000002
+    ],
+    [
+     "deliver_reward",
+     0.15000000000000002
+    ],
+    [
+     "trial_end",
+     0.15000000000000002
+    ],
+    [
+     "reward_end",
+     0.2
+    ],
+    [
+     "iti_start",
+     0.2
+    ],
+    [
+     "iti_duration_elapsed",
+     0.7
+    ],
+    [
+     "iti_end",
+     0.7
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     0.7
+    ],
+    [
+     "hold_start",
+     0.7
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 0.1,
+    "response_time": 0.15000000000000002,
+    "response_ts": 0.15000000000000002,
+    "score": "HIT",
+    "trial_number": 1,
+    "trial_start": 0.0,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     0.7999999999999999
+    ],
+    [
+     "response_start",
+     0.7999999999999999
+    ],
+    [
+     "reward_start",
+     0.85
+    ],
+    [
+     "response_end",
+     0.85
+    ],
+    [
+     "deliver_reward",
+     0.85
+    ],
+    [
+     "trial_end",
+     0.85
+    ],
+    [
+     "reward_end",
+     0.9
+    ],
+    [
+     "iti_start",
+     0.9
+    ],
+    [
+     "iti_duration_elapsed",
+     1.4
+    ],
+    [
+     "iti_end",
+     1.4
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     1.4
+    ],
+    [
+     "hold_start",
+     1.4
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 0.7999999999999999,
+    "response_time": 0.15000000000000002,
+    "response_ts": 0.85,
+    "score": "HIT",
+    "trial_number": 2,
+    "trial_start": 0.7,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     1.5
+    ],
+    [
+     "response_start",
+     1.5
+    ],
+    [
+     "reward_start",
+     1.55
+    ],
+    [
+     "response_end",
+     1.55
+    ],
+    [
+     "deliver_reward",
+     1.55
+    ],
+    [
+     "trial_end",
+     1.55
+    ],
+    [
+     "reward_end",
+     1.6
+    ],
+    [
+     "iti_start",
+     1.6
+    ],
+    [
+     "iti_duration_elapsed",
+     2.1
+    ],
+    [
+     "iti_end",
+     2.1
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     2.1
+    ],
+    [
+     "hold_start",
+     2.1
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 1.5,
+    "response_time": 0.15000000000000013,
+    "response_ts": 1.55,
+    "score": "HIT",
+    "trial_number": 3,
+    "trial_start": 1.4,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     2.2
+    ],
+    [
+     "response_start",
+     2.2
+    ],
+    [
+     "response_duration_elapsed",
+     7.2
+    ],
+    [
+     "response_end",
+     7.2
+    ],
+    [
+     "trial_end",
+     7.2
+    ],
+    [
+     "iti_start",
+     7.2
+    ],
+    [
+     "iti_duration_elapsed",
+     7.7
+    ],
+    [
+     "iti_end",
+     7.7
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     7.7
+    ],
+    [
+     "hold_start",
+     7.7
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 2.2,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 4,
+    "trial_start": 2.1,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     7.8
+    ],
+    [
+     "response_start",
+     7.8
+    ],
+    [
+     "reward_start",
+     7.85
+    ],
+    [
+     "response_end",
+     7.85
+    ],
+    [
+     "deliver_reward",
+     7.85
+    ],
+    [
+     "trial_end",
+     7.85
+    ],
+    [
+     "reward_end",
+     7.8999999999999995
+    ],
+    [
+     "iti_start",
+     7.8999999999999995
+    ],
+    [
+     "iti_duration_elapsed",
+     8.399999999999999
+    ],
+    [
+     "iti_end",
+     8.399999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     8.399999999999999
+    ],
+    [
+     "hold_start",
+     8.399999999999999
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 7.8,
+    "response_time": 0.14999999999999947,
+    "response_ts": 7.85,
+    "score": "HIT",
+    "trial_number": 5,
+    "trial_start": 7.7,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     8.499999999999998
+    ],
+    [
+     "response_start",
+     8.499999999999998
+    ],
+    [
+     "response_duration_elapsed",
+     13.499999999999998
+    ],
+    [
+     "response_end",
+     13.499999999999998
+    ],
+    [
+     "trial_end",
+     13.499999999999998
+    ],
+    [
+     "iti_start",
+     13.499999999999998
+    ],
+    [
+     "iti_duration_elapsed",
+     13.999999999999998
+    ],
+    [
+     "iti_end",
+     13.999999999999998
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     13.999999999999998
+    ],
+    [
+     "hold_start",
+     13.999999999999998
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 8.499999999999998,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 6,
+    "trial_start": 8.399999999999999,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     14.099999999999998
+    ],
+    [
+     "response_start",
+     14.099999999999998
+    ],
+    [
+     "reward_start",
+     14.149999999999999
+    ],
+    [
+     "response_end",
+     14.149999999999999
+    ],
+    [
+     "deliver_reward",
+     14.149999999999999
+    ],
+    [
+     "trial_end",
+     14.149999999999999
+    ],
+    [
+     "reward_end",
+     14.2
+    ],
+    [
+     "iti_start",
+     14.2
+    ],
+    [
+     "iti_duration_elapsed",
+     14.7
+    ],
+    [
+     "iti_end",
+     14.7
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     14.7
+    ],
+    [
+     "hold_start",
+     14.7
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 14.099999999999998,
+    "response_time": 0.15000000000000036,
+    "response_ts": 14.149999999999999,
+    "score": "HIT",
+    "trial_number": 7,
+    "trial_start": 13.999999999999998,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     14.799999999999999
+    ],
+    [
+     "response_start",
+     14.799999999999999
+    ],
+    [
+     "reward_start",
+     14.85
+    ],
+    [
+     "response_end",
+     14.85
+    ],
+    [
+     "trial_end",
+     14.85
+    ],
+    [
+     "to_start",
+     14.85
+    ],
+    [
+     "reward_end",
+     14.9
+    ],
+    [
+     "to_start",
+     14.9
+    ],
+    [
+     "to_duration_elapsed",
+     15.9
+    ],
+    [
+     "to_end",
+     15.9
+    ],
+    [
+     "iti_start",
+     15.9
+    ],
+    [
+     "iti_duration_elapsed",
+     16.4
+    ],
+    [
+     "iti_end",
+     16.4
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     16.4
+    ],
+    [
+     "hold_start",
+     16.4
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 14.799999999999999,
+    "response_time": 0.15000000000000036,
+    "response_ts": 14.85,
+    "score": "FA",
+    "trial_number": 8,
+    "trial_start": 14.7,
+    "trial_type": "nogo"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     16.5
+    ],
+    [
+     "response_start",
+     16.5
+    ],
+    [
+     "reward_start",
+     16.55
+    ],
+    [
+     "response_end",
+     16.55
+    ],
+    [
+     "trial_end",
+     16.55
+    ],
+    [
+     "to_start",
+     16.55
+    ],
+    [
+     "reward_end",
+     16.6
+    ],
+    [
+     "to_start",
+     16.6
+    ],
+    [
+     "to_duration_elapsed",
+     17.6
+    ],
+    [
+     "to_end",
+     17.6
+    ],
+    [
+     "iti_start",
+     17.6
+    ],
+    [
+     "iti_duration_elapsed",
+     18.1
+    ],
+    [
+     "iti_end",
+     18.1
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     18.1
+    ],
+    [
+     "hold_start",
+     18.1
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 16.5,
+    "response_time": 0.15000000000000213,
+    "response_ts": 16.55,
+    "score": "FA",
+    "trial_number": 9,
+    "trial_start": 16.4,
+    "trial_type": "nogo_repeat"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     18.200000000000003
+    ],
+    [
+     "response_start",
+     18.200000000000003
+    ],
+    [
+     "reward_start",
+     18.250000000000004
+    ],
+    [
+     "response_end",
+     18.250000000000004
+    ],
+    [
+     "deliver_reward",
+     18.250000000000004
+    ],
+    [
+     "trial_end",
+     18.250000000000004
+    ],
+    [
+     "reward_end",
+     18.300000000000004
+    ],
+    [
+     "iti_start",
+     18.300000000000004
+    ],
+    [
+     "iti_duration_elapsed",
+     18.800000000000004
+    ],
+    [
+     "iti_end",
+     18.800000000000004
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     18.800000000000004
+    ],
+    [
+     "hold_start",
+     18.800000000000004
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 18.200000000000003,
+    "response_time": 0.15000000000000213,
+    "response_ts": 18.250000000000004,
+    "score": "HIT",
+    "trial_number": 10,
+    "trial_start": 18.1,
+    "trial_type": "go_forced"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     18.900000000000006
+    ],
+    [
+     "response_start",
+     18.900000000000006
+    ],
+    [
+     "response_duration_elapsed",
+     23.900000000000006
+    ],
+    [
+     "response_end",
+     23.900000000000006
+    ],
+    [
+     "trial_end",
+     23.900000000000006
+    ],
+    [
+     "iti_start",
+     23.900000000000006
+    ],
+    [
+     "iti_duration_elapsed",
+     24.400000000000006
+    ],
+    [
+     "iti_end",
+     24.400000000000006
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     24.400000000000006
+    ],
+    [
+     "hold_start",
+     24.400000000000006
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "no_response",
+    "response_start": 18.900000000000006,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "CR",
+    "trial_number": 11,
+    "trial_start": 18.800000000000004,
+    "trial_type": "nogo"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     24.500000000000007
+    ],
+    [
+     "response_start",
+     24.500000000000007
+    ],
+    [
+     "reward_start",
+     24.550000000000008
+    ],
+    [
+     "response_end",
+     24.550000000000008
+    ],
+    [
+     "deliver_reward",
+     24.550000000000008
+    ],
+    [
+     "trial_end",
+     24.550000000000008
+    ],
+    [
+     "reward_end",
+     24.60000000000001
+    ],
+    [
+     "iti_start",
+     24.60000000000001
+    ],
+    [
+     "iti_duration_elapsed",
+     25.10000000000001
+    ],
+    [
+     "iti_end",
+     25.10000000000001
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     25.10000000000001
+    ],
+    [
+     "hold_start",
+     25.10000000000001
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 24.500000000000007,
+    "response_time": 0.15000000000000213,
+    "response_ts": 24.550000000000008,
+    "score": "HIT",
+    "trial_number": 12,
+    "trial_start": 24.400000000000006,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "early_lick",
+   "events": [
+    [
+     "reward_start",
+     25.15000000000001
+    ],
+    [
+     "trial_end",
+     25.15000000000001
+    ],
+    [
+     "to_start",
+     25.15000000000001
+    ],
+    [
+     "reward_end",
+     25.20000000000001
+    ],
+    [
+     "to_start",
+     25.20000000000001
+    ],
+    [
+     "to_duration_elapsed",
+     26.20000000000001
+    ],
+    [
+     "to_end",
+     26.20000000000001
+    ],
+    [
+     "iti_start",
+     26.20000000000001
+    ],
+    [
+     "iti_duration_elapsed",
+     26.70000000000001
+    ],
+    [
+     "iti_end",
+     26.70000000000001
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     26.70000000000001
+    ],
+    [
+     "hold_start",
+     26.70000000000001
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "early_reward",
+    "response_start": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "FA",
+    "trial_number": 13,
+    "trial_start": 25.10000000000001,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     26.80000000000001
+    ],
+    [
+     "response_start",
+     26.80000000000001
+    ],
+    [
+     "reward_start",
+     26.850000000000012
+    ],
+    [
+     "response_end",
+     26.850000000000012
+    ],
+    [
+     "trial_end",
+     26.850000000000012
+    ],
+    [
+     "to_start",
+     26.850000000000012
+    ],
+    [
+     "reward_end",
+     26.900000000000013
+    ],
+    [
+     "to_start",
+     26.900000000000013
+    ],
+    [
+     "to_duration_elapsed",
+     27.900000000000013
+    ],
+    [
+     "to_end",
+     27.900000000000013
+    ],
+    [
+     "iti_start",
+     27.900000000000013
+    ],
+    [
+     "iti_duration_elapsed",
+     28.400000000000013
+    ],
+    [
+     "iti_end",
+     28.400000000000013
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     28.400000000000013
+    ],
+    [
+     "hold_start",
+     28.400000000000013
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 26.80000000000001,
+    "response_time": 0.15000000000000213,
+    "response_ts": 26.850000000000012,
+    "score": "FA",
+    "trial_number": 14,
+    "trial_start": 26.70000000000001,
+    "trial_type": "nogo_repeat"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     28.500000000000014
+    ],
+    [
+     "response_start",
+     28.500000000000014
+    ],
+    [
+     "reward_start",
+     28.550000000000015
+    ],
+    [
+     "response_end",
+     28.550000000000015
+    ],
+    [
+     "trial_end",
+     28.550000000000015
+    ],
+    [
+     "to_start",
+     28.550000000000015
+    ],
+    [
+     "reward_end",
+     28.600000000000016
+    ],
+    [
+     "to_start",
+     28.600000000000016
+    ],
+    [
+     "to_duration_elapsed",
+     29.600000000000016
+    ],
+    [
+     "to_end",
+     29.600000000000016
+    ],
+    [
+     "iti_start",
+     29.600000000000016
+    ],
+    [
+     "iti_duration_elapsed",
+     30.100000000000016
+    ],
+    [
+     "iti_end",
+     30.100000000000016
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     30.100000000000016
+    ],
+    [
+     "hold_start",
+     30.100000000000016
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 28.500000000000014,
+    "response_time": 0.15000000000000213,
+    "response_ts": 28.550000000000015,
+    "score": "FA",
+    "trial_number": 15,
+    "trial_start": 28.400000000000013,
+    "trial_type": "nogo_repeat"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     30.200000000000017
+    ],
+    [
+     "response_start",
+     30.200000000000017
+    ],
+    [
+     "reward_start",
+     30.250000000000018
+    ],
+    [
+     "response_end",
+     30.250000000000018
+    ],
+    [
+     "deliver_reward",
+     30.250000000000018
+    ],
+    [
+     "trial_end",
+     30.250000000000018
+    ],
+    [
+     "reward_end",
+     30.30000000000002
+    ],
+    [
+     "iti_start",
+     30.30000000000002
+    ],
+    [
+     "iti_duration_elapsed",
+     30.80000000000002
+    ],
+    [
+     "iti_end",
+     30.80000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     30.80000000000002
+    ],
+    [
+     "hold_start",
+     30.80000000000002
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 30.200000000000017,
+    "response_time": 0.15000000000000213,
+    "response_ts": 30.250000000000018,
+    "score": "HIT",
+    "trial_number": 16,
+    "trial_start": 30.100000000000016,
+    "trial_type": "go_forced"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     30.90000000000002
+    ],
+    [
+     "response_start",
+     30.90000000000002
+    ],
+    [
+     "response_duration_elapsed",
+     35.90000000000002
+    ],
+    [
+     "response_end",
+     35.90000000000002
+    ],
+    [
+     "trial_end",
+     35.90000000000002
+    ],
+    [
+     "iti_start",
+     35.90000000000002
+    ],
+    [
+     "iti_duration_elapsed",
+     36.40000000000002
+    ],
+    [
+     "iti_end",
+     36.40000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     36.40000000000002
+    ],
+    [
+     "hold_start",
+     36.40000000000002
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 30.90000000000002,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 17,
+    "trial_start": 30.80000000000002,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     36.50000000000002
+    ],
+    [
+     "response_start",
+     36.50000000000002
+    ],
+    [
+     "response_duration_elapsed",
+     41.50000000000002
+    ],
+    [
+     "response_end",
+     41.50000000000002
+    ],
+    [
+     "trial_end",
+     41.50000000000002
+    ],
+    [
+     "iti_start",
+     41.50000000000002
+    ],
+    [
+     "iti_duration_elapsed",
+     42.00000000000002
+    ],
+    [
+     "iti_end",
+     42.00000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     42.00000000000002
+    ],
+    [
+     "hold_start",
+     42.00000000000002
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 36.50000000000002,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 18,
+    "trial_start": 36.40000000000002,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     42.10000000000002
+    ],
+    [
+     "response_start",
+     42.10000000000002
+    ],
+    [
+     "reward_start",
+     42.15000000000002
+    ],
+    [
+     "response_end",
+     42.15000000000002
+    ],
+    [
+     "trial_end",
+     42.15000000000002
+    ],
+    [
+     "to_start",
+     42.15000000000002
+    ],
+    [
+     "reward_end",
+     42.20000000000002
+    ],
+    [
+     "to_start",
+     42.20000000000002
+    ],
+    [
+     "to_duration_elapsed",
+     43.20000000000002
+    ],
+    [
+     "to_end",
+     43.20000000000002
+    ],
+    [
+     "iti_start",
+     43.20000000000002
+    ],
+    [
+     "iti_duration_elapsed",
+     43.70000000000002
+    ],
+    [
+     "iti_end",
+     43.70000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     43.70000000000002
+    ],
+    [
+     "hold_start",
+     43.70000000000002
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 42.10000000000002,
+    "response_time": 0.14999999999999858,
+    "response_ts": 42.15000000000002,
+    "score": "FA",
+    "trial_number": 19,
+    "trial_start": 42.00000000000002,
+    "trial_type": "nogo"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     43.80000000000002
+    ],
+    [
+     "response_start",
+     43.80000000000002
+    ],
+    [
+     "reward_start",
+     43.850000000000016
+    ],
+    [
+     "response_end",
+     43.850000000000016
+    ],
+    [
+     "trial_end",
+     43.850000000000016
+    ],
+    [
+     "to_start",
+     43.850000000000016
+    ],
+    [
+     "reward_end",
+     43.90000000000001
+    ],
+    [
+     "to_start",
+     43.90000000000001
+    ],
+    [
+     "to_duration_elapsed",
+     44.90000000000001
+    ],
+    [
+     "to_end",
+     44.90000000000001
+    ],
+    [
+     "iti_start",
+     44.90000000000001
+    ],
+    [
+     "iti_duration_elapsed",
+     45.40000000000001
+    ],
+    [
+     "iti_end",
+     45.40000000000001
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     45.40000000000001
+    ],
+    [
+     "hold_start",
+     45.40000000000001
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 43.80000000000002,
+    "response_time": 0.14999999999999858,
+    "response_ts": 43.850000000000016,
+    "score": "FA",
+    "trial_number": 20,
+    "trial_start": 43.70000000000002,
+    "trial_type": "nogo_repeat"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     45.500000000000014
+    ],
+    [
+     "response_start",
+     45.500000000000014
+    ],
+    [
+     "response_duration_elapsed",
+     50.500000000000014
+    ],
+    [
+     "response_end",
+     50.500000000000014
+    ],
+    [
+     "trial_end",
+     50.500000000000014
+    ],
+    [
+     "iti_start",
+     50.500000000000014
+    ],
+    [
+     "iti_duration_elapsed",
+     51.000000000000014
+    ],
+    [
+     "iti_end",
+     51.000000000000014
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     51.000000000000014
+    ],
+    [
+     "hold_start",
+     51.000000000000014
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 45.500000000000014,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 21,
+    "trial_start": 45.40000000000001,
+    "trial_type": "go_forced"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     51.100000000000016
+    ],
+    [
+     "response_start",
+     51.100000000000016
+    ],
+    [
+     "response_duration_elapsed",
+     56.100000000000016
+    ],
+    [
+     "response_end",
+     56.100000000000016
+    ],
+    [
+     "trial_end",
+     56.100000000000016
+    ],
+    [
+     "iti_start",
+     56.100000000000016
+    ],
+    [
+     "iti_duration_elapsed",
+     56.600000000000016
+    ],
+    [
+     "iti_end",
+     56.600000000000016
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     56.600000000000016
+    ],
+    [
+     "hold_start",
+     56.600000000000016
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 51.100000000000016,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 22,
+    "trial_start": 51.000000000000014,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     56.70000000000002
+    ],
+    [
+     "response_start",
+     56.70000000000002
+    ],
+    [
+     "response_duration_elapsed",
+     61.70000000000002
+    ],
+    [
+     "response_end",
+     61.70000000000002
+    ],
+    [
+     "trial_end",
+     61.70000000000002
+    ],
+    [
+     "iti_start",
+     61.70000000000002
+    ],
+    [
+     "iti_duration_elapsed",
+     62.20000000000002
+    ],
+    [
+     "iti_end",
+     62.20000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     62.20000000000002
+    ],
+    [
+     "hold_start",
+     62.20000000000002
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 56.70000000000002,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 23,
+    "trial_start": 56.600000000000016,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     62.30000000000002
+    ],
+    [
+     "response_start",
+     62.30000000000002
+    ],
+    [
+     "reward_start",
+     62.350000000000016
+    ],
+    [
+     "response_end",
+     62.350000000000016
+    ],
+    [
+     "deliver_reward",
+     62.350000000000016
+    ],
+    [
+     "trial_end",
+     62.350000000000016
+    ],
+    [
+     "reward_end",
+     62.40000000000001
+    ],
+    [
+     "iti_start",
+     62.40000000000001
+    ],
+    [
+     "iti_duration_elapsed",
+     62.90000000000001
+    ],
+    [
+     "iti_end",
+     62.90000000000001
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     62.90000000000001
+    ],
+    [
+     "hold_start",
+     62.90000000000001
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 62.30000000000002,
+    "response_time": 0.14999999999999858,
+    "response_ts": 62.350000000000016,
+    "score": "HIT",
+    "trial_number": 24,
+    "trial_start": 62.20000000000002,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     63.000000000000014
+    ],
+    [
+     "response_start",
+     63.000000000000014
+    ],
+    [
+     "reward_start",
+     63.05000000000001
+    ],
+    [
+     "response_end",
+     63.05000000000001
+    ],
+    [
+     "trial_end",
+     63.05000000000001
+    ],
+    [
+     "to_start",
+     63.05000000000001
+    ],
+    [
+     "reward_end",
+     63.10000000000001
+    ],
+    [
+     "to_start",
+     63.10000000000001
+    ],
+    [
+     "to_duration_elapsed",
+     64.10000000000001
+    ],
+    [
+     "to_end",
+     64.10000000000001
+    ],
+    [
+     "iti_start",
+     64.10000000000001
+    ],
+    [
+     "iti_duration_elapsed",
+     64.60000000000001
+    ],
+    [
+     "iti_end",
+     64.60000000000001
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     64.60000000000001
+    ],
+    [
+     "hold_start",
+     64.60000000000001
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 63.000000000000014,
+    "response_time": 0.14999999999999858,
+    "response_ts": 63.05000000000001,
+    "score": "FA",
+    "trial_number": 25,
+    "trial_start": 62.90000000000001,
+    "trial_type": "nogo"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     64.7
+    ],
+    [
+     "response_start",
+     64.7
+    ],
+    [
+     "response_duration_elapsed",
+     69.7
+    ],
+    [
+     "response_end",
+     69.7
+    ],
+    [
+     "trial_end",
+     69.7
+    ],
+    [
+     "iti_start",
+     69.7
+    ],
+    [
+     "iti_duration_elapsed",
+     70.2
+    ],
+    [
+     "iti_end",
+     70.2
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     70.2
+    ],
+    [
+     "hold_start",
+     70.2
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "no_response",
+    "response_start": 64.7,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "CR",
+    "trial_number": 26,
+    "trial_start": 64.60000000000001,
+    "trial_type": "nogo_repeat"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     70.3
+    ],
+    [
+     "response_start",
+     70.3
+    ],
+    [
+     "reward_start",
+     70.35
+    ],
+    [
+     "response_end",
+     70.35
+    ],
+    [
+     "deliver_reward",
+     70.35
+    ],
+    [
+     "trial_end",
+     70.35
+    ],
+    [
+     "reward_end",
+     70.39999999999999
+    ],
+    [
+     "iti_start",
+     70.39999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     70.89999999999999
+    ],
+    [
+     "iti_end",
+     70.89999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     70.89999999999999
+    ],
+    [
+     "hold_start",
+     70.89999999999999
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 70.3,
+    "response_time": 0.14999999999999147,
+    "response_ts": 70.35,
+    "score": "HIT",
+    "trial_number": 27,
+    "trial_start": 70.2,
+    "trial_type": "go_forced"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     70.99999999999999
+    ],
+    [
+     "response_start",
+     70.99999999999999
+    ],
+    [
+     "reward_start",
+     71.04999999999998
+    ],
+    [
+     "response_end",
+     71.04999999999998
+    ],
+    [
+     "deliver_reward",
+     71.04999999999998
+    ],
+    [
+     "trial_end",
+     71.04999999999998
+    ],
+    [
+     "reward_end",
+     71.09999999999998
+    ],
+    [
+     "iti_start",
+     71.09999999999998
+    ],
+    [
+     "iti_duration_elapsed",
+     71.59999999999998
+    ],
+    [
+     "iti_end",
+     71.59999999999998
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     71.59999999999998
+    ],
+    [
+     "hold_start",
+     71.59999999999998
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 70.99999999999999,
+    "response_time": 0.14999999999999147,
+    "response_ts": 71.04999999999998,
+    "score": "HIT",
+    "trial_number": 28,
+    "trial_start": 70.89999999999999,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     71.69999999999997
+    ],
+    [
+     "response_start",
+     71.69999999999997
+    ],
+    [
+     "response_duration_elapsed",
+     76.69999999999997
+    ],
+    [
+     "response_end",
+     76.69999999999997
+    ],
+    [
+     "trial_end",
+     76.69999999999997
+    ],
+    [
+     "iti_start",
+     76.69999999999997
+    ],
+    [
+     "iti_duration_elapsed",
+     77.19999999999997
+    ],
+    [
+     "iti_end",
+     77.19999999999997
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     77.19999999999997
+    ],
+    [
+     "hold_start",
+     77.19999999999997
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "no_response",
+    "response_start": 71.69999999999997,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "CR",
+    "trial_number": 29,
+    "trial_start": 71.59999999999998,
+    "trial_type": "nogo"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     77.29999999999997
+    ],
+    [
+     "response_start",
+     77.29999999999997
+    ],
+    [
+     "response_duration_elapsed",
+     82.29999999999997
+    ],
+    [
+     "response_end",
+     82.29999999999997
+    ],
+    [
+     "trial_end",
+     82.29999999999997
+    ],
+    [
+     "iti_start",
+     82.29999999999997
+    ],
+    [
+     "iti_duration_elapsed",
+     82.79999999999997
+    ],
+    [
+     "iti_end",
+     82.79999999999997
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     82.79999999999997
+    ],
+    [
+     "hold_start",
+     82.79999999999997
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "no_response",
+    "response_start": 77.29999999999997,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "CR",
+    "trial_number": 30,
+    "trial_start": 77.19999999999997,
+    "trial_type": "nogo"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     82.89999999999996
+    ],
+    [
+     "response_start",
+     82.89999999999996
+    ],
+    [
+     "reward_start",
+     82.94999999999996
+    ],
+    [
+     "response_end",
+     82.94999999999996
+    ],
+    [
+     "deliver_reward",
+     82.94999999999996
+    ],
+    [
+     "trial_end",
+     82.94999999999996
+    ],
+    [
+     "reward_end",
+     82.99999999999996
+    ],
+    [
+     "iti_start",
+     82.99999999999996
+    ],
+    [
+     "iti_duration_elapsed",
+     83.49999999999996
+    ],
+    [
+     "iti_end",
+     83.49999999999996
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     83.49999999999996
+    ],
+    [
+     "hold_start",
+     83.49999999999996
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 82.89999999999996,
+    "response_time": 0.14999999999999147,
+    "response_ts": 82.94999999999996,
+    "score": "HIT",
+    "trial_number": 31,
+    "trial_start": 82.79999999999997,
+    "trial_type": "go_forced"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     83.59999999999995
+    ],
+    [
+     "response_start",
+     83.59999999999995
+    ],
+    [
+     "response_duration_elapsed",
+     88.59999999999995
+    ],
+    [
+     "response_end",
+     88.59999999999995
+    ],
+    [
+     "trial_end",
+     88.59999999999995
+    ],
+    [
+     "iti_start",
+     88.59999999999995
+    ],
+    [
+     "iti_duration_elapsed",
+     89.09999999999995
+    ],
+    [
+     "iti_end",
+     89.09999999999995
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     89.09999999999995
+    ],
+    [
+     "hold_start",
+     89.09999999999995
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 83.59999999999995,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 32,
+    "trial_start": 83.49999999999996,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     89.19999999999995
+    ],
+    [
+     "response_start",
+     89.19999999999995
+    ],
+    [
+     "response_duration_elapsed",
+     94.19999999999995
+    ],
+    [
+     "response_end",
+     94.19999999999995
+    ],
+    [
+     "trial_end",
+     94.19999999999995
+    ],
+    [
+     "iti_start",
+     94.19999999999995
+    ],
+    [
+     "iti_duration_elapsed",
+     94.69999999999995
+    ],
+    [
+     "iti_end",
+     94.69999999999995
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     94.69999999999995
+    ],
+    [
+     "hold_start",
+     94.69999999999995
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 89.19999999999995,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 33,
+    "trial_start": 89.09999999999995,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     94.79999999999994
+    ],
+    [
+     "response_start",
+     94.79999999999994
+    ],
+    [
+     "reward_start",
+     94.84999999999994
+    ],
+    [
+     "response_end",
+     94.84999999999994
+    ],
+    [
+     "deliver_reward",
+     94.84999999999994
+    ],
+    [
+     "trial_end",
+     94.84999999999994
+    ],
+    [
+     "reward_end",
+     94.89999999999993
+    ],
+    [
+     "iti_start",
+     94.89999999999993
+    ],
+    [
+     "iti_duration_elapsed",
+     95.39999999999993
+    ],
+    [
+     "iti_end",
+     95.39999999999993
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     95.39999999999993
+    ],
+    [
+     "hold_start",
+     95.39999999999993
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 94.79999999999994,
+    "response_time": 0.14999999999999147,
+    "response_ts": 94.84999999999994,
+    "score": "HIT",
+    "trial_number": 34,
+    "trial_start": 94.69999999999995,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     95.49999999999993
+    ],
+    [
+     "response_start",
+     95.49999999999993
+    ],
+    [
+     "response_duration_elapsed",
+     100.49999999999993
+    ],
+    [
+     "response_end",
+     100.49999999999993
+    ],
+    [
+     "trial_end",
+     100.49999999999993
+    ],
+    [
+     "iti_start",
+     100.49999999999993
+    ],
+    [
+     "iti_duration_elapsed",
+     100.99999999999993
+    ],
+    [
+     "iti_end",
+     100.99999999999993
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     100.99999999999993
+    ],
+    [
+     "hold_start",
+     100.99999999999993
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 95.49999999999993,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 35,
+    "trial_start": 95.39999999999993,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     101.09999999999992
+    ],
+    [
+     "response_start",
+     101.09999999999992
+    ],
+    [
+     "reward_start",
+     101.14999999999992
+    ],
+    [
+     "response_end",
+     101.14999999999992
+    ],
+    [
+     "deliver_reward",
+     101.14999999999992
+    ],
+    [
+     "trial_end",
+     101.14999999999992
+    ],
+    [
+     "reward_end",
+     101.19999999999992
+    ],
+    [
+     "iti_start",
+     101.19999999999992
+    ],
+    [
+     "iti_duration_elapsed",
+     101.69999999999992
+    ],
+    [
+     "iti_end",
+     101.69999999999992
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     101.69999999999992
+    ],
+    [
+     "hold_start",
+     101.69999999999992
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 101.09999999999992,
+    "response_time": 0.14999999999999147,
+    "response_ts": 101.14999999999992,
+    "score": "HIT",
+    "trial_number": 36,
+    "trial_start": 100.99999999999993,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "early_lick",
+   "events": [
+    [
+     "reward_start",
+     101.74999999999991
+    ],
+    [
+     "trial_end",
+     101.74999999999991
+    ],
+    [
+     "to_start",
+     101.74999999999991
+    ],
+    [
+     "reward_end",
+     101.79999999999991
+    ],
+    [
+     "to_start",
+     101.79999999999991
+    ],
+    [
+     "to_duration_elapsed",
+     102.79999999999991
+    ],
+    [
+     "to_end",
+     102.79999999999991
+    ],
+    [
+     "iti_start",
+     102.79999999999991
+    ],
+    [
+     "iti_duration_elapsed",
+     103.29999999999991
+    ],
+    [
+     "iti_end",
+     103.29999999999991
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     103.29999999999991
+    ],
+    [
+     "hold_start",
+     103.29999999999991
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "early_reward",
+    "response_start": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "FA",
+    "trial_number": 37,
+    "trial_start": 101.69999999999992,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     103.3999999999999
+    ],
+    [
+     "response_start",
+     103.3999999999999
+    ],
+    [
+     "response_duration_elapsed",
+     108.3999999999999
+    ],
+    [
+     "response_end",
+     108.3999999999999
+    ],
+    [
+     "trial_end",
+     108.3999999999999
+    ],
+    [
+     "iti_start",
+     108.3999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     108.8999999999999
+    ],
+    [
+     "iti_end",
+     108.8999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     108.8999999999999
+    ],
+    [
+     "hold_start",
+     108.8999999999999
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "no_response",
+    "response_start": 103.3999999999999,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "CR",
+    "trial_number": 38,
+    "trial_start": 103.29999999999991,
+    "trial_type": "nogo_repeat"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     108.9999999999999
+    ],
+    [
+     "response_start",
+     108.9999999999999
+    ],
+    [
+     "response_duration_elapsed",
+     113.9999999999999
+    ],
+    [
+     "response_end",
+     113.9999999999999
+    ],
+    [
+     "trial_end",
+     113.9999999999999
+    ],
+    [
+     "iti_start",
+     113.9999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     114.4999999999999
+    ],
+    [
+     "iti_end",
+     114.4999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     114.4999999999999
+    ],
+    [
+     "hold_start",
+     114.4999999999999
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "no_response",
+    "response_start": 108.9999999999999,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "CR",
+    "trial_number": 39,
+    "trial_start": 108.8999999999999,
+    "trial_type": "nogo"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     114.5999999999999
+    ],
+    [
+     "response_start",
+     114.5999999999999
+    ],
+    [
+     "response_duration_elapsed",
+     119.5999999999999
+    ],
+    [
+     "response_end",
+     119.5999999999999
+    ],
+    [
+     "trial_end",
+     119.5999999999999
+    ],
+    [
+     "iti_start",
+     119.5999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     120.0999999999999
+    ],
+    [
+     "iti_end",
+     120.0999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     120.0999999999999
+    ],
+    [
+     "hold_start",
+     120.0999999999999
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 114.5999999999999,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 40,
+    "trial_start": 114.4999999999999,
+    "trial_type": "go_forced"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     120.19999999999989
+    ],
+    [
+     "response_start",
+     120.19999999999989
+    ],
+    [
+     "response_duration_elapsed",
+     125.19999999999989
+    ],
+    [
+     "response_end",
+     125.19999999999989
+    ],
+    [
+     "trial_end",
+     125.19999999999989
+    ],
+    [
+     "iti_start",
+     125.19999999999989
+    ],
+    [
+     "iti_duration_elapsed",
+     125.69999999999989
+    ],
+    [
+     "iti_end",
+     125.69999999999989
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     125.69999999999989
+    ],
+    [
+     "hold_start",
+     125.69999999999989
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 120.19999999999989,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 41,
+    "trial_start": 120.0999999999999,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     125.79999999999988
+    ],
+    [
+     "response_start",
+     125.79999999999988
+    ],
+    [
+     "response_duration_elapsed",
+     130.7999999999999
+    ],
+    [
+     "response_end",
+     130.7999999999999
+    ],
+    [
+     "trial_end",
+     130.7999999999999
+    ],
+    [
+     "iti_start",
+     130.7999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     131.2999999999999
+    ],
+    [
+     "iti_end",
+     131.2999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     131.2999999999999
+    ],
+    [
+     "hold_start",
+     131.2999999999999
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 125.79999999999988,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 42,
+    "trial_start": 125.69999999999989,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     131.3999999999999
+    ],
+    [
+     "response_start",
+     131.3999999999999
+    ],
+    [
+     "response_duration_elapsed",
+     136.3999999999999
+    ],
+    [
+     "response_end",
+     136.3999999999999
+    ],
+    [
+     "trial_end",
+     136.3999999999999
+    ],
+    [
+     "iti_start",
+     136.3999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     136.8999999999999
+    ],
+    [
+     "iti_end",
+     136.8999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     136.8999999999999
+    ],
+    [
+     "hold_start",
+     136.8999999999999
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 131.3999999999999,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 43,
+    "trial_start": 131.2999999999999,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     136.9999999999999
+    ],
+    [
+     "response_start",
+     136.9999999999999
+    ],
+    [
+     "response_duration_elapsed",
+     141.9999999999999
+    ],
+    [
+     "response_end",
+     141.9999999999999
+    ],
+    [
+     "trial_end",
+     141.9999999999999
+    ],
+    [
+     "iti_start",
+     141.9999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     142.4999999999999
+    ],
+    [
+     "iti_end",
+     142.4999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     142.4999999999999
+    ],
+    [
+     "hold_start",
+     142.4999999999999
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 136.9999999999999,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 44,
+    "trial_start": 136.8999999999999,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     142.59999999999988
+    ],
+    [
+     "response_start",
+     142.59999999999988
+    ],
+    [
+     "reward_start",
+     142.6499999999999
+    ],
+    [
+     "response_end",
+     142.6499999999999
+    ],
+    [
+     "deliver_reward",
+     142.6499999999999
+    ],
+    [
+     "trial_end",
+     142.6499999999999
+    ],
+    [
+     "reward_end",
+     142.6999999999999
+    ],
+    [
+     "iti_start",
+     142.6999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     143.1999999999999
+    ],
+    [
+     "iti_end",
+     143.1999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     143.1999999999999
+    ],
+    [
+     "hold_start",
+     143.1999999999999
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 142.59999999999988,
+    "response_time": 0.15000000000000568,
+    "response_ts": 142.6499999999999,
+    "score": "HIT",
+    "trial_number": 45,
+    "trial_start": 142.4999999999999,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     143.2999999999999
+    ],
+    [
+     "response_start",
+     143.2999999999999
+    ],
+    [
+     "response_duration_elapsed",
+     148.2999999999999
+    ],
+    [
+     "response_end",
+     148.2999999999999
+    ],
+    [
+     "trial_end",
+     148.2999999999999
+    ],
+    [
+     "iti_start",
+     148.2999999999999
+    ],
+    [
+     "iti_duration_elapsed",
+     148.7999999999999
+    ],
+    [
+     "iti_end",
+     148.7999999999999
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     148.7999999999999
+    ],
+    [
+     "hold_start",
+     148.7999999999999
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 143.2999999999999,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 46,
+    "trial_start": 143.1999999999999,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     148.8999999999999
+    ],
+    [
+     "response_start",
+     148.8999999999999
+    ],
+    [
+     "reward_start",
+     148.9499999999999
+    ],
+    [
+     "response_end",
+     148.9499999999999
+    ],
+    [
+     "deliver_reward",
+     148.9499999999999
+    ],
+    [
+     "trial_end",
+     148.9499999999999
+    ],
+    [
+     "reward_end",
+     148.99999999999991
+    ],
+    [
+     "iti_start",
+     148.99999999999991
+    ],
+    [
+     "iti_duration_elapsed",
+     149.49999999999991
+    ],
+    [
+     "iti_end",
+     149.49999999999991
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     149.49999999999991
+    ],
+    [
+     "hold_start",
+     149.49999999999991
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 148.8999999999999,
+    "response_time": 0.15000000000000568,
+    "response_ts": 148.9499999999999,
+    "score": "HIT",
+    "trial_number": 47,
+    "trial_start": 148.7999999999999,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     149.5999999999999
+    ],
+    [
+     "response_start",
+     149.5999999999999
+    ],
+    [
+     "reward_start",
+     149.64999999999992
+    ],
+    [
+     "response_end",
+     149.64999999999992
+    ],
+    [
+     "deliver_reward",
+     149.64999999999992
+    ],
+    [
+     "trial_end",
+     149.64999999999992
+    ],
+    [
+     "reward_end",
+     149.69999999999993
+    ],
+    [
+     "iti_start",
+     149.69999999999993
+    ],
+    [
+     "iti_duration_elapsed",
+     150.19999999999993
+    ],
+    [
+     "iti_end",
+     150.19999999999993
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     150.19999999999993
+    ],
+    [
+     "hold_start",
+     150.19999999999993
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 149.5999999999999,
+    "response_time": 0.15000000000000568,
+    "response_ts": 149.64999999999992,
+    "score": "HIT",
+    "trial_number": 48,
+    "trial_start": 149.49999999999991,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     150.29999999999993
+    ],
+    [
+     "response_start",
+     150.29999999999993
+    ],
+    [
+     "reward_start",
+     150.34999999999994
+    ],
+    [
+     "response_end",
+     150.34999999999994
+    ],
+    [
+     "deliver_reward",
+     150.34999999999994
+    ],
+    [
+     "trial_end",
+     150.34999999999994
+    ],
+    [
+     "reward_end",
+     150.39999999999995
+    ],
+    [
+     "iti_start",
+     150.39999999999995
+    ],
+    [
+     "iti_duration_elapsed",
+     150.89999999999995
+    ],
+    [
+     "iti_end",
+     150.89999999999995
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     150.89999999999995
+    ],
+    [
+     "hold_start",
+     150.89999999999995
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 150.29999999999993,
+    "response_time": 0.15000000000000568,
+    "response_ts": 150.34999999999994,
+    "score": "HIT",
+    "trial_number": 49,
+    "trial_start": 150.19999999999993,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     150.99999999999994
+    ],
+    [
+     "response_start",
+     150.99999999999994
+    ],
+    [
+     "reward_start",
+     151.04999999999995
+    ],
+    [
+     "response_end",
+     151.04999999999995
+    ],
+    [
+     "deliver_reward",
+     151.04999999999995
+    ],
+    [
+     "trial_end",
+     151.04999999999995
+    ],
+    [
+     "reward_end",
+     151.09999999999997
+    ],
+    [
+     "iti_start",
+     151.09999999999997
+    ],
+    [
+     "iti_duration_elapsed",
+     151.59999999999997
+    ],
+    [
+     "iti_end",
+     151.59999999999997
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     151.59999999999997
+    ],
+    [
+     "hold_start",
+     151.59999999999997
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 150.99999999999994,
+    "response_time": 0.15000000000000568,
+    "response_ts": 151.04999999999995,
+    "score": "HIT",
+    "trial_number": 50,
+    "trial_start": 150.89999999999995,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     151.69999999999996
+    ],
+    [
+     "response_start",
+     151.69999999999996
+    ],
+    [
+     "response_duration_elapsed",
+     156.69999999999996
+    ],
+    [
+     "response_end",
+     156.69999999999996
+    ],
+    [
+     "trial_end",
+     156.69999999999996
+    ],
+    [
+     "iti_start",
+     156.69999999999996
+    ],
+    [
+     "iti_duration_elapsed",
+     157.19999999999996
+    ],
+    [
+     "iti_end",
+     157.19999999999996
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     157.19999999999996
+    ],
+    [
+     "hold_start",
+     157.19999999999996
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "no_response",
+    "response_start": 151.69999999999996,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "CR",
+    "trial_number": 51,
+    "trial_start": 151.59999999999997,
+    "trial_type": "nogo"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     157.29999999999995
+    ],
+    [
+     "response_start",
+     157.29999999999995
+    ],
+    [
+     "response_duration_elapsed",
+     162.29999999999995
+    ],
+    [
+     "response_end",
+     162.29999999999995
+    ],
+    [
+     "trial_end",
+     162.29999999999995
+    ],
+    [
+     "iti_start",
+     162.29999999999995
+    ],
+    [
+     "iti_duration_elapsed",
+     162.79999999999995
+    ],
+    [
+     "iti_end",
+     162.79999999999995
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     162.79999999999995
+    ],
+    [
+     "hold_start",
+     162.79999999999995
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 157.29999999999995,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 52,
+    "trial_start": 157.19999999999996,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     162.89999999999995
+    ],
+    [
+     "response_start",
+     162.89999999999995
+    ],
+    [
+     "response_duration_elapsed",
+     167.89999999999995
+    ],
+    [
+     "response_end",
+     167.89999999999995
+    ],
+    [
+     "trial_end",
+     167.89999999999995
+    ],
+    [
+     "iti_start",
+     167.89999999999995
+    ],
+    [
+     "iti_duration_elapsed",
+     168.39999999999995
+    ],
+    [
+     "iti_end",
+     168.39999999999995
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     168.39999999999995
+    ],
+    [
+     "hold_start",
+     168.39999999999995
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 162.89999999999995,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 53,
+    "trial_start": 162.79999999999995,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     168.49999999999994
+    ],
+    [
+     "response_start",
+     168.49999999999994
+    ],
+    [
+     "reward_start",
+     168.54999999999995
+    ],
+    [
+     "response_end",
+     168.54999999999995
+    ],
+    [
+     "deliver_reward",
+     168.54999999999995
+    ],
+    [
+     "trial_end",
+     168.54999999999995
+    ],
+    [
+     "reward_end",
+     168.59999999999997
+    ],
+    [
+     "iti_start",
+     168.59999999999997
+    ],
+    [
+     "iti_duration_elapsed",
+     169.09999999999997
+    ],
+    [
+     "iti_end",
+     169.09999999999997
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     169.09999999999997
+    ],
+    [
+     "hold_start",
+     169.09999999999997
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 168.49999999999994,
+    "response_time": 0.15000000000000568,
+    "response_ts": 168.54999999999995,
+    "score": "HIT",
+    "trial_number": 54,
+    "trial_start": 168.39999999999995,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "early_lick",
+   "events": [
+    [
+     "reward_start",
+     169.14999999999998
+    ],
+    [
+     "trial_end",
+     169.14999999999998
+    ],
+    [
+     "to_start",
+     169.14999999999998
+    ],
+    [
+     "reward_end",
+     169.2
+    ],
+    [
+     "to_start",
+     169.2
+    ],
+    [
+     "to_duration_elapsed",
+     170.2
+    ],
+    [
+     "to_end",
+     170.2
+    ],
+    [
+     "iti_start",
+     170.2
+    ],
+    [
+     "iti_duration_elapsed",
+     170.7
+    ],
+    [
+     "iti_end",
+     170.7
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     170.7
+    ],
+    [
+     "hold_start",
+     170.7
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "early_reward",
+    "response_start": "nan",
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "FA",
+    "trial_number": 55,
+    "trial_start": 169.09999999999997,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     170.79999999999998
+    ],
+    [
+     "response_start",
+     170.79999999999998
+    ],
+    [
+     "reward_start",
+     170.85
+    ],
+    [
+     "response_end",
+     170.85
+    ],
+    [
+     "trial_end",
+     170.85
+    ],
+    [
+     "to_start",
+     170.85
+    ],
+    [
+     "reward_end",
+     170.9
+    ],
+    [
+     "to_start",
+     170.9
+    ],
+    [
+     "to_duration_elapsed",
+     171.9
+    ],
+    [
+     "to_end",
+     171.9
+    ],
+    [
+     "iti_start",
+     171.9
+    ],
+    [
+     "iti_duration_elapsed",
+     172.4
+    ],
+    [
+     "iti_end",
+     172.4
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     172.4
+    ],
+    [
+     "hold_start",
+     172.4
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 170.79999999999998,
+    "response_time": 0.15000000000000568,
+    "response_ts": 170.85,
+    "score": "FA",
+    "trial_number": 56,
+    "trial_start": 170.7,
+    "trial_type": "nogo_repeat"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     172.5
+    ],
+    [
+     "response_start",
+     172.5
+    ],
+    [
+     "reward_start",
+     172.55
+    ],
+    [
+     "response_end",
+     172.55
+    ],
+    [
+     "trial_end",
+     172.55
+    ],
+    [
+     "to_start",
+     172.55
+    ],
+    [
+     "reward_end",
+     172.60000000000002
+    ],
+    [
+     "to_start",
+     172.60000000000002
+    ],
+    [
+     "to_duration_elapsed",
+     173.60000000000002
+    ],
+    [
+     "to_end",
+     173.60000000000002
+    ],
+    [
+     "iti_start",
+     173.60000000000002
+    ],
+    [
+     "iti_duration_elapsed",
+     174.10000000000002
+    ],
+    [
+     "iti_end",
+     174.10000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     174.10000000000002
+    ],
+    [
+     "hold_start",
+     174.10000000000002
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "reward",
+    "response_start": 172.5,
+    "response_time": 0.15000000000000568,
+    "response_ts": 172.55,
+    "score": "FA",
+    "trial_number": 57,
+    "trial_start": 172.4,
+    "trial_type": "nogo_repeat"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     174.20000000000002
+    ],
+    [
+     "response_start",
+     174.20000000000002
+    ],
+    [
+     "response_duration_elapsed",
+     179.20000000000002
+    ],
+    [
+     "response_end",
+     179.20000000000002
+    ],
+    [
+     "trial_end",
+     179.20000000000002
+    ],
+    [
+     "iti_start",
+     179.20000000000002
+    ],
+    [
+     "iti_duration_elapsed",
+     179.70000000000002
+    ],
+    [
+     "iti_end",
+     179.70000000000002
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     179.70000000000002
+    ],
+    [
+     "hold_start",
+     179.70000000000002
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 174.20000000000002,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 58,
+    "trial_start": 174.10000000000002,
+    "trial_type": "go_forced"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "lick",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     179.8
+    ],
+    [
+     "response_start",
+     179.8
+    ],
+    [
+     "reward_start",
+     179.85000000000002
+    ],
+    [
+     "response_end",
+     179.85000000000002
+    ],
+    [
+     "deliver_reward",
+     179.85000000000002
+    ],
+    [
+     "trial_end",
+     179.85000000000002
+    ],
+    [
+     "reward_end",
+     179.90000000000003
+    ],
+    [
+     "iti_start",
+     179.90000000000003
+    ],
+    [
+     "iti_duration_elapsed",
+     180.40000000000003
+    ],
+    [
+     "iti_end",
+     180.40000000000003
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     180.40000000000003
+    ],
+    [
+     "hold_start",
+     180.40000000000003
+    ]
+   ],
+   "log": {
+    "correct": true,
+    "response": "reward",
+    "response_start": 179.8,
+    "response_time": 0.15000000000000568,
+    "response_ts": 179.85000000000002,
+    "score": "HIT",
+    "trial_number": 59,
+    "trial_start": 179.70000000000002,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  },
+  {
+   "action": "withhold",
+   "events": [
+    [
+     "hold_duration_elapsed",
+     180.50000000000003
+    ],
+    [
+     "response_start",
+     180.50000000000003
+    ],
+    [
+     "response_duration_elapsed",
+     185.50000000000003
+    ],
+    [
+     "response_end",
+     185.50000000000003
+    ],
+    [
+     "trial_end",
+     185.50000000000003
+    ],
+    [
+     "iti_start",
+     185.50000000000003
+    ],
+    [
+     "iti_duration_elapsed",
+     186.00000000000003
+    ],
+    [
+     "iti_end",
+     186.00000000000003
+    ],
+    [
+     "trial_ready",
+     null
+    ],
+    [
+     "trial_start",
+     186.00000000000003
+    ],
+    [
+     "hold_start",
+     186.00000000000003
+    ]
+   ],
+   "log": {
+    "correct": false,
+    "response": "no_response",
+    "response_start": 180.50000000000003,
+    "response_time": "nan",
+    "response_ts": "nan",
+    "score": "MISS",
+    "trial_number": 60,
+    "trial_start": 180.40000000000003,
+    "trial_type": "go"
+   },
+   "short_poke": false
+  }
+ ]
+}

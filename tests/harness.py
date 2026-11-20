@@ -7,8 +7,9 @@ keyboard IO manifest, applies the paradigm's saved preferences
 (`config/psi/preferences/<paradigm>/default.preferences`, when there is one)
 and configures the stimuli, as psi does when an experiment starts. The
 controller is the paradigm's real plugin (`BehaviorPlugin` for the N-AFC
-and go/nogo paradigms built on behavior_nafc, `PassivePlugin` for the
-passive ones) with these replaced (see `harness_plugin`):
+and go/nogo paradigms built on behavior_nafc, the behavior_gonogo plugins
+for NTD and STD, `PassivePlugin` for the passive ones) with these replaced
+(see `harness_plugin`):
 
 * the clock (`get_ts`), which only moves when the test moves it;
 * timers, which are fired by hand (`fire`);
@@ -42,6 +43,8 @@ with enaml.imports():
     from psilbhb.paradigms.behavior.behavior_nafc_plugin import (
         BehaviorPlugin, NAFCEvent,
     )
+    from psilbhb.paradigms.behavior import behavior_gonogo
+    from psilbhb.paradigms.behavior.behavior_gonogo import GoNogoEvent
     from psilbhb.paradigms.behavior.passive import PassiveManifest
     from psilbhb.paradigms.behavior.passive_plugin import (
         PassiveEvent, PassivePlugin,
@@ -156,9 +159,18 @@ def harness_plugin(base, events):
             return self.h_outputs[name]
 
         def handle_event(self, event, timestamp=None):
-            if event.name in ('np_start', 'np_end'):
+            # The go/nogo plugin does not track the nose-poke, and its
+            # events are named by strings rather than tuples.
+            if event.name in ('np_start', 'np_end') and \
+                    hasattr(self, 'np_active'):
                 self.np_active = event.name == 'np_start'
-            if event.value[:2] == ('response', 'start') and \
+            if event.name == 'reward_start':
+                self.h_held.add('reward')
+            elif event.name == 'reward_end':
+                self.h_held.discard('reward')
+            elif not isinstance(event.value, tuple):
+                pass
+            elif event.value[:2] == ('response', 'start') and \
                     len(event.value) > 2:
                 self.h_held.add(event.value[2])
             elif event.value[:2] == ('response', 'end') and \
@@ -207,6 +219,14 @@ def harness_plugin(base, events):
 
 HarnessPlugin = harness_plugin(BehaviorPlugin, NAFCEvent)
 PassiveHarnessPlugin = harness_plugin(PassivePlugin, PassiveEvent)
+
+#: The go/nogo plugins (behavior_gonogo), by the plugin each manifest uses.
+GONOGO_HARNESS = {
+    plugin: harness_plugin(plugin, GoNogoEvent)
+    for plugin in (behavior_gonogo.BehaviorPlugin,
+                   behavior_gonogo.AutoBehaviorPlugin,
+                   behavior_gonogo.InitiatedBehaviorPlugin)
+}
 
 
 def plugin_manifests(paradigm):
@@ -278,7 +298,8 @@ class Session:
                 # WavSetManifest: the trials' stimuli (epoch) or a
                 # continuous background.
                 self.core.invoke_command(manifest.id + '.configure_stimuli')
-        return self.controller.wavset
+        # The go/nogo paradigms play psi tokens, not a WavSet.
+        return getattr(self.controller, 'wavset', None)
 
     def background(self, duration):
         '''
@@ -315,11 +336,16 @@ def build_session(name, monkeypatch):
     # `Session.background`).
     monkeypatch.setattr(wav_set_manifest, 'deferred_call',
                         lambda *args, **kwargs: None)
+    # The go/nogo manifest checks the rig's microphones once it is loaded.
+    monkeypatch.setattr(behavior_gonogo, 'deferred_call',
+                        lambda *args, **kwargs: None)
     paradigm = paradigm_manager.get_paradigm(name)
     manifests = plugin_manifests(paradigm)
     for m in manifests:
         if isinstance(m, PassiveManifest):
             m.factory = PassiveHarnessPlugin
+        elif isinstance(m, behavior_gonogo.BehaviorManifest):
+            m.factory = GONOGO_HARNESS[m.factory]
         elif hasattr(m, 'N_response') and hasattr(m, 'factory'):
             n = m.N_response
             m.factory = lambda n=n: HarnessPlugin(N_response=n)
