@@ -379,14 +379,13 @@ class BehaviorPlugin(BaseBehaviorPlugin):
         self.invoke_actions('trial_end', ts, kw={'result': self.trial_info.copy()})
 
         if score == NAFCTrialScore.incorrect:
-            # Call timeout actions and then wait for animal to withdraw from spout
-            self.advance_state('to', ts)
-            self.trial_state = getattr(NAFCTrialState, f'waiting_for_to')
-            self.invoke_actions(f'to_start', ts)
-            elapsed_event = getattr(NAFCEvent, f'to_duration_elapsed')
-            self.start_event_timer(f'to_duration', elapsed_event)
+            # Call timeout actions. If the animal is on the spout, the
+            # timeout runs once it withdraws.
+            self.invoke_actions('to_start', ts)
             if response.value.startswith('spout'):
                 self.start_wait_for_reward_end(ts, 'to')
+            else:
+                self.start_timeout('to_duration')
 
         elif score == NAFCTrialScore.invalid:
             # Early withdraw from nose-poke
@@ -396,11 +395,8 @@ class BehaviorPlugin(BaseBehaviorPlugin):
             with o1.engine.lock:
                 self.waveforms[0].cancel()
                 self.waveforms[1].cancel()
-            self.advance_state('to', ts)
-            self.trial_state = getattr(NAFCTrialState, f'waiting_for_to')
-            self.invoke_actions(f'to_start', ts)
-            elapsed_event = getattr(NAFCEvent, f'to_duration_elapsed')
-            self.start_event_timer(f'early_np_to_duration', elapsed_event)
+            self.invoke_actions('to_start', ts)
+            self.start_timeout('early_np_to_duration')
         elif (score == NAFCTrialScore.correct) and response.value.startswith('spout'):
             # If the correct response is not a nose-poke, then this means that
             # the animal will still be on the spout. Need to wait for animal to
@@ -425,13 +421,25 @@ class BehaviorPlugin(BaseBehaviorPlugin):
         elapsed_event = getattr(NAFCEvent, f'{state}_duration_elapsed')
         self.start_event_timer(f'{state}_duration', elapsed_event)
 
+    def start_timeout(self, duration):
+        '''
+        Run the timeout for `duration` (the name of the parameter). The
+        timeout actions (`to_start`) have already been called.
+        '''
+        self.trial_state = NAFCTrialState.waiting_for_to
+        self.start_event_timer(duration, NAFCEvent.to_duration_elapsed)
+
     def start_wait_for_reward_end(self, timestamp, next_state):
         self.trial_state = NAFCTrialState.waiting_for_reward_end
         self.next_trial_state = next_state
 
     def handle_waiting_for_reward_end(self, event, timestamp):
         if event.value[:2] == ('response', 'end'):
-            self.advance_state(self.next_trial_state, timestamp)
+            if self.next_trial_state == 'to':
+                # The timeout started when the trial ended.
+                self.start_timeout('to_duration')
+            else:
+                self.advance_state(self.next_trial_state, timestamp)
 
     def handle_waiting_for_to(self, event, timestamp):
         if event == NAFCEvent.to_duration_elapsed:

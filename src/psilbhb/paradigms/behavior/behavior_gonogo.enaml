@@ -383,7 +383,14 @@ class BehaviorPlugin(BaseBehaviorPlugin):
 
     def handle_waiting_for_reward_end(self, event, timestamp):
         if event in (GoNogoEvent.reward_end, GoNogoEvent.digital_reward_end):
-            self.advance_state(self.next_trial_state, timestamp)
+            if self.next_trial_state == 'to':
+                # The timeout actions ran when the trial ended. The timeout
+                # runs once the animal withdraws.
+                self.trial_state = GoNogoTrialState.waiting_for_to
+                self.start_event_timer('to_duration',
+                                       GoNogoEvent.to_duration_elapsed)
+            else:
+                self.advance_state(self.next_trial_state, timestamp)
 
     def handle_waiting_for_trial_start(self, event, timestamp):
         pass
