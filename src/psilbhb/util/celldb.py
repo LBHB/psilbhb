@@ -19,6 +19,8 @@ import pandas.io.sql as psql
 from psi import get_config
 from psi.util import PSIJsonEncoder
 
+from psilbhb.util import celldb_offline
+
 log = logging.getLogger(__name__)
 
 def readlogs(logpath=None, rawid=None, c=None):
@@ -216,17 +218,32 @@ class celldb():
         self.MYSQL_HOST = get_config('PSILBHB_MYSQL_HOST')
         self.MYSQL_PORT = get_config('PSILBHB_MYSQL_PORT')
         self.MYSQL_DB = get_config('PSILBHB_MYSQL_DB')
-        self.TESTMODE = get_config('PSILBHB_MYSQL_TESTMODE')
+        #: True to use the local test database (see `celldb_offline`)
+        #: rather than the server.
+        self.OFFLINE = get_config('PSILBHB_CELLDB_OFFLINE')
+        # Test mode keeps writes off the server. The offline database is
+        # not the server, and the launcher needs its writes (e.g., it looks
+        # up the penetration it just created), so they are made.
+        self.TESTMODE = get_config('PSILBHB_MYSQL_TESTMODE') \
+            and not self.OFFLINE
 
     def Engine(self):
         '''Returns a mysql engine object. Creates the engine if necessary.
         Otherwise returns the existing one.'''
-        global __ENGINE__
-
-        uri = self.get_db_uri()
         if self.ENGINE is None:
-            self.ENGINE = create_engine(uri, pool_recycle=1600)
-
+            if self.OFFLINE:
+                path = get_config('PSILBHB_CELLDB_OFFLINE_PATH')
+                path.parent.mkdir(parents=True, exist_ok=True)
+                self.ENGINE = create_engine(f'sqlite:///{path.as_posix()}')
+                celldb_offline.create(self.ENGINE)
+            elif self.MYSQL_HOST is None:
+                raise ValueError(
+                    'The celldb server is not set up. Set PSILBHB_MYSQL_HOST, '
+                    '_USER, _PASS and _DB with psi-config set, or set '
+                    'PSILBHB_CELLDB_OFFLINE to use a local test database.')
+            else:
+                self.ENGINE = create_engine(self.get_db_uri(),
+                                            pool_recycle=1600)
         return self.ENGINE
 
     def Session(self):
@@ -276,16 +293,21 @@ class celldb():
         except exc.SQLAlchemyError as OpErr:
             if OpErr._message().count('Lost connection to MySQL server during query')>0:
                 log.warning('Lost connection to MySQL server during query, trying again.')
-                d = pd.read_sql_query(sql=sql, con=engine, params=params)
+                d = pd.read_sql_query(sql=text(sql), con=engine, params=params)
+            else:
+                raise ValueError(
+                    f"pd_query error on sql={sql} params={params}") from OpErr
 
         if d is None:
             raise ValueError(f"pd_query error on sql={sql} params={params}")
         return d
 
     def sqlexec(self, sql):
-        engine = self.Engine()
-        conn = engine.connect()
-        conn.execute(text(sql))
+        if self.TESTMODE:
+            print(sql)
+            return True
+        with self.Engine().begin() as conn:
+            conn.execute(text(sql))
 
         return True
 
@@ -294,7 +316,11 @@ class celldb():
         TODO: what if d is too long?
         """
         engine = self.Engine()
-        conn = engine.connect()
+        if self.OFFLINE:
+            with engine.begin() as conn:
+                for _, row in d.iterrows():
+                    rowid = celldb_offline.insert(conn, table, row.to_dict())
+            return rowid
 
         # creating column list for insertion
         cols = "`,`".join([str(i) for i in d.columns.tolist()])
@@ -324,7 +350,8 @@ class celldb():
             print(sql)
             return sql
         else:
-            res = conn.execute(text(sql))
+            with engine.begin() as conn:
+                res = conn.execute(text(sql))
             return res.lastrowid
 
     def sqlupdate(self, table, id, d=None, idfield='id'):
@@ -332,7 +359,6 @@ class celldb():
         TODO: what if d is too long?
         """
         engine = self.Engine()
-        conn = engine.connect()
 
         if ('runclass' in d.keys()) & ('runclassid' not in d.keys()):
             drc = self.pd_query(f"SELECT * FROM gRunClass WHERE name='{d['runclass']}'")
@@ -353,8 +379,14 @@ class celldb():
         print(sql)
         if self.TESTMODE:
             print(sql)
+        elif self.OFFLINE:
+            # Parameters, as SQLite does not take values such as nan
+            # written into the statement.
+            with engine.begin() as conn:
+                celldb_offline.update(conn, table, idfield, id, d)
         else:
-            conn.execute(text(sql))
+            with engine.begin() as conn:
+                conn.execute(text(sql))
 
     def get_users(self):
         d = self.pd_query("SELECT id,userid,email FROM gUserPrefs WHERE active")
@@ -386,7 +418,7 @@ class celldb():
             wherestr = f"WHERE gDataRaw.id={rawid}"
         sql = "SELECT gDataRaw.*, gCellMaster.penid" +\
               " FROM gDataRaw INNER JOIN gCellMaster" +\
-              f" ON gDataRaw.masterid=gCellMaster.id {wherestr} ORDER BY id"
+              f" ON gDataRaw.masterid=gCellMaster.id {wherestr} ORDER BY gDataRaw.id"
 
         return self.pd_query(sql)
 
@@ -615,6 +647,9 @@ class celldb():
             behavior = "passive"
 
         masterid = sitedata.id
+        if self.OFFLINE:
+            with self.Engine().begin() as conn:
+                celldb_offline.ensure_runclass(conn, runclass)
         sql = f"SELECT * FROM gRunClass where name='{runclass}'"
         runclassdata = self.pd_query(sql)
         if len(runclassdata) == 1:

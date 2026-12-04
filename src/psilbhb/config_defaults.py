@@ -42,6 +42,12 @@ DEFAULTS = {
     'PSILBHB_MYSQL_DB': Setting(str, doc='celldb database name.'),
     'PSILBHB_MYSQL_TESTMODE': Setting(
         bool, False, doc='Print celldb writes instead of making them.'),
+    'PSILBHB_CELLDB_OFFLINE': Setting(
+        bool, False,
+        doc='Use a local test database instead of the celldb server.'),
+    'PSILBHB_CELLDB_OFFLINE_PATH': Setting(
+        Path, lambda: get_config('PSI_BASE_DIRECTORY') / 'celldb-offline.sqlite',
+        doc='The local test database used when PSILBHB_CELLDB_OFFLINE is set.'),
 
     #: Launcher state, previously experiment_launcher.json beside psi's
     #: config.py and celldblauncher.json in the preferences folder. The

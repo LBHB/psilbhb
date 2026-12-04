@@ -39,6 +39,26 @@ Code-only changes that do none of these are not listed.
   path (`prb_bg_path`) defaulted to a blank expression, which psi cannot
   evaluate, so these paradigms could not start. It now defaults to `''` (no
   probes).
+- **celldb writes are committed.** With SQLAlchemy 2 (installed with this
+  psilbhb), celldb's inserts, updates and deletes ran in a transaction that
+  was never committed, so they may have been rolled back. They are now
+  committed. If runs made with SQLAlchemy 2 are missing from celldb
+  (`gDataRaw`, and the parameters and results in `gData`), this was the
+  cause.
+- **Test mode makes no celldb writes.** With `PSILBHB_MYSQL_TESTMODE` set,
+  saving a run's results still deleted its earlier results from `gData`.
+  It now prints the deletion, like the other writes.
+
+### celldb
+
+- **Offline mode for testing.** With `PSILBHB_CELLDB_OFFLINE` set, celldb
+  uses a local SQLite file rather than the server, so the celldb launcher
+  runs without celldb. Writes go to that file even in test mode
+  (`PSILBHB_MYSQL_TESTMODE`), which only keeps writes off the server. The
+  setting is saved with each recording.
+- **A clearer error when celldb is not set up.** The launcher said
+  `pd_query error on sql=...`. It now says that `PSILBHB_MYSQL_HOST` is not
+  set, and other database errors show the error the server gave.
 
 ### Removed
 

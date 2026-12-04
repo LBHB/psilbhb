@@ -125,7 +125,9 @@ and you set them with `psi-config set` like psi's own.
 | `PSILBHB_REMOTE_ROOT` | Shared folder that behavior charts are saved under. |
 | `PSILBHB_OPENEPHYS_ROOT`, `PSILBHB_OPENEPHYS_ROOT2` | Where Open Ephys records, as seen from this computer. |
 | `PSILBHB_MYSQL_HOST`, `_PORT`, `_USER`, `_PASS`, `_DB` | The celldb server. Only needed for the celldb launcher. |
-| `PSILBHB_MYSQL_TESTMODE` | Print celldb writes instead of making them. |
+| `PSILBHB_MYSQL_TESTMODE` | Print celldb writes instead of making them. Reads still go to the server. Has no effect offline. |
+| `PSILBHB_CELLDB_OFFLINE` | Use a local test database instead of the celldb server (see below). |
+| `PSILBHB_CELLDB_OFFLINE_PATH` | The local test database. Defaults to `celldb-offline.sqlite` in `PSI_BASE_DIRECTORY`. |
 | `PSIOPENEPHYS_URI` | The Open Ephys server (psiopenephys's setting). |
 
 `PSILBHB_LAUNCHER_*` settings are written by the launcher to remember your
@@ -160,6 +162,20 @@ on optional plugins such as `psiopenephys`. Run `psi --help` for the rest.
 On the rigs, `psi-celldb` opens the launcher. It creates the celldb entry for
 each run, names the data folder, and saves the results to celldb afterwards.
 It needs the `PSILBHB_MYSQL_*` settings and a connection to celldb.
+
+To try the launcher without celldb (e.g., on a laptop), use the offline
+database:
+
+```
+psi-config set PSILBHB_CELLDB_OFFLINE true
+```
+
+It is a local SQLite file with one animal (`Test`) and one experimenter
+(`test`). Runs are created and numbered as they would be in celldb, and the
+results are saved to it. Delete the file to start over, and set
+`PSILBHB_CELLDB_OFFLINE` back to `false` to use celldb again. Recordings
+save the setting with their other settings, so data from an offline run can
+be told apart.
 
 ## The keyboard manifest
 
