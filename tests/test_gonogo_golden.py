@@ -185,10 +185,9 @@ def test_trial_sequence(paradigm, variant, monkeypatch, sounds, update):
         assert a == e, f'trial {i + 1}'
 
 
-@pytest.mark.xfail(strict=True, raises=AttributeError,
-                   reason="STD's manifest uses behavior_gonogo.BehaviorPlugin, "
-                          "which has no start_trial, so no trial can start")
 def test_std_starts_a_trial(monkeypatch):
+    # STD's manifest uses behavior_gonogo.BehaviorPlugin itself, which had no
+    # start_trial (only its subclasses did), so no trial could start.
     session = harness.load_paradigm('STD', monkeypatch)
     try:
         session.start()

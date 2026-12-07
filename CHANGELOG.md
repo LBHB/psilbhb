@@ -55,6 +55,9 @@ Code-only changes that do none of these are not listed.
   starting the target needs that lock. The window froze and ignored input
   (so a held key, or a nose-poke on the keyboard IO, never ended) from the
   first trial on. This was on any IO, not only the keyboard.
+- **STD can start a trial.** Its controller had no `start_trial` (only
+  the other go/nogo controllers had one), so it failed as soon as a trial
+  was due to start.
 - **The go/nogo paradigms (NTD) show the end-of-experiment dialog.** When
   the experiment stopped, on an error or otherwise, psi's results or error
   dialog did not appear, so an error was only printed to the console. What

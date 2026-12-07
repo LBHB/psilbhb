@@ -220,6 +220,22 @@ class BehaviorPlugin(BaseBehaviorPlugin):
         # (and error) dialog from what experiment_end's actions return.
         return super().invoke_actions(*args, **kwargs)
 
+    def start_trial(self):
+        # This is broken into a separate method to allow the toolbar to call
+        # this method for training.
+        #
+        # Not under the target's engine lock: the trial_start actions run on
+        # psi's control dispatcher thread, and target.start (start_output)
+        # takes that lock there while it activates the target. Held here,
+        # on the GUI thread, while waiting for those actions, the two
+        # threads waited on each other: the GUI froze, ignoring input (so a
+        # held key never came up), until interrupted.
+        log.info('Starting next trial')
+        ts = self.get_ts()
+        self.invoke_actions(GoNogoEvent.trial_start.name, ts)
+        self.advance_state('hold', ts)
+        self.trial_info['trial_start'] = ts
+
     def can_modify(self):
         return self.trial_state in (
             GoNogoTrialState.waiting_for_trial_start,
@@ -451,22 +467,6 @@ class AutoBehaviorPlugin(BehaviorPlugin):
             # If the animal does not maintain the nose-poke long enough,
             # this value will be deleted.
             self.trial_info['np_start'] = np_start_time
-
-    def start_trial(self):
-        # This is broken into a separate method to allow the toolbar to call
-        # this method for training.
-        #
-        # Not under the target's engine lock: the trial_start actions run on
-        # psi's control dispatcher thread, and target.start (start_output)
-        # takes that lock there while it activates the target. Held here,
-        # on the GUI thread, while waiting for those actions, the two
-        # threads waited on each other: the GUI froze, ignoring input (so a
-        # held key never came up), until interrupted.
-        log.info('Starting next trial')
-        ts = self.get_ts()
-        self.invoke_actions(GoNogoEvent.trial_start.name, ts)
-        self.advance_state('hold', ts)
-        self.trial_info['trial_start'] = ts
 
 
 class InitiatedBehaviorPlugin(BehaviorPlugin):
