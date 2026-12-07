@@ -775,7 +775,7 @@
   "post_silence": 0.1,
   "pre_silence": 0.1,
   "primary_channel": 0,
-  "ramp": 10,
+  "ramp": 0.001,
   "random_seed": 0,
   "replace_background": false,
   "snr": 10,

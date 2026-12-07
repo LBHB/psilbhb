@@ -770,7 +770,7 @@
  "constant": {
   "current_full_rep": 1,
   "duration": 0.1,
-  "include_mono": false,
+  "include_mono": true,
   "iti_duration": 0.1,
   "post_silence": 0.05,
   "pre_silence": 0.05,
@@ -795,30 +795,19 @@
    0
   ],
   "probe_octaves": [
-   -0.8,
-   -0.5,
-   -0.3,
-   -0.2,
-   -0.1,
-   0,
-   0.1,
-   0.2,
-   0.3,
-   0.5,
-   0.8
+   1
   ],
   "ramp": 10,
   "random_seed": 0,
   "reference_center": [
    1000,
-   2000
+   1500
   ],
   "reference_level": 50,
   "replace_background": false,
   "snr": 10,
   "switch_channels": false,
   "target_delay": 0.5,
-  "this_probe_channel": 1,
   "this_ref_channel": 0,
   "this_snr": 0,
   "trial_reps": 10
@@ -826,15 +815,16 @@
  "trials": [
   {
    "log": {
-    "event_name": "871:0+871:1:0:0",
-    "this_name": "871:0+871:1:0:0",
-    "this_probe_frequency": 871.0,
-    "this_reference_frequency": 871.0,
+    "event_name": "1400:0",
+    "this_name": "1400:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 0.0,
+    "this_reference_frequency": 1400.0,
     "trial_idx": 1,
     "trial_number": 1,
     "trial_start": 0.0,
     "ts_stim": 0.3,
-    "wav_set_idx": 25
+    "wav_set_idx": 30
    },
    "sync": [
     [
@@ -859,15 +849,16 @@
   },
   {
    "log": {
-    "event_name": "1414:0+1414:1:0:0",
-    "this_name": "1414:0+1414:1:0:0",
-    "this_probe_frequency": 1414.0,
-    "this_reference_frequency": 1414.0,
+    "event_name": "1218:0+1218:1:0:0",
+    "this_name": "1218:0+1218:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1218.0,
+    "this_reference_frequency": 1218.0,
     "trial_idx": 2,
     "trial_number": 2,
     "trial_start": 0.6,
     "ts_stim": 0.8999999999999999,
-    "wav_set_idx": 30
+    "wav_set_idx": 39
    },
    "sync": [
     [
@@ -892,15 +883,16 @@
   },
   {
    "log": {
-    "event_name": "1000:0+1741:1:0:0",
-    "this_name": "1000:0+1741:1:0:0",
-    "this_probe_frequency": 1741.0,
-    "this_reference_frequency": 1000.0,
+    "event_name": "1500:0+1500:1:0:0",
+    "this_name": "1500:0+1500:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1500.0,
+    "this_reference_frequency": 1500.0,
     "trial_idx": 3,
     "trial_number": 3,
     "trial_start": 1.2000000000000002,
     "ts_stim": 1.5000000000000002,
-    "wav_set_idx": 10
+    "wav_set_idx": 42
    },
    "sync": [
     [
@@ -925,15 +917,16 @@
   },
   {
    "log": {
-    "event_name": "574:0+574:1:0:0",
-    "this_name": "574:0+574:1:0:0",
-    "this_probe_frequency": 574.0,
-    "this_reference_frequency": 574.0,
+    "event_name": "1608:0",
+    "this_name": "1608:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 0.0,
+    "this_reference_frequency": 1608.0,
     "trial_idx": 4,
     "trial_number": 4,
     "trial_start": 1.8000000000000003,
     "ts_stim": 2.1,
-    "wav_set_idx": 22
+    "wav_set_idx": 32
    },
    "sync": [
     [
@@ -958,15 +951,16 @@
   },
   {
    "log": {
-    "event_name": "1625:0+1625:1:0:0",
-    "this_name": "1625:0+1625:1:0:0",
-    "this_probe_frequency": 1625.0,
-    "this_reference_frequency": 1625.0,
+    "event_name": "1414:0+1414:1:0:0",
+    "this_name": "1414:0+1414:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1414.0,
+    "this_reference_frequency": 1414.0,
     "trial_idx": 5,
     "trial_number": 5,
     "trial_start": 2.4000000000000004,
     "ts_stim": 2.7,
-    "wav_set_idx": 51
+    "wav_set_idx": 22
    },
    "sync": [
     [
@@ -991,15 +985,16 @@
   },
   {
    "log": {
-    "event_name": "1000:0+1149:1:0:0",
-    "this_name": "1000:0+1149:1:0:0",
-    "this_probe_frequency": 1149.0,
-    "this_reference_frequency": 1000.0,
+    "event_name": "1061:0+1061:1:0:0",
+    "this_name": "1061:0+1061:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1061.0,
+    "this_reference_frequency": 1061.0,
     "trial_idx": 6,
     "trial_number": 6,
     "trial_start": 3.0000000000000004,
     "ts_stim": 3.3000000000000003,
-    "wav_set_idx": 7
+    "wav_set_idx": 38
    },
    "sync": [
     [
@@ -1024,15 +1019,16 @@
   },
   {
    "log": {
-    "event_name": "812:0+812:1:0:0",
-    "this_name": "812:0+812:1:0:0",
-    "this_probe_frequency": 812.0,
-    "this_reference_frequency": 812.0,
+    "event_name": "574:0",
+    "this_name": "574:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 0.0,
+    "this_reference_frequency": 574.0,
     "trial_idx": 7,
     "trial_number": 7,
     "trial_start": 3.6000000000000005,
     "ts_stim": 3.9000000000000004,
-    "wav_set_idx": 24
+    "wav_set_idx": 2
    },
    "sync": [
     [
@@ -1057,15 +1053,16 @@
   },
   {
    "log": {
-    "event_name": "1000:0+812:1:0:0",
-    "this_name": "1000:0+812:1:0:0",
-    "this_probe_frequency": 812.0,
-    "this_reference_frequency": 1000.0,
+    "event_name": "1072:0+1072:1:0:0",
+    "this_name": "1072:0+1072:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1072.0,
+    "this_reference_frequency": 1072.0,
     "trial_idx": 8,
     "trial_number": 8,
     "trial_start": 4.2,
     "ts_stim": 4.5,
-    "wav_set_idx": 2
+    "wav_set_idx": 19
    },
    "sync": [
     [
@@ -1090,15 +1087,16 @@
   },
   {
    "log": {
-    "event_name": "2828:0+2828:1:0:0",
-    "this_name": "2828:0+2828:1:0:0",
-    "this_probe_frequency": 2828.0,
-    "this_reference_frequency": 2828.0,
+    "event_name": "862:0",
+    "this_name": "862:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 0.0,
+    "this_reference_frequency": 862.0,
     "trial_idx": 9,
     "trial_number": 9,
     "trial_start": 4.8,
     "ts_stim": 5.1,
-    "wav_set_idx": 56
+    "wav_set_idx": 26
    },
    "sync": [
     [
@@ -1123,15 +1121,16 @@
   },
   {
    "log": {
-    "event_name": "2000:0+1149:1:0:0",
-    "this_name": "2000:0+1149:1:0:0",
-    "this_probe_frequency": 1149.0,
-    "this_reference_frequency": 2000.0,
+    "event_name": "1072:0",
+    "this_name": "1072:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 0.0,
+    "this_reference_frequency": 1072.0,
     "trial_idx": 10,
     "trial_number": 10,
     "trial_start": 5.3999999999999995,
     "ts_stim": 5.699999999999999,
-    "wav_set_idx": 32
+    "wav_set_idx": 8
    },
    "sync": [
     [
@@ -1156,15 +1155,16 @@
   },
   {
    "log": {
-    "event_name": "1741:0",
-    "this_name": "1741:0",
-    "this_probe_frequency": 0.0,
-    "this_reference_frequency": 1741.0,
+    "event_name": "862:0+862:1:0:0",
+    "this_name": "862:0+862:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 862.0,
+    "this_reference_frequency": 862.0,
     "trial_idx": 11,
     "trial_number": 11,
     "trial_start": 5.999999999999999,
     "ts_stim": 6.299999999999999,
-    "wav_set_idx": 21
+    "wav_set_idx": 37
    },
    "sync": [
     [
@@ -1189,15 +1189,16 @@
   },
   {
    "log": {
-    "event_name": "3482:0+3482:1:0:0",
-    "this_name": "3482:0+3482:1:0:0",
-    "this_probe_frequency": 3482.0,
-    "this_reference_frequency": 3482.0,
+    "event_name": "574:0+574:1:0:0",
+    "this_name": "574:0+574:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 574.0,
+    "this_reference_frequency": 574.0,
     "trial_idx": 12,
     "trial_number": 12,
     "trial_start": 6.599999999999999,
     "ts_stim": 6.899999999999999,
-    "wav_set_idx": 57
+    "wav_set_idx": 13
    },
    "sync": [
     [
@@ -1222,15 +1223,16 @@
   },
   {
    "log": {
-    "event_name": "1231:0",
-    "this_name": "1231:0",
-    "this_probe_frequency": 0.0,
-    "this_reference_frequency": 1231.0,
+    "event_name": "1149:0+1149:1:0:0",
+    "this_name": "1149:0+1149:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1149.0,
+    "this_reference_frequency": 1149.0,
     "trial_idx": 13,
     "trial_number": 13,
     "trial_start": 7.199999999999998,
     "ts_stim": 7.499999999999998,
-    "wav_set_idx": 19
+    "wav_set_idx": 20
    },
    "sync": [
     [
@@ -1255,15 +1257,16 @@
   },
   {
    "log": {
-    "event_name": "1000:0+1414:1:0:0",
-    "this_name": "1000:0+1414:1:0:0",
-    "this_probe_frequency": 1414.0,
-    "this_reference_frequency": 1000.0,
+    "event_name": "1231:0+1231:1:0:0",
+    "this_name": "1231:0+1231:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1231.0,
+    "this_reference_frequency": 1231.0,
     "trial_idx": 14,
     "trial_number": 14,
     "trial_start": 7.799999999999998,
     "ts_stim": 8.099999999999998,
-    "wav_set_idx": 9
+    "wav_set_idx": 21
    },
    "sync": [
     [
@@ -1288,15 +1291,16 @@
   },
   {
    "log": {
-    "event_name": "2462:0+2462:1:0:0",
-    "this_name": "2462:0+2462:1:0:0",
-    "this_probe_frequency": 2462.0,
-    "this_reference_frequency": 2462.0,
+    "event_name": "871:0+871:1:0:0",
+    "this_name": "871:0+871:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 871.0,
+    "this_reference_frequency": 871.0,
     "trial_idx": 15,
     "trial_number": 15,
     "trial_start": 8.399999999999997,
     "ts_stim": 8.699999999999998,
-    "wav_set_idx": 55
+    "wav_set_idx": 16
    },
    "sync": [
     [
@@ -1321,15 +1325,16 @@
   },
   {
    "log": {
-    "event_name": "1866:0",
-    "this_name": "1866:0",
+    "event_name": "1061:0",
+    "this_name": "1061:0",
+    "this_probe_channel": 1,
     "this_probe_frequency": 0.0,
-    "this_reference_frequency": 1866.0,
+    "this_reference_frequency": 1061.0,
     "trial_idx": 16,
     "trial_number": 16,
     "trial_start": 8.999999999999996,
     "ts_stim": 9.299999999999997,
-    "wav_set_idx": 44
+    "wav_set_idx": 27
    },
    "sync": [
     [
@@ -1354,15 +1359,16 @@
   },
   {
    "log": {
-    "event_name": "1000:0",
-    "this_name": "1000:0",
-    "this_probe_frequency": 0.0,
-    "this_reference_frequency": 1000.0,
+    "event_name": "1847:0+1847:1:0:0",
+    "this_name": "1847:0+1847:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1847.0,
+    "this_reference_frequency": 1847.0,
     "trial_idx": 17,
     "trial_number": 17,
     "trial_start": 9.599999999999996,
     "ts_stim": 9.899999999999997,
-    "wav_set_idx": 16
+    "wav_set_idx": 45
    },
    "sync": [
     [
@@ -1387,15 +1393,16 @@
   },
   {
    "log": {
-    "event_name": "812:0",
-    "this_name": "812:0",
+    "event_name": "1306:0",
+    "this_name": "1306:0",
+    "this_probe_channel": 1,
     "this_probe_frequency": 0.0,
-    "this_reference_frequency": 812.0,
+    "this_reference_frequency": 1306.0,
     "trial_idx": 18,
     "trial_number": 18,
     "trial_start": 10.199999999999996,
     "ts_stim": 10.499999999999996,
-    "wav_set_idx": 13
+    "wav_set_idx": 29
    },
    "sync": [
     [
@@ -1420,15 +1427,16 @@
   },
   {
    "log": {
-    "event_name": "707:0+707:1:0:0",
-    "this_name": "707:0+707:1:0:0",
-    "this_probe_frequency": 707.0,
-    "this_reference_frequency": 707.0,
+    "event_name": "2612:0+2612:1:0:0",
+    "this_name": "2612:0+2612:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 2612.0,
+    "this_reference_frequency": 2612.0,
     "trial_idx": 19,
     "trial_number": 19,
     "trial_start": 10.799999999999995,
     "ts_stim": 11.099999999999996,
-    "wav_set_idx": 23
+    "wav_set_idx": 47
    },
    "sync": [
     [
@@ -1453,15 +1461,16 @@
   },
   {
    "log": {
-    "event_name": "933:0+933:1:0:0",
-    "this_name": "933:0+933:1:0:0",
-    "this_probe_frequency": 933.0,
-    "this_reference_frequency": 933.0,
+    "event_name": "1741:0",
+    "this_name": "1741:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 0.0,
+    "this_reference_frequency": 1741.0,
     "trial_idx": 20,
     "trial_number": 20,
     "trial_start": 11.399999999999995,
     "ts_stim": 11.699999999999996,
-    "wav_set_idx": 26
+    "wav_set_idx": 12
    },
    "sync": [
     [
@@ -1486,15 +1495,16 @@
   },
   {
    "log": {
-    "event_name": "1149:0+1149:1:0:0",
-    "this_name": "1149:0+1149:1:0:0",
-    "this_probe_frequency": 1149.0,
-    "this_reference_frequency": 1149.0,
+    "event_name": "1608:0+1608:1:0:0",
+    "this_name": "1608:0+1608:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1608.0,
+    "this_reference_frequency": 1608.0,
     "trial_idx": 21,
     "trial_number": 21,
     "trial_start": 11.999999999999995,
     "ts_stim": 12.299999999999995,
-    "wav_set_idx": 28
+    "wav_set_idx": 43
    },
    "sync": [
     [
@@ -1519,15 +1529,16 @@
   },
   {
    "log": {
-    "event_name": "2297:0",
-    "this_name": "2297:0",
-    "this_probe_frequency": 0.0,
-    "this_reference_frequency": 2297.0,
+    "event_name": "1500:0+3000:1:0:0",
+    "this_name": "1500:0+3000:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 3000.0,
+    "this_reference_frequency": 1500.0,
     "trial_idx": 22,
     "trial_number": 22,
     "trial_start": 12.599999999999994,
     "ts_stim": 12.899999999999995,
-    "wav_set_idx": 47
+    "wav_set_idx": 24
    },
    "sync": [
     [
@@ -1552,15 +1563,16 @@
   },
   {
    "log": {
-    "event_name": "1000:0+1231:1:0:0",
-    "this_name": "1000:0+1231:1:0:0",
-    "this_probe_frequency": 1231.0,
-    "this_reference_frequency": 1000.0,
+    "event_name": "1306:0+1306:1:0:0",
+    "this_name": "1306:0+1306:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1306.0,
+    "this_reference_frequency": 1306.0,
     "trial_idx": 23,
     "trial_number": 23,
     "trial_start": 13.199999999999994,
     "ts_stim": 13.499999999999995,
-    "wav_set_idx": 8
+    "wav_set_idx": 40
    },
    "sync": [
     [
@@ -1585,15 +1597,16 @@
   },
   {
    "log": {
-    "event_name": "2000:0+2000:1:0:0",
-    "this_name": "2000:0+2000:1:0:0",
-    "this_probe_frequency": 2000.0,
-    "this_reference_frequency": 2000.0,
+    "event_name": "1000:0+1000:1:0:0",
+    "this_name": "1000:0+1000:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1000.0,
+    "this_reference_frequency": 1000.0,
     "trial_idx": 24,
     "trial_number": 24,
     "trial_start": 13.799999999999994,
     "ts_stim": 14.099999999999994,
-    "wav_set_idx": 37
+    "wav_set_idx": 18
    },
    "sync": [
     [
@@ -1618,15 +1631,16 @@
   },
   {
    "log": {
-    "event_name": "1231:0+1231:1:0:0",
-    "this_name": "1231:0+1231:1:0:0",
-    "this_probe_frequency": 1231.0,
-    "this_reference_frequency": 1231.0,
+    "event_name": "707:0+707:1:0:0",
+    "this_name": "707:0+707:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 707.0,
+    "this_reference_frequency": 707.0,
     "trial_idx": 25,
     "trial_number": 25,
     "trial_start": 14.399999999999993,
     "ts_stim": 14.699999999999994,
-    "wav_set_idx": 29
+    "wav_set_idx": 14
    },
    "sync": [
     [
@@ -1651,15 +1665,16 @@
   },
   {
    "log": {
-    "event_name": "2000:0+1625:1:0:0",
-    "this_name": "2000:0+1625:1:0:0",
-    "this_probe_frequency": 1625.0,
-    "this_reference_frequency": 2000.0,
+    "event_name": "1723:0+1723:1:0:0",
+    "this_name": "1723:0+1723:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 1723.0,
+    "this_reference_frequency": 1723.0,
     "trial_idx": 26,
     "trial_number": 26,
     "trial_start": 14.999999999999993,
     "ts_stim": 15.299999999999994,
-    "wav_set_idx": 34
+    "wav_set_idx": 44
    },
    "sync": [
     [
@@ -1684,15 +1699,16 @@
   },
   {
    "log": {
-    "event_name": "1000:0+871:1:0:0",
-    "this_name": "1000:0+871:1:0:0",
-    "this_probe_frequency": 871.0,
-    "this_reference_frequency": 1000.0,
+    "event_name": "2121:0+2121:1:0:0",
+    "this_name": "2121:0+2121:1:0:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 2121.0,
+    "this_reference_frequency": 2121.0,
     "trial_idx": 27,
     "trial_number": 27,
     "trial_start": 15.599999999999993,
     "ts_stim": 15.899999999999993,
-    "wav_set_idx": 3
+    "wav_set_idx": 46
    },
    "sync": [
     [
@@ -1717,15 +1733,16 @@
   },
   {
    "log": {
-    "event_name": "2000:0+1414:1:0:0",
-    "this_name": "2000:0+1414:1:0:0",
-    "this_probe_frequency": 1414.0,
-    "this_reference_frequency": 2000.0,
+    "event_name": "933:0",
+    "this_name": "933:0",
+    "this_probe_channel": 1,
+    "this_probe_frequency": 0.0,
+    "this_reference_frequency": 933.0,
     "trial_idx": 28,
     "trial_number": 28,
     "trial_start": 16.199999999999996,
     "ts_stim": 16.499999999999996,
-    "wav_set_idx": 33
+    "wav_set_idx": 6
    },
    "sync": [
     [
@@ -1750,15 +1767,16 @@
   },
   {
    "log": {
-    "event_name": "3482:0",
-    "this_name": "3482:0",
+    "event_name": "707:0",
+    "this_name": "707:0",
+    "this_probe_channel": 1,
     "this_probe_frequency": 0.0,
-    "this_reference_frequency": 3482.0,
+    "this_reference_frequency": 707.0,
     "trial_idx": 29,
     "trial_number": 29,
     "trial_start": 16.799999999999997,
     "ts_stim": 17.099999999999998,
-    "wav_set_idx": 50
+    "wav_set_idx": 3
    },
    "sync": [
     [
@@ -1783,15 +1801,16 @@
   },
   {
    "log": {
-    "event_name": "2144:0",
-    "this_name": "2144:0",
-    "this_probe_frequency": 0.0,
-    "this_reference_frequency": 2144.0,
+    "event_name": "1500:0+3000:0:0:0",
+    "this_name": "1500:0+3000:0:0:0",
+    "this_probe_channel": 0,
+    "this_probe_frequency": 3000.0,
+    "this_reference_frequency": 1500.0,
     "trial_idx": 30,
     "trial_number": 30,
     "trial_start": 17.4,
     "ts_stim": 17.7,
-    "wav_set_idx": 46
+    "wav_set_idx": 25
    },
    "sync": [
     [
