@@ -1,0 +1,180 @@
+context:
+  meta:
+    trial_log: []
+  parameters:
+    BinauralAM:
+      am_rate:
+        expression: '[20]'
+        rove: false
+      bandwidth:
+        expression: '0'
+        rove: false
+      calfile1:
+        expression: '"D:/cfts/20241120-134726 Jereme Stinkysquid right pilot inear_speaker_calibration_chirp"'
+        rove: false
+      calfile2:
+        expression: '"D:/cfts/20241120-134726 Jereme Stinkysquid right pilot inear_speaker_calibration_chirp"'
+        rove: false
+      current_full_rep: {}
+      duration:
+        expression: '1'
+        rove: false
+      fs:
+        expression: '44000'
+        rove: false
+      harmonics:
+        expression: '[0]'
+        rove: false
+      include_mono:
+        rove: false
+        selected: 'No'
+      modulation_depth:
+        expression: '[0]'
+        rove: false
+      post_silence:
+        expression: '0.5'
+        rove: false
+      pre_silence:
+        expression: '0.5'
+        rove: false
+      primary_channel:
+        rove: false
+        selected: '0'
+      probe_count:
+        expression: '9'
+        rove: false
+      probe_delay:
+        expression: '[0]'
+        rove: false
+      probe_level:
+        expression: '[0]'
+        rove: false
+      probe_octaves:
+        expression: '[1]'
+        rove: false
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '0'
+        rove: false
+      reference_center:
+        expression: '1000'
+        rove: false
+      reference_level:
+        expression: '[60]'
+        rove: false
+      switch_channels:
+        rove: false
+        selected: 'No'
+      this_name: {}
+      this_probe_frequency: {}
+      this_reference_am: {}
+      this_reference_depth: {}
+      this_reference_frequency: {}
+      this_snr: {}
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '10'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 1.0
+  y_min: -1.0
+trial_log:
+  column_config:
+    am_rate:
+      width: 53
+    bandwidth:
+      width: 67
+    calfile1:
+      width: 462
+    calfile2:
+      width: 462
+    current_full_rep:
+      width: 97
+    duration:
+      width: 55
+    fs:
+      width: 39
+    harmonics:
+      width: 65
+    include_mono:
+      width: 85
+    iti_duration:
+      width: 71
+    modulation_depth:
+      width: 109
+    post_silence:
+      width: 75
+    pre_silence:
+      width: 70
+    primary_channel:
+      width: 99
+    probe_count:
+      width: 78
+    probe_delay:
+      width: 75
+    probe_level:
+      width: 73
+    probe_octaves:
+      width: 89
+    ramp:
+      width: 39
+    random_seed:
+      width: 82
+    reference_center:
+      width: 106
+    reference_level:
+      width: 96
+    snr:
+      width: 39
+    switch_channels:
+      width: 97
+    target_delay:
+      width: 77
+    this_name:
+      width: 145
+    this_probe_channel:
+      width: 114
+    this_probe_delay:
+      width: 100
+    this_probe_frequency:
+      width: 128
+    this_probe_level:
+      width: 98
+    this_reference_am:
+      width: 111
+    this_reference_channel:
+      width: 137
+    this_reference_frequency:
+      width: 151
+    this_reference_level:
+      width: 121
+    this_reference_moddepth:
+      width: 152
+    this_snr:
+      width: 50
+    trial_idx:
+      width: 52
+    trial_is_repeat:
+      width: 85
+    trial_number:
+      width: 79
+    trial_reps:
+      width: 59
+    trial_start:
+      width: 112
+    wav_set_idx:
+      width: 75

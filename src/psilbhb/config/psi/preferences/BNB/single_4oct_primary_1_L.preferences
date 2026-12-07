@@ -1,0 +1,78 @@
+context:
+  meta:
+    trial_log:
+    - current_full_rep
+    - this_name
+  parameters:
+    BandpassNoise:
+      bandwidth:
+        expression: '4'
+        rove: false
+      center:
+        expression: '1000'
+        rove: false
+      count:
+        expression: '1'
+        rove: false
+      current_full_rep: {}
+      duration:
+        expression: '0.2'
+        rove: false
+      level:
+        expression: '50'
+        rove: false
+      octaves:
+        expression: '[1]'
+        rove: false
+      post_silence:
+        expression: '0.5'
+        rove: false
+      pre_silence:
+        expression: '0.5'
+        rove: false
+      switch_channels:
+        rove: false
+        selected: 'No'
+      this_center: {}
+      this_name: {}
+    WavSet:
+      primary_channel:
+        rove: false
+        selected: '1'
+      ramp:
+        expression: '0.001'
+        rove: false
+      random_seed:
+        expression: '0'
+        rove: false
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '60'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 0.05
+  y_min: -0.05
+microphone_2:
+  y_max: 0.05
+  y_min: -0.05
+trial_log:
+  column_config:
+    current_full_rep:
+      width: 39
+    this_name:
+      width: 39
+trial_plot_container.ViewBox:
+  y_max: 5.5
+  y_min: -0.5

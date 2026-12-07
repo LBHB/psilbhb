@@ -1,0 +1,105 @@
+context:
+  meta:
+    trial_log:
+    - current_full_rep
+    - this_reference_frequency
+    - this_probe_frequency
+    - this_name
+  parameters:
+    BinauralAM:
+      am_rate:
+        expression: '[20]'
+        rove: false
+      bandwidth:
+        expression: '0'
+        rove: false
+      current_full_rep: {}
+      duration:
+        expression: '0.5'
+        rove: false
+      harmonics:
+        expression: '[0]'
+        rove: false
+      include_mono:
+        rove: false
+        selected: 'Yes'
+      modulation_depth:
+        expression: '[0, 10, 60]'
+        rove: false
+      post_silence:
+        expression: '0.3'
+        rove: false
+      pre_silence:
+        expression: '0.2'
+        rove: false
+      probe_count:
+        expression: '5'
+        rove: false
+      probe_delay:
+        expression: '[0]'
+        rove: false
+      probe_level:
+        expression: '[0,55]'
+        rove: false
+      probe_octaves:
+        expression: '[-1, -0.5, -0.2, -0.1, 0, 0.1, 0.2, 0.5, 1.0]'
+        rove: false
+      reference_center:
+        expression: '[5000]'
+        rove: false
+      reference_level:
+        expression: '[0, 55]'
+        rove: false
+      switch_channels:
+        rove: false
+        selected: 'Yes'
+      this_name: {}
+      this_probe_frequency: {}
+      this_reference_am: {}
+      this_reference_depth: {}
+      this_reference_frequency: {}
+      this_snr: {}
+    WavSet:
+      primary_channel:
+        rove: false
+        selected: '0'
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '0'
+        rove: false
+      replace_background:
+        expression: 'False'
+        rove: false
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '8'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 1.0
+  y_min: -1.0
+microphone_2:
+  y_max: 0.05
+  y_min: -0.05
+trial_log:
+  column_widths:
+    current_full_rep: 68
+    this_name: 168
+    this_probe_frequency: 56
+    this_reference_frequency: 56
+trial_plot_container.ViewBox:
+  y_max: 5.5
+  y_min: -0.5

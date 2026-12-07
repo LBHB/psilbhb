@@ -1,0 +1,107 @@
+context:
+  meta:
+    trial_log:
+    - s1_name
+    - s2_name
+    - current_full_rep
+    - trial_cat
+  parameters:
+    BigNat:
+      atten_set:
+        expression: '0'
+        rove: false
+      binaural_cross:
+        rove: false
+        selected: None
+      binaural_index_offset:
+        expression: '3'
+        rove: false
+      duration:
+        expression: '18'
+        rove: false
+      fit_binaural:
+        rove: false
+        selected: None
+      fit_range:
+        expression: '[0,1,2,3,4, 17,18,19,20, 21,22]'
+        rove: false
+      include_silence:
+        rove: false
+        selected: 'No'
+      level:
+        expression: '50'
+        rove: false
+      norm_fixed_scale:
+        expression: '250'
+        rove: false
+      normalization:
+        rove: false
+        selected: RMS
+      post_silence:
+        expression: '1'
+        rove: false
+      pre_silence:
+        expression: '1'
+        rove: false
+      primary_channel:
+        rove: false
+        selected: '0'
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '34'
+        rove: false
+      sound_path:
+        expression: '''h:/sounds/metamers/v1/'''
+        rove: false
+      test_binaural:
+        rove: false
+        selected: None
+      test_range:
+        expression: '[1]'
+        rove: false
+      test_reps:
+        expression: '0'
+        rove: false
+    Results:
+      current_full_rep: {}
+      fs:
+        expression: '44000'
+        rove: false
+      s1_name: {}
+      s2_name: {}
+      trial_cat: {}
+    WavSet:
+      equalize:
+        rove: false
+        selected: 'No'
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '10'
+        rove: false
+  selectors: {}
+microphone_calibration:
+  y_max: 1.0
+  y_min: -1.0
+trial_log:
+  column_config:
+    current_full_rep:
+      width: 39
+    s1_name:
+      width: 39
+    s2_name:
+      width: 39
+    trial_cat:
+      width: 39

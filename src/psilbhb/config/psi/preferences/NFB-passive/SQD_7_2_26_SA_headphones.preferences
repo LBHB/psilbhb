@@ -1,0 +1,160 @@
+context:
+  meta:
+    trial_log:
+    - current_full_rep
+    - fg_channel
+    - bg_channel
+    - fg_name
+    - bg_name
+    - this_snr
+    - migrate_trial
+    - trial_start
+  parameters:
+    FgBgSet:
+      bg_level:
+        expression: '[0, 40]'
+        rove: false
+      bg_path:
+        expression: '"e:/sounds/backgrounds/v3"'
+        rove: false
+      bg_range:
+        expression: '[2,12,28,3]'
+        rove: false
+      combinations:
+        rove: false
+        selected: all
+      contra_n:
+        expression: '0'
+        rove: false
+      diotic_n:
+        expression: '1'
+        rove: false
+      duration:
+        expression: '2'
+        rove: false
+      fg_choice_trials:
+        expression: '0'
+        rove: false
+      fg_delay:
+        expression: '0'
+        rove: false
+      fg_level:
+        expression: '[0, 40]'
+        rove: false
+      fg_path:
+        expression: '"e:/sounds/vocalizations/v4"'
+        rove: false
+      fg_range:
+        expression: '[8,11]'
+        rove: false
+      fg_switch_channels:
+        expression: 'True'
+        rove: false
+      ipsi_n:
+        expression: '0'
+        rove: false
+      norm_fixed_scale:
+        expression: '1'
+        rove: false
+      normalization:
+        rove: false
+        selected: RMS
+      prb_bg_path:
+        expression: '"e:/sounds/backgrounds/v3"'
+        rove: false
+      prb_bg_range:
+        expression: '[]'
+        rove: false
+      prb_f:
+        expression: '-1'
+        rove: false
+    Results:
+      SA: {}
+      bg_channel: {}
+      bg_name: {}
+      current_full_rep: {}
+      fg_channel: {}
+      fg_name: {}
+      migrate_fraction:
+        rove: false
+        selected: '0'
+      migrate_start:
+        expression: '0.1'
+        rove: false
+      migrate_stop:
+        expression: '0.6'
+        rove: false
+      migrate_trial: {}
+      response_window:
+        expression: (0.0, 1.0)
+        rove: false
+      reward_ambiguous_frac:
+        rove: false
+        selected: random 50%
+      reward_durations:
+        expression: (.1,1)
+        rove: false
+      spatial_attention_block:
+        expression: '0'
+        rove: false
+      spatial_attention_catch_ratio:
+        expression: '0.1'
+        rove: false
+      spatial_attention_locus:
+        rove: false
+        selected: R
+      spatial_attention_start_chan:
+        expression: '0'
+        rove: false
+      this_snr: {}
+      trial_cat: {}
+    WavSet:
+      primary_channel:
+        rove: false
+        selected: '0'
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '126'
+        rove: false
+      replace_background:
+        expression: 'False'
+        rove: false
+    results:
+      psivideo_pupil_frame_ts: {}
+      psivideo_pupil_frames_written: {}
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '.5'
+        rove: false
+      snr:
+        expression: '0'
+        rove: true
+      target_delay:
+        expression: '0'
+        rove: false
+      trial_reps:
+        expression: '10'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 0.04171870696561833
+  y_min: -0.05686471473118805
+microphone_2:
+  y_max: 0.03308389943320646
+  y_min: -0.0221231894647847
+trial_log:
+  column_widths:
+    bg_channel: 148
+    bg_name: 58
+    current_full_rep: 52
+    fg_channel: 54
+    fg_name: 173
+    migrate_trial: 39
+    this_snr: 70
+    trial_start: 100
+trial_plot_container.ViewBox:
+  y_max: 5.5
+  y_min: -0.5
