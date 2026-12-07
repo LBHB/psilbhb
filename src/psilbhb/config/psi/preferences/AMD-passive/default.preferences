@@ -1,0 +1,132 @@
+context:
+  meta:
+    trial_log:
+    - current_full_rep
+    - this_target_frequency
+    - this_distractor_frequency
+    - this_distractor_offset
+    - this_snr
+  parameters:
+    AMDetect:
+      current_full_rep: {}
+      distractor_am_rate:
+        expression: '[0]'
+        rove: false
+      distractor_level:
+        expression: '[55,0]'
+        rove: false
+      distractor_offset:
+        expression: '[-0.68, -0.34, 0, 0.34, 0.68]'
+        rove: false
+      duration:
+        expression: '1.0'
+        rove: false
+      go_depth:
+        expression: '[0,5,10,15,20,25,30]'
+        rove: false
+      go_frequency:
+        expression: '[500]'
+        rove: false
+      go_multiplier:
+        expression: '1'
+        rove: false
+      harmonics:
+        expression: '[0]'
+        rove: false
+      include_mono:
+        rove: false
+        selected: 'Yes'
+      level:
+        expression: '60'
+        rove: false
+      nogo_depth:
+        expression: '[100]'
+        rove: false
+      nogo_frequency:
+        expression: '[500]'
+        rove: false
+      post_silence:
+        expression: '0.25'
+        rove: false
+      pre_silence:
+        expression: '0.25'
+        rove: false
+      response_condition: {}
+      response_end:
+        expression: '2'
+        rove: false
+      response_start:
+        expression: '0'
+        rove: false
+      reward_ambiguous_frac:
+        rove: false
+        selected: all
+      runclass:
+        expression: '''AMD'''
+        rove: false
+      swap_carriers:
+        rove: false
+        selected: 'No'
+      switch_channels:
+        rove: false
+        selected: 'No'
+      target_am_rate:
+        expression: '[20]'
+        rove: false
+      target_bandwidth:
+        expression: '0'
+        rove: false
+      target_level:
+        expression: '[55,0]'
+        rove: false
+      this_distractor_frequency: {}
+      this_distractor_offset: {}
+      this_snr: {}
+      this_target_frequency: {}
+    WavSet:
+      primary_channel:
+        rove: false
+        selected: '0'
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '0'
+        rove: false
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '10'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 0.05
+  y_min: -0.05
+microphone_2:
+  y_max: 0.05
+  y_min: -0.05
+trial_log:
+  column_config:
+    current_full_rep:
+      width: 39
+    this_distractor_frequency:
+      width: 39
+    this_distractor_offset:
+      width: 43
+    this_snr:
+      width: 39
+    this_target_frequency:
+      width: 39
+trial_plot_container.ViewBox:
+  y_max: 5.5
+  y_min: -0.5

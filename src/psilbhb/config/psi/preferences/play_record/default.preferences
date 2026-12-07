@@ -1,0 +1,55 @@
+context:
+  meta: {}
+  parameters:
+    stimulus:
+      stimulus_bandlimited_noise_equalize:
+        rove: false
+        selected: 'yes'
+      stimulus_bandlimited_noise_fh:
+        expression: '20000.0'
+        rove: false
+      stimulus_bandlimited_noise_filter_rolloff:
+        expression: '3'
+        rove: false
+      stimulus_bandlimited_noise_fl:
+        expression: '100.0'
+        rove: false
+      stimulus_bandlimited_noise_level:
+        expression: '60.0'
+        rove: false
+      stimulus_bandlimited_noise_passband_attenuation:
+        expression: '0.1'
+        rove: false
+      stimulus_bandlimited_noise_polarity:
+        expression: '1'
+        rove: false
+      stimulus_bandlimited_noise_seed:
+        expression: '1'
+        rove: false
+      stimulus_bandlimited_noise_stopband_attenuation:
+        expression: '90.0'
+        rove: false
+      stimulus_iti_duration:
+        expression: '0.1'
+        rove: false
+      stimulus_noise_burst_duration:
+        expression: '4.0'
+        rove: false
+      stimulus_noise_burst_rise_time:
+        expression: '1.0'
+        rove: false
+      stimulus_noise_burst_start_time:
+        expression: '0.0'
+        rove: false
+      stimulus_repetitions:
+        expression: '0'
+        rove: false
+  selectors: {}
+input_psd_vb:
+  y_max: 100.0
+  y_min: -10.0
+input_signal_vb:
+  y_max: 0.2
+  y_min: -0.2
+output.stimulus:
+  token_name: noise_burst
