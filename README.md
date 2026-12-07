@@ -41,7 +41,8 @@ default sound output, and its data are discarded when it ends. Space is the
 nose-poke, and Left and Right are the spouts (see
 [The keyboard manifest](#the-keyboard-manifest)). Paradigms with synthetic
 stimuli (AMF, AMD, FTC, …) run as they are, and those that play the lab's
-sound libraries (NFB, NTD, …) need those files copied to your computer.
+sound libraries (NFB, NTD, …) need those files copied to your computer,
+with `PSILBHB_SOUNDS_ROOT` set to the folder you copied them to.
 
 To also try the celldb launcher, against a local test database:
 
@@ -156,6 +157,31 @@ behavior-only (training) data. `create-folders` creates every folder the
 settings name. Both default to folders under `PSI_BASE_DIRECTORY`
 (`~/Documents/psi`).
 
+### Sound libraries
+
+The paradigms find the lab's sound libraries under `PSILBHB_SOUNDS_ROOT`
+(`H:\sounds` unless set), so the same saved settings work on every
+computer. A sound folder in the settings, such as FgBgSet's `fg_path` or
+BigNat's `sound_path`, is relative to it (`backgrounds/v3`); an absolute
+path is used as it is. On a computer whose libraries are elsewhere:
+
+```
+psi-config set PSILBHB_SOUNDS_ROOT E:\sounds
+```
+
+Preferences saved before this, with folders such as
+`e:/sounds/backgrounds/v3`, need updating once. psilbhb's own are updated;
+for any others, such as a rig's own saved files, run:
+
+```
+python -m psilbhb.util.update_preferences            # psilbhb's preferences folder
+python -m psilbhb.util.update_preferences <folder>   # another folder
+```
+
+It lists every setting it changes (add `--dry-run` to only list them). It
+also renames BigNat's binaural crossover choice `None` to `none`, which psi
+otherwise refuses.
+
 ### LBHB settings
 
 These are psilbhb's own settings. All of them appear in `psi-config show`,
@@ -163,6 +189,7 @@ and you set them with `psi-config set` like psi's own.
 
 | Setting | What it is |
 | --- | --- |
+| `PSILBHB_SOUNDS_ROOT` | Root of the lab's sound libraries (see above). Defaults to `H:\sounds`. |
 | `PSILBHB_CACHE_ROOT` | Cache for generated stimuli. |
 | `PSILBHB_TRAINING_ROOT` | Where training (behavior-only) data is saved. |
 | `PSILBHB_VIDEO_ROOT` | Where pupil video is saved. |
@@ -272,8 +299,9 @@ do, so the paradigms find what they expect:
   read the same way. Levels are therefore reported at their nominal values,
   but the sounds play far quieter than on a rig rather than dangerously loud.
 * Paradigms that play the lab's sound libraries (NFB, NFC, NTD, BNT, …)
-  need those files. Their saved preferences point to folders on the rigs, so
-  copy the sounds and change the paths in the settings to run them locally.
+  need those files. Copy the libraries the paradigm uses and set
+  `PSILBHB_SOUNDS_ROOT` to the folder they're in; the saved settings name
+  their folders relative to it (e.g., `backgrounds/v3`).
   The paradigms with synthetic stimuli (AMF, AMD, FTC, …) run as they are.
 * For timing work, use a rig. The keyboard's timing is only as good as the
   computer's sound output, and the keys are read when Qt sees them.

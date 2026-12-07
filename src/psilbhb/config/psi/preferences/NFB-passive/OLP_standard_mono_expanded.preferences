@@ -15,7 +15,7 @@ context:
         expression: '[0,60]'
         rove: false
       bg_path:
-        expression: '"e:/sounds/OLP/Background2"'
+        expression: '"OLP/Background2"'
         rove: false
       bg_range:
         expression: '[6,7,9,10,11,12,27,28]'
@@ -42,7 +42,7 @@ context:
         expression: '[0,60]'
         rove: false
       fg_path:
-        expression: '"e:/sounds/OLP/Foreground3"'
+        expression: '"OLP/Foreground3"'
         rove: false
       fg_range:
         expression: '[0,1,28,29,35,36,73,74]'
@@ -60,7 +60,7 @@ context:
         rove: false
         selected: RMS
       prb_bg_path:
-        expression: '"e:/sounds/backgrounds/v3"'
+        expression: '"backgrounds/v3"'
         rove: false
       prb_bg_range:
         expression: '[]'

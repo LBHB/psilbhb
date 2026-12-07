@@ -23,7 +23,7 @@ context:
         expression: '[50]'
         rove: false
       bg_path:
-        expression: '"e:/sounds/Day_sets/120126"'
+        expression: '"Day_sets/120126"'
         rove: false
       bg_range:
         expression: '[0]'
@@ -50,7 +50,7 @@ context:
         expression: '[0]'
         rove: false
       fg_path:
-        expression: '"e:/sounds/vocalizations/v4"'
+        expression: '"vocalizations/v4"'
         rove: false
       fg_range:
         expression: '[0]'
@@ -68,7 +68,7 @@ context:
         rove: false
         selected: RMS
       prb_bg_path:
-        expression: '"e:/sounds/Day_sets/v3"'
+        expression: '"Day_sets/v3"'
         rove: false
       prb_bg_range:
         expression: '[]'

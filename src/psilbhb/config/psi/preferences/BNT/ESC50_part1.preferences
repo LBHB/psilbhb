@@ -12,7 +12,7 @@ context:
         rove: false
       binaural_cross:
         rove: false
-        selected: None
+        selected: none
       binaural_index_offset:
         expression: '3'
         rove: false
@@ -53,7 +53,7 @@ context:
         expression: '0'
         rove: false
       sound_path:
-        expression: '''h:/sounds/Categories/ESC50_500ms_v0/'''
+        expression: '''Categories/ESC50_500ms_v0/'''
         rove: false
       test_binaural:
         rove: false

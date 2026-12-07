@@ -165,7 +165,7 @@
   "norm_fixed_scale": 1,
   "normalization": "rms",
   "np_duration": 0.1,
-  "prb_bg_path": "e:/sounds/backgrounds/v3",
+  "prb_bg_path": "backgrounds/v3",
   "prb_bg_range": [],
   "prb_f": -1,
   "primary_channel": 0,

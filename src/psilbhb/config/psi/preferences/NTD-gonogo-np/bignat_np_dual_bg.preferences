@@ -44,7 +44,7 @@ context:
         rove: false
         selected: fixed
       background_wav_sequence_path:
-        expression: r"H:\sounds\BigNat\v2"
+        expression: r"BigNat\v2"
         rove: false
       background_wav_sequence_random_seed:
         expression: '0'
@@ -78,7 +78,7 @@ context:
         rove: false
         selected: fixed
       background_1_wav_sequence_path:
-        expression: r"H:\sounds\BigNat\v2"
+        expression: r"BigNat\v2"
         rove: false
       background_1_wav_sequence_random_seed:
         expression: '0'

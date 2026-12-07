@@ -35,6 +35,17 @@ Code-only changes that do none of these are not listed.
 
 ### Data
 
+- **Sound folders are relative to `PSILBHB_SOUNDS_ROOT`.** The sound
+  folder settings (FgBgSet's `fg_path`, `bg_path` and `prb_bg_path`;
+  VowelSet's and BigNat's `sound_path`; the NTD background's
+  `background_sound_path` and `background_wav_sequence_path`) held
+  absolute paths on one rig's drive, e.g. `e:/sounds/backgrounds/v3`. They
+  are now relative (`backgrounds/v3`) to the new setting
+  `PSILBHB_SOUNDS_ROOT` (default `H:\sounds`), which is saved with each
+  recording. In recordings from after this change, the full folder is
+  `PSILBHB_SOUNDS_ROOT` joined with the saved setting. An absolute path
+  still works as before. psilbhb's saved preferences were updated with
+  `python -m psilbhb.util.update_preferences`.
 - **Booths with one microphone no longer save it twice.** badger (and the
   `weasel_back_reversed` setup) declared their one microphone as
   `microphone_2` too, so the NAFC (AMF, AMD, NFB, NFC, VOW, VGN) and go/nogo
@@ -45,6 +56,11 @@ Code-only changes that do none of these are not listed.
 
 ### Fixes
 
+- **BNT, NFC and NFC-passive load their saved settings.** Settings saved
+  before BigNat's binaural crossover choice `None` was renamed `none`
+  (March 2025) failed to load, since psi refuses a saved choice that no
+  longer exists. psilbhb's saved preferences now use `none`
+  (`python -m psilbhb.util.update_preferences` fixes others).
 - **NFC, NFB-passive and NFC-passive apply their settings.** FgBgSet's probe
   path (`prb_bg_path`) defaulted to a blank expression, which psi cannot
   evaluate, so these paradigms could not start. It now defaults to `''` (no

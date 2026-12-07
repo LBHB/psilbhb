@@ -49,7 +49,7 @@ context:
       s1_name: {}
       s2_name: {}
       sound_path:
-        expression: '''H:/sounds/vowels/v3/'''
+        expression: '''vowels/v3/'''
         rove: false
       switch_channels:
         rove: false

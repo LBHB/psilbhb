@@ -23,7 +23,7 @@ context:
         expression: '[0, 55, 55, 55]'
         rove: false
       bg_path:
-        expression: '"e:/sounds/backgrounds/v4_noprefix"'
+        expression: '"backgrounds/v4_noprefix"'
         rove: false
       bg_range:
         expression: '[17,15]'
@@ -50,7 +50,7 @@ context:
         expression: '[0, 65, 55, 45]'
         rove: false
       fg_path:
-        expression: '"e:/sounds/vocalizations/v5_noprefix"'
+        expression: '"vocalizations/v5_noprefix"'
         rove: false
       fg_range:
         expression: '[25,1]'
@@ -68,7 +68,7 @@ context:
         rove: false
         selected: RMS
       prb_bg_path:
-        expression: '"e:/sounds/backgrounds/v3"'
+        expression: '"backgrounds/v3"'
         rove: false
       prb_bg_range:
         expression: '[]'

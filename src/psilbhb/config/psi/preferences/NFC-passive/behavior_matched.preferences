@@ -15,7 +15,7 @@ context:
         expression: '[0]'
         rove: false
       bg_path:
-        expression: '"e:/sounds/backgrounds/v3"'
+        expression: '"backgrounds/v3"'
         rove: false
       bg_range:
         expression: '[4]'
@@ -42,7 +42,7 @@ context:
         expression: '[1, 55, 55, 50, 45, 40, 35]'
         rove: false
       fg_path:
-        expression: '"e:/sounds/vocalizations/v4"'
+        expression: '"vocalizations/v4"'
         rove: false
       fg_range:
         expression: '[28]'
@@ -60,7 +60,7 @@ context:
         rove: false
         selected: RMS
       prb_bg_path:
-        expression: '"e:/sounds/backgrounds/v3"'
+        expression: '"backgrounds/v3"'
         rove: false
       prb_bg_range:
         expression: '[]'
@@ -123,7 +123,7 @@ context:
         rove: false
       background_binaural_cross:
         rove: false
-        selected: None
+        selected: none
       background_binaural_index_offset:
         expression: '3'
         rove: false
@@ -164,7 +164,7 @@ context:
         expression: '0'
         rove: false
       background_sound_path:
-        expression: '''h:/sounds/BigNat/v2'''
+        expression: '''BigNat/v2'''
         rove: false
       background_test_binaural:
         rove: false

@@ -23,7 +23,7 @@ context:
         expression: '[0, 55, 55, 55]'
         rove: false
       bg_path:
-        expression: '"e:/sounds/Day_sets/6_26_26/bg"'
+        expression: '"Day_sets/6_26_26/bg"'
         rove: false
       bg_range:
         expression: '[1,2]'
@@ -50,7 +50,7 @@ context:
         expression: '[0, 55, 50, 45]'
         rove: false
       fg_path:
-        expression: '"e:/sounds/Day_sets/6_26_26/fg"'
+        expression: '"Day_sets/6_26_26/fg"'
         rove: false
       fg_range:
         expression: '[1,8]'
@@ -68,7 +68,7 @@ context:
         rove: false
         selected: RMS
       prb_bg_path:
-        expression: '"e:/sounds/backgrounds/v3"'
+        expression: '"backgrounds/v3"'
         rove: false
       prb_bg_range:
         expression: '[]'

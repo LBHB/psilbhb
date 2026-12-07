@@ -56,7 +56,7 @@ context:
       s1_name: {}
       s2_name: {}
       sound_path:
-        expression: '''H:/sounds/vowels/v5/'''
+        expression: '''vowels/v5/'''
         rove: false
       stim_cat: {}
       switch_channels:

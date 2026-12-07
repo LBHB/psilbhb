@@ -14,7 +14,7 @@ context:
         expression: '[0, 55]'
         rove: false
       bg_path:
-        expression: '"h:/sounds/backgrounds/v3"'
+        expression: '"backgrounds/v3"'
         rove: false
       bg_range:
         expression: '[10,12,24]'
@@ -41,7 +41,7 @@ context:
         expression: '[0, 40, 45, 50, 55]'
         rove: false
       fg_path:
-        expression: '"h:/sounds/vocalizations/v4"'
+        expression: '"vocalizations/v4"'
         rove: false
       fg_range:
         expression: '[9,12]'

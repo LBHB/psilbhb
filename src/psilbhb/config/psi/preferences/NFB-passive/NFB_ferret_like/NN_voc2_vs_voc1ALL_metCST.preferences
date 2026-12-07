@@ -15,7 +15,7 @@ context:
         expression: '[0,55]'
         rove: false
       bg_path:
-        expression: '"h:/sounds/manifold/v2"'
+        expression: '"manifold/v2"'
         rove: false
       bg_range:
         expression: '[5,6,7,9, 0,20,21,23,  4,28,29,31]'
@@ -42,7 +42,7 @@ context:
         expression: '[0,55]'
         rove: false
       fg_path:
-        expression: '"h:/sounds/manifold/v2"'
+        expression: '"manifold/v2"'
         rove: false
       fg_range:
         expression: '[10]'
@@ -60,7 +60,7 @@ context:
         rove: false
         selected: RMS
       prb_bg_path:
-        expression: '"h:/sounds/manifold/v2"'
+        expression: '"manifold/v2"'
         rove: false
       prb_bg_range:
         expression: '[]'

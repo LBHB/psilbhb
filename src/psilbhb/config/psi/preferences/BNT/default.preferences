@@ -46,7 +46,7 @@ context:
         expression: '34'
         rove: false
       sound_path:
-        expression: '''e:/sounds/BigNat/v2'''
+        expression: '''BigNat/v2'''
         rove: false
       test_binaural:
         rove: false

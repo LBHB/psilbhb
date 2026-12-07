@@ -11,7 +11,7 @@ context:
         rove: false
       binaural_cross:
         rove: false
-        selected: None
+        selected: none
       binaural_index_offset:
         expression: '3'
         rove: false
@@ -43,7 +43,7 @@ context:
         expression: '1'
         rove: false
       sound_path:
-        expression: '''e:/sounds/BigNat/v2'''
+        expression: '''BigNat/v2'''
         rove: false
       test_binaural:
         rove: false
