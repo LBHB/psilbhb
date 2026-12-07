@@ -7,10 +7,8 @@ from psilbhb.stim.wav_set import MCWavFileSet, FgBgSet, VowelSet
 
 pd.set_option('display.width',160)
 
-if os.path.exists('h:/sounds'):
-    soundpath = 'H:/sounds/vowels/v5/'
-else:
-    soundpath = '/auto/data/sounds/vowels/v5'
+# Under PSILBHB_SOUNDS_ROOT (e.g., /auto/data/sounds on the Linux servers).
+soundpath = 'vowels/v5'
 
 
 params = VowelSet.default_values()

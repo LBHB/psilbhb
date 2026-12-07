@@ -5,10 +5,8 @@ import os
 from psilbhb.stim.wav_set import MCWavFileSet, FgBgSet
 from psilbhb.stim.bignat import BigNaturalSequenceFactory
 
-if os.path.exists('h:/sounds'):
-    soundpath = 'h:/sounds/BigNat/v2'
-else:
-    soundpath = '/auto/data/sounds/BigNat/v2'
+# Under PSILBHB_SOUNDS_ROOT (e.g., /auto/data/sounds on the Linux servers).
+soundpath = 'BigNat/v2'
 
 bb1 = BigNaturalSequenceFactory(fs=44000, path=soundpath, level=60, duration=18,
                                normalization="fixed", norm_fixed_scale=25,

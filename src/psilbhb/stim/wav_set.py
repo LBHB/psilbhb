@@ -14,6 +14,7 @@ import pandas as pd
 
 from psiaudio import util
 from .basic_sounds import generate_tone, generate_tone_stack, temp_seed
+from .sounds import sound_folder
 from psiaudio.stim import apply_max_correction
 from psiaudio.calibration import FlatCalibration
 from psi import get_config
@@ -308,7 +309,7 @@ class MCWavFileSet(WavFileSet):
         Parameters
         ----------
         '''
-        all_wav = list(sorted(Path(path).glob('*.wav')))
+        all_wav = list(sorted(sound_folder(path).glob('*.wav')))
 
         # force old Windows (case-insensitive) sorting
         filelist = pd.DataFrame({'file': all_wav})
@@ -759,8 +760,8 @@ class FgBgSet(WavSet):
     prefix = ''
 
     default_parameters = [
-        {'name': 'fg_path', 'label': 'FG path', 'default': 'h:/sounds/vocalizations/v4', 'dtype': 'str'},
-        {'name': 'bg_path', 'label': 'BG path', 'default': 'h:/sounds/backgrounds/v3', 'dtype': 'str'},
+        {'name': 'fg_path', 'label': 'FG path', 'default': 'vocalizations/v4', 'dtype': 'str'},
+        {'name': 'bg_path', 'label': 'BG path', 'default': 'backgrounds/v3', 'dtype': 'str'},
         # {'name': 'prb_fg_path', 'label': 'Probe FG path', 'default': '', 'dtype': 'str'},
         # The default is an expression for the empty string (no probes). A
         # blank expression cannot be evaluated, so psi refuses to apply it.
@@ -2023,7 +2024,7 @@ class AMDetect(WavSet):
 class VowelSet(WavSet):
 
     default_parameters = [
-        {'name': 'sound_path', 'label': 'folder', 'default': 'e:/sounds/vowels/v5',
+        {'name': 'sound_path', 'label': 'folder', 'default': 'vowels/v5',
          'dtype': 'str', 'scope': 'experiment'},
         {'name': 'target_set', 'label': 'Target names (list)',
          'expression': '["EH_106"]', 'dtype': 'object', 'scope': 'experiment'},
@@ -3260,7 +3261,7 @@ class BigNat(WavSet):
 
     """
     default_parameters = [
-        {'name': 'sound_path', 'label': 'Sound path', 'default': "'h:/sounds/BigNat/v2'", 'dtype': 'str'},
+        {'name': 'sound_path', 'label': 'Sound path', 'default': "'BigNat/v2'", 'dtype': 'str'},
         {'name': 'fit_range', 'label': 'Fit wav indexes', 'expression': 'slice(6,56)', 'dtype': 'object'},
         {'name': 'test_range', 'label': 'Test wav indexes', 'expression': 'slice(0,6)', 'dtype': 'object'},
         {'name': 'include_silence', 'label': 'Silent trial?', 'default': 'No', 'type': 'EnumParameter',

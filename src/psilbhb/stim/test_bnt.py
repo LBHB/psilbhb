@@ -14,11 +14,8 @@ plt.ion()
 #cf1 = 'D:\\cfts\\20241211-135816 Test test right inear_speaker_calibration_chirp'
 #cf2 = 'D:\\cfts\\20241211-135742 Test test left inear_speaker_calibration_chirp'
 
-if os.path.exists('e:/sounds'):
-    sound_path = 'e:/sounds/BigNat/v2'
-else:
-    #sound_path = '/auto/data/sounds/BigNat/v2'
-    sound_path = '/auto/data/sounds/BigNat/v4'
+# Under PSILBHB_SOUNDS_ROOT (e.g., /auto/data/sounds on the Linux servers).
+sound_path = 'BigNat/v2'
 
 params = BigNat.default_values()
 # old binaural test

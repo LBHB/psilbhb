@@ -28,6 +28,10 @@ DEFAULTS = {
     'PSILBHB_VIDEO_ROOT': Setting(
         Path, lambda: get_config('PSI_BASE_DIRECTORY') / 'video',
         doc='Where pupil video is saved; mirrors PSI_DATA_ROOT.'),
+    'PSILBHB_SOUNDS_ROOT': Setting(
+        Path, Path('H:/sounds'),
+        doc="Root of the lab's sound libraries. The paradigms' sound "
+            "folders are relative to it."),
     'PSILBHB_REMOTE_ROOT': Setting(
         Path, doc='Shared folder that behavior charts are saved under.'),
     'PSILBHB_OPENEPHYS_ROOT': Setting(
