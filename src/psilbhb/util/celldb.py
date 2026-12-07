@@ -477,7 +477,7 @@ class celldb():
             penname = lastpendata.loc[0,'penname']
             pendate = lastpendata.loc[0,'pendate']
 
-            if (pendate == today) & ~force_next:
+            if (pendate == today) and not force_next:
                 pennum = int(penname[3:6])
             else:
                 print(f"Last pendate: {pendate} incrementing from {penname}")
@@ -515,7 +515,7 @@ class celldb():
             sql = f"SELECT * FROM gCellMaster WHERE penname='{penname}' ORDER BY id"
 
             sitedata = self.pd_query(sql)
-        if (len(sitedata) == 0) & (~create_if_missing):
+        if (len(sitedata) == 0) and not create_if_missing:
             sitedata=pd.DataFrame({'penname':penname, 'siteid':penname+'a', 'cellid':penname+'a'},index=[0])
             return sitedata.iloc[-1]
 
