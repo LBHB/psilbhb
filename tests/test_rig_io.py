@@ -137,6 +137,9 @@ def test_wiring(rig, wiring):
     ('weasel_back_reversed', 20e6 / 200),
 ])
 def test_sampling_rate(rig, fs):
+    # Every hardware-timed channel; the software-timed ones (water valves,
+    # room light) have no sampling rate (fs is 0).
+    from psi.controller.channel import HardwareMixin
     found = channels(load_io(rig))
-    rates = {c.fs for c in found.values() if hasattr(c, 'fs')}
+    rates = {c.fs for c in found.values() if isinstance(c, HardwareMixin)}
     assert rates == {fs}

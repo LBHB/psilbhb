@@ -5,6 +5,7 @@ makes, against a local SQLite file.
 import datetime
 
 import numpy as np
+import pandas as pd
 import pytest
 
 from psilbhb.util.celldb import celldb
@@ -76,7 +77,8 @@ def test_results_are_saved(db):
     db.save_data(rawid, {'trials': 10}, parmtype=1)
     row = db.get_rawdata(rawid=rawid).loc[0]
     assert row['trials'] == 10
-    assert np.isnan(row['rt'])
+    # nan is saved as NULL.
+    assert pd.isna(row['rt'])
     assert db.read_data(rawid) is not None
     data = db.pd_query(f'SELECT name, svalue FROM gData WHERE rawid={rawid}')
     assert sorted(data['name']) == ['level', 'sound_path', 'trials']
