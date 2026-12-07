@@ -32,3 +32,39 @@ def sound_folder(path):
     if path.is_absolute() or path.drive:
         return path
     return Path(get_config('PSILBHB_SOUNDS_ROOT')) / path
+
+
+def wav_files(path):
+    '''
+    The .wav files in the sound folder `path` (see `sound_folder`), sorted.
+
+    Raises
+    ------
+    FileNotFoundError
+        If the folder does not exist or has no .wav files, saying where it
+        was looked for. Otherwise the paradigm failed later, choosing
+        sounds from an empty list, with an IndexError.
+    '''
+    if not str(path):
+        raise FileNotFoundError('No sound folder is set.')
+    folder = sound_folder(path)
+    if folder.is_dir():
+        files = sorted(folder.glob('*.wav'))
+        if files:
+            return files
+        problem = 'has no .wav files'
+    else:
+        problem = 'does not exist'
+    mesg = f'Sound folder {folder} {problem}.'
+    if LEGACY_ROOT.match(str(path)):
+        mesg += (
+            f' The setting is {path!r}, a folder on one rig\'s drive. Make it '
+            'relative to PSILBHB_SOUNDS_ROOT by running python -m '
+            'psilbhb.util.update_preferences on the saved preferences.')
+    elif not (Path(path).is_absolute() or Path(path).drive):
+        root = get_config('PSILBHB_SOUNDS_ROOT')
+        mesg += (
+            f' The setting is {path!r}, under PSILBHB_SOUNDS_ROOT ({root}). '
+            'If the sound libraries are elsewhere on this computer, run: '
+            'psi-config set PSILBHB_SOUNDS_ROOT <folder>')
+    raise FileNotFoundError(mesg)

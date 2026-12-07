@@ -14,7 +14,7 @@ import pandas as pd
 
 from psiaudio import util
 from .basic_sounds import generate_tone, generate_tone_stack, temp_seed
-from .sounds import sound_folder
+from .sounds import wav_files
 from psiaudio.stim import apply_max_correction
 from psiaudio.calibration import FlatCalibration
 from psi import get_config
@@ -309,15 +309,13 @@ class MCWavFileSet(WavFileSet):
         Parameters
         ----------
         '''
-        all_wav = list(sorted(sound_folder(path).glob('*.wav')))
+        all_wav = wav_files(path)
 
         # force old Windows (case-insensitive) sorting
         filelist = pd.DataFrame({'file': all_wav})
         filelist['lfile']=filelist['file'].apply(lambda x: str(x).lower())
         filelist=filelist.sort_values(by='lfile').reset_index()
         all_wav = list(filelist['file'])
-        if len(all_wav)==0:
-            log.info(f'No wav files found in path={path}')
         if duration > 0:
             force_duration = duration
         else:

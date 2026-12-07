@@ -11,7 +11,7 @@ from scipy.io import wavfile
 from psiaudio import util, queue
 from psiaudio.stim import Waveform, FixedWaveform, ToneFactory, \
     WavFileFactory, WavSequenceFactory, wavs_from_path  #, load_wav
-from psilbhb.stim.sounds import sound_folder
+from psilbhb.stim.sounds import wav_files
 from psilbhb.stim.wav_set import load_wav
 from psi import get_config
 
@@ -102,7 +102,7 @@ class BigNaturalSequenceFactory(WavSequenceFactory):
         except:
             self.channel_id = 1
 
-        all_wav = list(sorted(sound_folder(path).glob('*.wav')))
+        all_wav = wav_files(path)
         if self.channel_count:
             silent_f = [f for i,f in enumerate(all_wav) if str(f).endswith('x_silence.wav')]
             fit_wav = all_wav[fit_range] + silent_f
