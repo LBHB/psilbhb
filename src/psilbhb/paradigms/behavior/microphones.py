@@ -8,8 +8,17 @@ the IO does not have, so the paradigms ask for what the IO has.
 #: (config/psi/io) name them.
 MICROPHONE_INPUTS = ['microphone', 'microphone_2']
 
-#: Plot color of each microphone, in order.
-COLORS = ['pink', 'green']
+#: Plot colors of the microphones, in order.
+COLORS = ['pink', 'green', 'cyan', 'orange']
+
+
+def microphone_color(i):
+    '''
+    Plot color of the `i`-th microphone. Repeats once there are more
+    microphones than `COLORS` (e.g., the keyboard IO's three microphone
+    channels).
+    '''
+    return COLORS[i % len(COLORS)]
 
 
 def microphone_inputs(controller):

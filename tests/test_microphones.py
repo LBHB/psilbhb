@@ -69,4 +69,8 @@ def test_check_microphones_sets_them_and_rebuilds_plots():
 
 
 def test_a_color_for_each_microphone():
-    assert len(microphones.COLORS) >= len(microphones.MICROPHONE_INPUTS)
+    # The keyboard IO has three microphone channels, and the passive
+    # paradigms plot each.
+    colors = [microphones.microphone_color(i) for i in range(6)]
+    assert colors[:len(microphones.COLORS)] == microphones.COLORS
+    assert colors[len(microphones.COLORS)] == microphones.COLORS[0]

@@ -18,7 +18,7 @@ from psi.experiment.api import StatusItem
 from psi.data.plots import (TimeContainer, ChannelPlot, ViewBox)
 from psi.data.sinks.api import BinaryStore
 
-from .microphones import COLORS, check_microphones
+from .microphones import check_microphones, microphone_color
 from .passive_plugin import PassivePlugin
 
 
@@ -218,7 +218,7 @@ enamldef PassiveManifest(ControllerManifest): manifest:
 
                     ChannelPlot:
                         source_name = loop_item
-                        pen_color = COLORS[loop_index]
+                        pen_color = microphone_color(loop_index)
 
             ViewBox:
                 y_min = -0.5

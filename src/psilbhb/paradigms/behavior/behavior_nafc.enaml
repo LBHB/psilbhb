@@ -20,7 +20,7 @@ from psi.data.plots import (TimeContainer, ChannelPlot, ViewBox)
 from psi.data.sinks.api import BinaryStore
 
 from .behavior_nafc_plugin import BehaviorPlugin, NAFCEvent
-from .microphones import COLORS, check_microphones
+from .microphones import check_microphones, microphone_color
 
 
 def get_status(trial, trial_state, experiment_state, side):
@@ -399,7 +399,7 @@ enamldef BehaviorManifest(ControllerManifest): manifest:
 
                     ChannelPlot:
                         source_name = loop_item
-                        pen_color = COLORS[loop_index]
+                        pen_color = microphone_color(loop_index)
 
             ViewBox:
                 name = 'loopback'
