@@ -1,0 +1,96 @@
+context:
+  meta:
+    trial_log: []
+  parameters:
+    BinauralAM:
+      am_rate:
+        expression: '[20]'
+        rove: false
+      bandwidth:
+        expression: '0'
+        rove: false
+      calfile1:
+        expression: '"D:\cfts\<-2>"'
+        rove: false
+      calfile2:
+        expression: '"D:\cfts\<-1>"'
+        rove: false
+      current_full_rep: {}
+      duration:
+        expression: '1'
+        rove: false
+      fs:
+        expression: '44000'
+        rove: false
+      harmonics:
+        expression: '[0]'
+        rove: false
+      include_mono:
+        rove: false
+        selected: 'No'
+      modulation_depth:
+        expression: '[0]'
+        rove: false
+      post_silence:
+        expression: '0.5'
+        rove: false
+      pre_silence:
+        expression: '0.5'
+        rove: false
+      primary_channel:
+        rove: false
+        selected: '0'
+      probe_count:
+        expression: '5'
+        rove: false
+      probe_delay:
+        expression: '[0]'
+        rove: false
+      probe_level:
+        expression: '[0,-100]'
+        rove: false
+      probe_octaves:
+        expression: '[1]'
+        rove: false
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '0'
+        rove: false
+      reference_center:
+        expression: '1000'
+        rove: false
+      reference_level:
+        expression: '[60]'
+        rove: false
+      switch_channels:
+        rove: false
+        selected: 'Yes'
+      this_name: {}
+      this_probe_frequency: {}
+      this_reference_am: {}
+      this_reference_depth: {}
+      this_reference_frequency: {}
+      this_snr: {}
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '10'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 1.0
+  y_min: -1.0
+trial_log:
+  column_config: {}

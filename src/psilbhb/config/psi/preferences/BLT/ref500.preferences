@@ -1,0 +1,105 @@
+context:
+  meta:
+    trial_log:
+    - this_name
+    - this_reference_frequency
+    - this_probe_frequency
+    - current_full_rep
+  parameters:
+    BinauralTone:
+      current_full_rep: {}
+      duration:
+        expression: '0.12'
+        rove: false
+      fs:
+        expression: '44000'
+        rove: false
+      include_mono:
+        rove: false
+        selected: 'Yes'
+      post_silence:
+        expression: '0.05'
+        rove: false
+      pre_silence:
+        expression: '0.05'
+        rove: false
+      primary_channel:
+        rove: false
+        selected: '0'
+      probe_count:
+        expression: '17'
+        rove: false
+      probe_delay:
+        expression: '[0]'
+        rove: false
+      probe_level:
+        expression: '[0,-100]'
+        rove: false
+      probe_octaves:
+        expression: '1.5'
+        rove: false
+      ramp:
+        expression: '5'
+        rove: false
+      random_seed:
+        expression: '10'
+        rove: false
+      reference_center:
+        expression: '500'
+        rove: false
+      reference_level:
+        expression: '55'
+        rove: false
+      switch_channels:
+        rove: false
+        selected: 'Yes'
+      this_name: {}
+      this_probe_frequency: {}
+      this_reference_frequency: {}
+      this_snr: {}
+    WavSet:
+      equalize:
+        rove: false
+        selected: 'Yes'
+    inear_calibration:
+      calibration_gain:
+        expression: '-30'
+        rove: false
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '8'
+        rove: false
+  selectors: {}
+microphone_1:
+  y_max: 1.0
+  y_min: -1.0
+microphone_2:
+  y_max: 1.0
+  y_min: -1.0
+microphone_calibration:
+  y_max: 1.0
+  y_min: -1.0
+starship_1_calibration:
+  y_max: 160.0
+  y_min: 60.0
+trial_log:
+  column_config:
+    current_full_rep:
+      width: 39
+    this_name:
+      width: 39
+    this_probe_frequency:
+      width: 39
+    this_reference_frequency:
+      width: 39

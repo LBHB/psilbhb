@@ -1,0 +1,97 @@
+context:
+  meta:
+    trial_log:
+    - current_full_rep
+    - this_reference_frequency
+    - this_probe_frequency
+    - this_name
+  parameters:
+    BinauralTone:
+      current_full_rep: {}
+      duration:
+        expression: '0.2'
+        rove: false
+      include_mono:
+        rove: false
+        selected: 'Yes'
+      post_silence:
+        expression: '0.1'
+        rove: false
+      pre_silence:
+        expression: '0.1'
+        rove: false
+      probe_alone_octaves:
+        expression: '[-0.8, -0.5, -0.3, -0.2, -0.15, -0.1, -0.05, 0, 0.05, 0.1, 0.15,
+          0.2, 0.3, 0.5, 0.8]'
+        rove: false
+      probe_delay:
+        expression: '[0]'
+        rove: false
+      probe_level:
+        expression: '[0]'
+        rove: false
+      probe_octaves:
+        expression: '[-0.8, -0.5, -0.3, -0.2, -0.15, -0.1, -0.05, 0.05, 0.1, 0.15,
+          0.2, 0.3, 0.5, 0.8]'
+        rove: false
+      reference_center:
+        expression: '[1000, 525]'
+        rove: false
+      reference_level:
+        expression: '50'
+        rove: false
+      switch_channels:
+        rove: false
+        selected: 'No'
+      this_name: {}
+      this_probe_frequency: {}
+      this_reference_frequency: {}
+      this_snr: {}
+    WavSet:
+      primary_channel:
+        rove: false
+        selected: '0'
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '0'
+        rove: false
+      replace_background:
+        expression: 'False'
+        rove: false
+    results:
+      psivideo_pupil_frame_ts: {}
+      psivideo_pupil_frames_written: {}
+      psivideo_side_frame_ts: {}
+      psivideo_side_frames_written: {}
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '10'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 0.05
+  y_min: -0.05
+microphone_2:
+  y_max: 0.05
+  y_min: -0.05
+trial_log:
+  column_widths:
+    current_full_rep: 39
+    this_name: 99
+    this_probe_frequency: 40
+    this_reference_frequency: 40
+trial_plot_container.ViewBox:
+  y_max: 5.5
+  y_min: -0.5

@@ -1,0 +1,99 @@
+context:
+  meta:
+    trial_log:
+    - s1_name
+    - s2_name
+    - current_full_rep
+  parameters:
+    BigNat:
+      binaural_index_offset:
+        expression: '3'
+        rove: false
+      duration:
+        expression: '1'
+        rove: false
+      fit_binaural:
+        rove: false
+        selected: None
+      fit_range:
+        expression: '[0,1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 30, 31, 35, 36, 39, 40,
+          45, 46]'
+        rove: false
+      include_silence:
+        rove: false
+        selected: 'No'
+      level:
+        expression: '60'
+        rove: false
+      norm_fixed_scale:
+        expression: '250'
+        rove: false
+      normalization:
+        rove: false
+        selected: RMS
+      post_silence:
+        expression: '0.5'
+        rove: false
+      pre_silence:
+        expression: '0.5'
+        rove: false
+      primary_channel:
+        rove: false
+        selected: '0'
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '34'
+        rove: false
+      sound_path:
+        expression: '''e:/sounds/vocalizations/v4'''
+        rove: false
+      test_binaural:
+        rove: false
+        selected: None
+      test_range:
+        expression: '[1]'
+        rove: false
+      test_reps:
+        expression: '0'
+        rove: false
+    Results:
+      current_full_rep: {}
+      fs:
+        expression: '44000'
+        rove: false
+      s1_name: {}
+      s2_name: {}
+      trial_cat: {}
+    WavSet:
+      equalize:
+        rove: false
+        selected: 'No'
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.1'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '1'
+        rove: false
+  selectors: {}
+microphone_calibration:
+  y_max: 1.0
+  y_min: -1.0
+trial_log:
+  column_config:
+    current_full_rep:
+      width: 39
+    s1_name:
+      width: 39
+    s2_name:
+      width: 39

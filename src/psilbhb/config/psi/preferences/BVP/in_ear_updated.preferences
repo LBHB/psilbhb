@@ -1,0 +1,113 @@
+context:
+  meta:
+    trial_log:
+    - s1_name
+    - s2_name
+  parameters:
+    VowelSet:
+      catch_set:
+        expression: "['04_AW_106+07_EE_106','05_AW_151+08_EE_151','06_AW_201+09_EE_201','04_AW_106+08_EE_151','04_AW_106+09_EE_201','05_AW_151+09_EE_201','05_AW_151+07_EE_106','06_AW_201+08_EE_151','06_AW_201+07_EE_106',\n\
+          \               '07_EE_106+10_OO_106','08_EE_151+11_OO_151','09_EE_201+12_OO_201','07_EE_106+11_OO_151','07_EE_106+12_OO_201','08_EE_151+12_OO_201','08_EE_151+10_OO_106','09_EE_201+10_OO_106','09_EE_201+11_OO_151',\n\
+          \               '04_AW_106+10_OO_106','05_AW_151+11_OO_151','06_AW_201+12_OO_201','04_AW_106+11_OO_151','04_AW_106+12_OO_201','05_AW_151+10_OO_106','05_AW_151+12_OO_201','06_AW_201+10_OO_106','06_AW_201+11_OO_151',\n\
+          \t\t'01_AE_106+10_OO_106','02_AE_151+11_OO_151','03_AE_201+12_OO_201','01_AE_106+11_OO_151','01_AE_106+12_OO_201','02_AE_151+10_OO_106','02_AE_151+12_OO_201','03_AE_201+10_OO_106','03_AE_201+11_OO_151']"
+        rove: false
+      current_full_rep: {}
+      duration:
+        expression: '0.24'
+        rove: false
+      level:
+        expression: '25'
+        rove: false
+      mono_pairs:
+        rove: false
+        selected: 'Yes'
+      nogo_attenuation:
+        expression: '0'
+        rove: false
+      non_target_set:
+        expression: "['04_AW_106+04_AW_106', '05_AW_151+05_AW_151', '06_AW_201+06_AW_201','04_AW_106+05_AW_151','04_AW_106+06_AW_201','05_AW_151+06_AW_201',\
+          \ \n               '07_EE_106+07_EE_106', '08_EE_151+08_EE_151', '09_EE_201+09_EE_201',\
+          \ '07_EE_106+08_EE_151','07_EE_106+09_EE_201','08_EE_151+09_EE_201',\n\t\
+          \       '10_OO_106+10_OO_106','11_OO_151+11_OO_151','12_OO_201+12_OO_201',\
+          \ '10_OO_106+11_OO_151','10_OO_106+12_OO_201','11_OO_151+12_OO_201',\n \
+          \              '04_AW_106', '05_AW_151', '06_AW_201', \n               '07_EE_106',\
+          \ '08_EE_151', '09_EE_201', \n               '10_OO_106', '11_OO_151', '12_OO_201']"
+        rove: false
+      post_silence:
+        expression: '0.1'
+        rove: false
+      pre_silence:
+        expression: '0.1'
+        rove: false
+      repeat_count:
+        expression: '1'
+        rove: false
+      repeat_isi:
+        expression: '0.2'
+        rove: false
+      response_end:
+        expression: '2'
+        rove: false
+      response_start:
+        expression: '0'
+        rove: false
+      s1_name: {}
+      s2_name: {}
+      sound_path:
+        expression: '''e:/sounds/vowels/v5'''
+        rove: false
+      stim_cat: {}
+      switch_channels:
+        rove: false
+        selected: 'Yes'
+      tar_to_cat_ratio:
+        expression: '1'
+        rove: false
+      target_set:
+        expression: "['01_AE_106+01_AE_106', '02_AE_151+02_AE_151', '03_AE_201+03_AE_201',\
+          \ \n\t\t'01_AE_106+02_AE_151', '02_AE_151+03_AE_201', '01_AE_106+03_AE_201',\n\
+          \t\t'01_AE_106', '02_AE_151', '03_AE_201']"
+        rove: false
+      this_level: {}
+      this_name: {}
+    WavSet:
+      primary_channel:
+        rove: false
+        selected: '1'
+      ramp:
+        expression: '10'
+        rove: false
+      random_seed:
+        expression: '0'
+        rove: false
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.05'
+        rove: false
+      snr:
+        expression: '0'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '10'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 1.0
+  y_min: -1.0
+microphone_2:
+  y_max: 0.05
+  y_min: -0.05
+trial_log:
+  column_config:
+    s1_name:
+      width: 39
+    s2_name:
+      width: 39
+trial_plot_container.ViewBox:
+  y_max: 5.5
+  y_min: -0.5

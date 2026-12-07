@@ -1,0 +1,80 @@
+context:
+  meta:
+    trial_log:
+    - current_full_rep
+    - this_name
+    - this_reference_frequency
+  parameters:
+    RandomTone:
+      current_full_rep: {}
+      duration:
+        expression: '0.1'
+        rove: false
+      post_silence:
+        expression: '0.15'
+        rove: false
+      pre_silence:
+        expression: '0.05'
+        rove: false
+      probe_count:
+        expression: '35'
+        rove: false
+      probe_octaves:
+        expression: '[4]'
+        rove: false
+      reference_center:
+        expression: '2000'
+        rove: false
+      reference_level:
+        expression: '50'
+        rove: false
+      switch_channels:
+        rove: false
+        selected: 'No'
+      this_name: {}
+      this_probe_frequency: {}
+      this_reference_frequency: {}
+      this_snr: {}
+    WavSet:
+      primary_channel:
+        rove: false
+        selected: '0'
+      ramp:
+        expression: '5'
+        rove: false
+      random_seed:
+        expression: '0'
+        rove: false
+      replace_background:
+        expression: 'False'
+        rove: false
+    results:
+      trial_start: {}
+    trial:
+      iti_duration:
+        expression: '0.05'
+        rove: false
+      snr:
+        expression: '10'
+        rove: false
+      target_delay:
+        expression: '0.5'
+        rove: false
+      trial_reps:
+        expression: '5'
+        rove: false
+  selectors: {}
+microphone:
+  y_max: 0.05
+  y_min: -0.05
+microphone_2:
+  y_max: 1.0
+  y_min: -1.0
+trial_log:
+  column_widths:
+    current_full_rep: 46
+    this_name: 46
+    this_reference_frequency: 100
+trial_plot_container.ViewBox:
+  y_max: 5.5
+  y_min: -0.5
