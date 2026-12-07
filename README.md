@@ -15,6 +15,50 @@ The package provides:
   (`config/psi/preferences`, `config/psi/layout`);
 * the celldb launcher (`psi-celldb`) and celldb utilities (`psilbhb.util`).
 
+## Quickstart
+
+To try psilbhb on your own computer, without a rig or celldb, use the
+keyboard manifest. Replace `<psilbhb>` with the full path to the checkout
+(e.g., `C:\Users\you\src\psilbhb`):
+
+```
+conda create -n psi python=3.12
+conda activate psi
+
+git clone git@github.com:LBHB/psilbhb.git
+pip install -e "psilbhb[test]"
+
+psi-config set PSI_IO_ROOT <psilbhb>\src\psilbhb\config\psi\io
+psi-config set PSI_SETTINGS_ROOT <psilbhb>\src\psilbhb\config\psi
+psi-config set PSI_HOSTNAME keyboard
+psi-config create-folders
+
+psi psilbhb.paradigms.lbhb.AMF
+```
+
+AMF opens with its saved settings, plays its sounds on the computer's
+default sound output, and its data are discarded when it ends. Space is the
+nose-poke, and Left and Right are the spouts (see
+[The keyboard manifest](#the-keyboard-manifest)). Paradigms with synthetic
+stimuli (AMF, AMD, FTC, …) run as they are, and those that play the lab's
+sound libraries (NFB, NTD, …) need those files copied to your computer.
+
+To also try the celldb launcher, against a local test database:
+
+```
+psi-config set PSILBHB_CELLDB_OFFLINE true
+psi-celldb
+```
+
+To run the tests:
+
+```
+python -m pytest psilbhb/tests
+```
+
+The sections below explain each step. `psi-config show` lists every setting
+and where its value came from.
+
 ## Install
 
 psilbhb needs Python 3.11 or newer. Clone psilbhb and install it. Its
