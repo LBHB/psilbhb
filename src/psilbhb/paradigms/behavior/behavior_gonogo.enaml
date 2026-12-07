@@ -216,7 +216,9 @@ class BehaviorPlugin(BaseBehaviorPlugin):
         log.trace('Waiting for can run actions to be set')
         self.can_run_actions.wait()
         log.trace('Done waiting')
-        super().invoke_actions(*args, **kwargs)
+        # Return the results: stop_experiment shows the end-of-experiment
+        # (and error) dialog from what experiment_end's actions return.
+        return super().invoke_actions(*args, **kwargs)
 
     def can_modify(self):
         return self.trial_state in (
@@ -453,13 +455,16 @@ class AutoBehaviorPlugin(BehaviorPlugin):
     def start_trial(self):
         # This is broken into a separate method to allow the toolbar to call
         # this method for training.
-        with self.get_output('target').engine.lock:
-            log.info('Starting next trial')
-            log.trace('Obtained lock for engine connected to target')
-            ts = self.get_ts()
-            self.invoke_actions(GoNogoEvent.trial_start.name, ts)
-            log.trace('Releasing lock for engine connected to target')
-
+        #
+        # Not under the target's engine lock: the trial_start actions run on
+        # psi's control dispatcher thread, and target.start (start_output)
+        # takes that lock there while it activates the target. Held here,
+        # on the GUI thread, while waiting for those actions, the two
+        # threads waited on each other: the GUI froze, ignoring input (so a
+        # held key never came up), until interrupted.
+        log.info('Starting next trial')
+        ts = self.get_ts()
+        self.invoke_actions(GoNogoEvent.trial_start.name, ts)
         self.advance_state('hold', ts)
         self.trial_info['trial_start'] = ts
 
@@ -536,20 +541,6 @@ class InitiatedBehaviorPlugin(BehaviorPlugin):
                 log.error('Unable to start trial!')
                 self.trial_state = GoNogoTrialState.waiting_for_np_start
                 self.invoke_actions('trial_prepare')
-
-    def start_trial(self):
-        # This is broken into a separate method to allow the toolbar to call
-        # this method for training.
-        with self.get_output('target').engine.lock:
-            log.info('Starting next trial')
-            log.trace('Obtained lock for engine connected to target')
-            ts = self.get_ts()
-            self.invoke_actions(GoNogoEvent.trial_start.name, ts)
-            log.trace('Releasing lock for engine connected to target')
-
-        self.advance_state('hold', ts)
-        self.trial_info['trial_start'] = ts
-
 
     def start_random_behavior(self):
         log.info('Starting random behavior mode')

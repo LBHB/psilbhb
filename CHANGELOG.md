@@ -49,6 +49,16 @@ Code-only changes that do none of these are not listed.
   path (`prb_bg_path`) defaulted to a blank expression, which psi cannot
   evaluate, so these paradigms could not start. It now defaults to `''` (no
   probes).
+- **The go/nogo paradigms (NTD) no longer freeze when a trial starts.**
+  Starting a trial held the target's engine lock while waiting for the
+  `trial_start` actions, which psi now runs on its control thread, where
+  starting the target needs that lock. The window froze and ignored input
+  (so a held key, or a nose-poke on the keyboard IO, never ended) from the
+  first trial on. This was on any IO, not only the keyboard.
+- **The go/nogo paradigms (NTD) show the end-of-experiment dialog.** When
+  the experiment stopped, on an error or otherwise, psi's results or error
+  dialog did not appear, so an error was only printed to the console. What
+  is saved is unchanged.
 - **celldb writes are committed.** With SQLAlchemy 2 (installed with this
   psilbhb), celldb's inserts, updates and deletes ran in a transaction that
   was never committed, so they may have been rolled back. They are now
