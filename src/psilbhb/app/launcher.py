@@ -17,13 +17,15 @@ from enaml.qt.qt_application import QtApplication
 
 with enaml.imports():
     from enaml.stdlib.message_box import critical
-    from psilbhb.app.launcher_view import LauncherView
+    from psilbhb.app.launcher_view import LauncherView, lbhb_icon
 
 from psi import get_config, save_config
+from psi.core.app_id import set_app_id
 from psi.util import get_tagged_values
 from psi.application import get_default_io, list_io, list_preferences
 
-from psi.experiment.api import ParadigmDescription, paradigm_manager
+from psi.experiment.api import (ParadigmDescription, paradigm_manager,
+                                set_application_icon)
 
 from psilbhb.config_defaults import recorded_settings
 from psilbhb.util.celldb import celldb, readpsievents
@@ -405,7 +407,15 @@ class CellDbLauncher(Atom):
 
 
 def launch(klass, experiment_type, root_folder='PSI_DATA_ROOT', view_klass=None):
+    # Before the Qt application is created, and distinct from the `psi.psi`
+    # that the experiments it starts claim, so the launcher gets its own
+    # taskbar button showing its icon rather than python.exe's.
+    set_app_id('psi.psilbhb')
     app = QtApplication()
+    # The launcher's windows and dialogs, including those without a parent
+    # (e.g., the error below), use psilbhb's icon. psi itself, which the
+    # launcher starts in its own process, keeps psi's.
+    set_application_icon(lbhb_icon)
     # Importing the module registers the LBHB paradigms with paradigm_manager.
     import psilbhb.paradigms.lbhb
     try:
