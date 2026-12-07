@@ -20,6 +20,7 @@ from psi.data.plots import (TimeContainer, ChannelPlot, ViewBox)
 from psi.data.sinks.api import BinaryStore
 
 from .behavior_nafc_plugin import BehaviorPlugin, NAFCEvent
+from .microphones import COLORS, check_microphones
 
 
 def get_status(trial, trial_state, experiment_state, side):
@@ -42,17 +43,6 @@ def process_et(event):
         plugin.et_callback(name, edge, ts)
 
 
-def check_microphones(workbench, manifest):
-    controller = workbench.get_plugin('psi.controller')
-    data = workbench.get_plugin('psi.data')
-    channels = controller.get_channels(mode='analog', direction='input',
-                                       active=False)
-
-    channel_names = [c.name for c in channels if 'microphone' in c.name]
-    manifest.input_list = channel_names
-    data._refresh_plots()
-
-
 enamldef BehaviorManifest(ControllerManifest): manifest:
     '''
     Defines the core settings that any behavior experiment may require. Does
@@ -61,7 +51,10 @@ enamldef BehaviorManifest(ControllerManifest): manifest:
     initialized ::
         deferred_call(check_microphones, workbench, manifest)
 
-    attr input_list = []
+    #: The microphone inputs the IO has, which are saved and plotted (set by
+    #: check_microphones).
+    attr microphones = []
+    attr microphone_channels = []
 
     # Number of response inputs (i.e., lick spouts or food hoppers). 1 =
     # go/nogo. 2+ = NAFC.
@@ -175,10 +168,10 @@ enamldef BehaviorManifest(ControllerManifest): manifest:
         BinaryStore:
             # Make sure we save all the spout contact data
             name = 'initiated_data'
-            continuous_inputs = [
-                'np_contact_analog',
-                'microphone', 'microphone_2'
-            ] + [f'spout_contact_{i+1}_analog' for i in range(N_response)]
+            continuous_inputs << (
+                ['np_contact_analog'] + manifest.microphones
+                + [f'spout_contact_{i+1}_analog' for i in range(N_response)]
+            )
 
     Extension:
         id = 'io'
@@ -396,23 +389,17 @@ enamldef BehaviorManifest(ControllerManifest): manifest:
             label = 'Trial timing'
             span = 10
 
-            ViewBox:
-                name = 'microphone'
-                y_min = -0.05
-                y_max = 0.05
+            Looper:
+                iterable << manifest.microphones
 
-                ChannelPlot:
-                    source_name = 'microphone'
-                    pen_color = 'pink'
+                ViewBox:
+                    name = loop_item
+                    y_min = -0.05
+                    y_max = 0.05
 
-            ViewBox:
-                name = 'microphone_2'
-                y_min = -0.05
-                y_max = 0.05
-
-                ChannelPlot:
-                    source_name = 'microphone_2'
-                    pen_color = 'green'
+                    ChannelPlot:
+                        source_name = loop_item
+                        pen_color = COLORS[loop_index]
 
             ViewBox:
                 name = 'loopback'

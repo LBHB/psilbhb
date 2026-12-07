@@ -25,17 +25,7 @@ from psi.data.plots import (EventPlot, FFTContainer, FFTChannelPlot, TimeContain
 from psi.data.sinks.api import BinaryStore
 
 from .behavior_mixins import (BaseBehaviorPlugin, TrialType, TrialState)
-
-
-def check_microphones(workbench, manifest):
-    controller = workbench.get_plugin('psi.controller')
-    data = workbench.get_plugin('psi.data')
-    channels = controller.get_channels(mode='analog', direction='input',
-                                       active=False)
-
-    channel_names = [c.name for c in channels if 'microphone' in c.name]
-    manifest.input_list = channel_names
-    data._refresh_plots()
+from .microphones import check_microphones
 
 
 ################################################################################
@@ -593,7 +583,10 @@ enamldef BehaviorManifest(ControllerManifest): manifest:
     initialized ::
         deferred_call(check_microphones, workbench, manifest)
 
-    attr input_list = []
+    #: The microphone inputs the IO has, which are saved (set by
+    #: check_microphones).
+    attr microphones = []
+    attr microphone_channels = []
 
     factory = BehaviorPlugin
 
@@ -706,7 +699,7 @@ enamldef BehaviorManifest(ControllerManifest): manifest:
             #continuous_inputs = ['reward_contact_analog', 'microphone',
             #                     'cal_microphone']
             #continuous_inputs = ['reward_contact_analog', 'microphone']
-            continuous_inputs = ['reward_contact_analog', 'microphone', 'microphone_2']
+            continuous_inputs << ['reward_contact_analog'] + manifest.microphones
 
     Extension:
         id = 'io'

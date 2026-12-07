@@ -33,6 +33,16 @@ Code-only changes that do none of these are not listed.
   before this change with a bandwidth above 0, the phases that played cannot
   be recovered.
 
+### Data
+
+- **Booths with one microphone no longer save it twice.** badger (and the
+  `weasel_back_reversed` setup) declared their one microphone as
+  `microphone_2` too, so the NAFC (AMF, AMD, NFB, NFC, VOW, VGN) and go/nogo
+  (NTD) paradigms saved it under both `microphone` and `microphone_2`. They
+  now save and plot only the microphones a booth has: on badger, there is
+  no `microphone_2` file. On badger before this change, `microphone_2` is a
+  copy of `microphone`, not a second recording. weasel is unchanged.
+
 ### Fixes
 
 - **NFC, NFB-passive and NFC-passive apply their settings.** FgBgSet's probe

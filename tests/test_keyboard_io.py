@@ -3,8 +3,6 @@ Tests for the keyboard IO manifest (config/psi/io/keyboard.enaml), which runs
 the paradigms on a computer without a rig. No sound card is needed: samples
 are generated with explicit timestamps.
 '''
-from pathlib import Path
-import re
 from types import SimpleNamespace
 
 import enaml
@@ -16,8 +14,6 @@ from psi.controller.input import Callback
 from psi.controller.io_manager import (
     IOManager, find_channels, find_engines, find_inputs, find_outputs,
 )
-
-IO_DIR = Path(__file__).parents[1] / 'src' / 'psilbhb' / 'config' / 'psi' / 'io'
 
 
 @pytest.fixture(scope='module')
@@ -49,19 +45,18 @@ def io(app):
     return io
 
 
-def declared_names(path):
-    return set(re.findall(r"^\s+name = '(\w+)'", path.read_text(), re.M))
-
-
 @pytest.mark.parametrize('rig', ['weasel', 'badger'])
 def test_has_rig_names(rig):
     '''
     Every channel, input and output a rig declares is in the keyboard
     manifest, so the paradigms find what they look for. The engines are
     named differently.
+
+    The manifests are built rather than read as text: most of a rig's
+    channels are declared in psilbhb.io.rig, not in its own file.
     '''
-    rig_names = declared_names(IO_DIR / f'{rig}.enaml') - {'NI', 'NI_mic'}
-    missing = rig_names - declared_names(IO_DIR / 'keyboard.enaml')
+    from test_rig_io import io_names, load_io
+    missing = io_names(load_io(rig)) - io_names(load_io('keyboard'))
     assert not missing
 
 
