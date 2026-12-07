@@ -368,8 +368,36 @@ class CellDbLauncher(Atom):
 
         log.info('Launching subprocess: %s', ' '.join(args))
         print(' '.join(args))
-        subprocess.check_output(args, env=my_env)
+        # However the run ends, its gDataRaw entry was made above, so the run
+        # number has to move on (in `finally`). Staying on it, the next
+        # launch asked celldb for a run that already exists, which failed
+        # with KeyError: 'parmbase'.
+        try:
+            subprocess.check_output(args, env=my_env)
+        except subprocess.CalledProcessError as e:
+            # psi has already shown the error.
+            log.error('psi exited with an error (exit code %d). The results '
+                      'of %s are not saved to celldb.', e.returncode,
+                      rawdata['parmbase'])
+        except KeyboardInterrupt:
+            # Ctrl-C in the console reaches every process attached to it,
+            # this launcher as well as psi, and check_output then kills psi.
+            # It was meant for psi, so the launcher carries on.
+            log.error('psi was interrupted (Ctrl-C). The results of %s are '
+                      'not saved to celldb.', rawdata['parmbase'])
+        else:
+            self._save_results(rawdata, psipath)
+        finally:
+            self._update_choices()
+            # Recounts the site's runs, which moves on to the next run
+            # number.
+            self._update_site()
 
+    def _save_results(self, rawdata, psipath):
+        '''
+        Save the settings and results of a run that ended normally to its
+        folder and to celldb, and plot its performance.
+        '''
         try:
             print('returned from subprocess')
             print(f'psipath: {psipath}')
@@ -402,8 +430,6 @@ class CellDbLauncher(Atom):
 
         except:
             print('Results read/process error')
-        self._update_choices()
-        self._update_site()
 
 
 def launch(klass, experiment_type, root_folder='PSI_DATA_ROOT', view_klass=None):

@@ -76,6 +76,13 @@ Code-only changes that do none of these are not listed.
   runs without celldb. Writes go to that file even in test mode
   (`PSILBHB_MYSQL_TESTMODE`), which only keeps writes off the server. The
   setting is saved with each recording.
+- **The launcher moves on to the next run after a crash.** When psi exited
+  with an error, or was stopped with Ctrl-C in the console (which also
+  interrupted the launcher), the launcher stayed on the run's number, and
+  the next launch failed with `KeyError: 'parmbase'` until the launcher was
+  restarted. It now moves on to the next run, as it does after a run that
+  ends normally. The crashed run keeps its celldb entry and folder, but its
+  results are not saved to celldb.
 - **A clearer error when celldb is not set up.** The launcher said
   `pd_query error on sql=...`. It now says that `PSILBHB_MYSQL_HOST` is not
   set, and other database errors show the error the server gave.

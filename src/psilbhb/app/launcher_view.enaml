@@ -96,7 +96,7 @@ enamldef LauncherView(MainWindow): main:
             Label:
                 text = 'Audio'
 
-            ObjectCombo: experimenter:
+            ObjectCombo: audio:
                 items << launcher.available_audio[:]
                 selected := launcher.audio
 
