@@ -26,8 +26,6 @@ ai_fs = 20e6 / 454
 #ai_fs = 100e3
 
 
-from psi.controller.api import Trigger, Toggle
-
 
 START_TRIGGER = '/PXI1Slot3/ao/StartTrigger'
 
@@ -150,43 +148,21 @@ enamldef IOManifest(ExperimentManifest): manifest:
                 sample_clock = '/PXI1Slot3/ao/SampleClock'
                 fs = ao_fs
 
+            # The water valves. The paradigms' reward dispensers add the
+            # triggers that open them.
             NIDAQSoftwareDOChannel:
                 name = 'water_dispense_1'
                 channel = 'Dev1/port0/line0'
-
-                # You can have multiple triggers connected to a single
-                # software-timed digital output. The behavior programs will
-                # only use one of these triggers. For the NAFC, it will look
-                # for the `water_dispense_1` and `water_dispense_2` triggers.
-                # For the go-nogo, it will look for the `water_dispense`
-                # trigger. By providing both triggers, we can make sure that
-                # each program continues to work properly.
-                Trigger:
-                    name = 'water_dispense'
-
-                Trigger:
-                    name = 'water_dispense_1'
 
             NIDAQSoftwareDOChannel:
                 name = 'water_dispense_2'
                 channel = 'Dev1/port0/line2'
 
-                # This is for the second lick spout added to support the 2AFC
-                # experiment (I call it NAFC and will be writing it so it can
-                # support an arbitrary number of alternate forced choices).
-                Trigger:
-                    name = 'water_dispense_2'
-
             NIDAQSoftwareDOChannel:
+                # The paradigms' timeout light (psibehavior's
+                # `timeout.Light`) adds the toggle that switches it.
                 name = 'room_light'
                 channel = 'Dev1/port0/line1'
-
-                Toggle:
-                    # This is a required output for the room light. The plugin
-                    # will look for this output by name. If not present, the
-                    # room light plugin will not work!
-                    name = 'room_light_toggle'
-                    label = 'Room light'
 
             # We make the same input channel available under two names,
             # reward_contact and spout_contact_1, so that we can easily switch

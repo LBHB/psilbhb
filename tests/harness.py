@@ -40,9 +40,7 @@ from psi.experiment.api import Preferences, paradigm_manager
 import psilbhb.paradigms.lbhb  # noqa: F401 (registers the paradigms)
 
 with enaml.imports():
-    from psilbhb.paradigms.behavior.behavior_nafc_plugin import (
-        BehaviorPlugin, NAFCEvent,
-    )
+    from psilbhb.paradigms.behavior.behavior_nafc_plugin import BehaviorPlugin
     from psilbhb.paradigms.behavior import behavior_gonogo
     from psilbhb.paradigms.behavior.behavior_gonogo import GoNogoEvent
     from psilbhb.paradigms.behavior.passive import PassiveManifest
@@ -69,6 +67,8 @@ class FakeWaveform:
         self.ramp_time = ramp_time
         self.actual_ts = np.nan
         self.cancelled = False
+        #: Whether all of it has played (the fake never plays it).
+        self.complete = False
 
     def start(self, ts, *args):
         self.actual_ts = ts
@@ -111,11 +111,13 @@ class _NullLock:
         pass
 
 
-def harness_plugin(base, events):
+def harness_plugin(base, events=None):
     '''
-    `base` (a controller plugin built on `BaseBehaviorPlugin`) with the
-    clock, timers, event handling, outputs and actions replaced (see the
-    module docstring). `events` is the plugin's event enum.
+    `base` (a controller plugin built on psilbhb's or psibehavior's
+    `BaseBehaviorPlugin`) with the clock, timers, event handling, outputs and
+    actions replaced (see the module docstring). `events` is the plugin's
+    event enum, if the plugin does not have its own (psibehavior's plugins
+    build theirs, as `events`).
     '''
 
     class Harness(base):
@@ -147,6 +149,14 @@ def harness_plugin(base, events):
             if event_name == 'trial_end':
                 self.h_results.append(kw['result'])
 
+        def event_used(self, event_name):
+            # As in the paradigms: a reward dispenser answers each response
+            # port's `deliver_reward_<port>` (psibehavior's controller checks).
+            if event_name.startswith('deliver_reward_'):
+                ports = range(1, getattr(self, 'N_response', 0) + 1)
+                return event_name in [f'deliver_reward_{p}' for p in ports]
+            return True
+
         def _log_event(self, event_name, timestamp, kw):
             self.h_logged.append((event_name, timestamp, kw))
 
@@ -170,19 +180,29 @@ def harness_plugin(base, events):
                 self.h_held.discard('reward')
             elif not isinstance(event.value, tuple):
                 pass
-            elif event.value[:2] == ('response', 'start') and \
-                    len(event.value) > 2:
+            elif len(event.value) < 3 or event.value[2] in (-1, False):
+                # Not a response port (psibehavior's response window events
+                # are port -1).
+                pass
+            elif event.value[:2] == ('response', 'start'):
                 self.h_held.add(event.value[2])
-            elif event.value[:2] == ('response', 'end') and \
-                    len(event.value) > 2:
+            elif event.value[:2] == ('response', 'end'):
                 self.h_held.discard(event.value[2])
             if timestamp is None:
                 timestamp = self.get_ts()
-            self._handle_event(event, timestamp)
+            if hasattr(self, '_handle_event'):
+                # psilbhb's plugins defer handling to the next pass of Qt's
+                # event loop.
+                self._handle_event(event, timestamp)
+            else:
+                super().handle_event(event, timestamp)
 
-        def start_event_timer(self, duration, event):
+        def start_event_timer(self, duration, event, start=None):
             if isinstance(duration, str):
                 duration = self.context.get_value(duration)
+            if start is not None:
+                # psibehavior's timers run from the event that began them.
+                duration = max(0, duration - max(self.h_ts - start, 0))
             self.h_timer = (duration, event)
 
         def stop_event_timer(self):
@@ -206,18 +226,17 @@ def harness_plugin(base, events):
             self.handle_event(self.events[name])
 
         @property
-        def events(self):
-            return events
-
-        @property
         def timer_name(self):
             return None if self.h_timer is None else self.h_timer[1].name
+
+    if events is not None:
+        Harness.events = property(lambda self: events)
 
     Harness.__name__ = Harness.__qualname__ = 'Harness' + base.__name__
     return Harness
 
 
-HarnessPlugin = harness_plugin(BehaviorPlugin, NAFCEvent)
+HarnessPlugin = harness_plugin(BehaviorPlugin)
 PassiveHarnessPlugin = harness_plugin(PassivePlugin, PassiveEvent)
 
 #: The go/nogo plugins (behavior_gonogo), by the plugin each manifest uses.
@@ -422,7 +441,9 @@ def run_trial(plugin, action, short_poke=False):
     if action == 'early_np':
         plugin.event('np_end', DT)
     else:
-        plugin.fire()  # hold
+        if plugin.timer_name == 'hold_duration_elapsed':
+            # psibehavior's controller ends a hold of 0 s at once.
+            plugin.fire()  # hold
         plugin.event('np_end', DT)
         respond(plugin, action)
     finish_trial(plugin, trial)

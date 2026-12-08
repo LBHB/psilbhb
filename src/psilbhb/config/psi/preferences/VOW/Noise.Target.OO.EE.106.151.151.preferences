@@ -90,7 +90,7 @@ context:
         rove: false
       repeat_incorrect:
         rove: false
-        selected: 'Yes'
+        selected: 'All trials'
       response_duration:
         expression: '5.0'
         rove: false

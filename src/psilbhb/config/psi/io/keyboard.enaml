@@ -39,7 +39,7 @@ than dangerously loud.
 from enaml.workbench.api import Extension, PluginManifest
 
 from psi.controller.api import (ADC, ContinuousInput, SoftwareDOChannel,
-                                Toggle, Transform, Trigger)
+                                Transform)
 from psi.controller.engines.keyboard import (
     KeyboardAIChannel, KeyboardDOChannel, KeyboardEngine, LoopbackAIChannel,
 )
@@ -178,22 +178,15 @@ enamldef IOManifest(PluginManifest): manifest:
                 ContinuousInput:
                     name = 'sync_trigger_monitor'
 
+            # The paradigms' reward dispensers add the triggers.
             SoftwareDOChannel:
                 name = 'water_dispense_1'
                 label = 'Water dispenser 1'
-                # go/nogo uses water_dispense; NAFC water_dispense_1.
-                Trigger:
-                    name = 'water_dispense'
-                Trigger:
-                    name = 'water_dispense_1'
             SoftwareDOChannel:
                 name = 'water_dispense_2'
                 label = 'Water dispenser 2'
-                Trigger:
-                    name = 'water_dispense_2'
             SoftwareDOChannel:
+                # The paradigms' timeout light (psibehavior's
+                # `timeout.Light`) adds the toggle that switches it.
                 name = 'room_light'
                 label = 'Room light'
-                Toggle:
-                    name = 'room_light_toggle'
-                    label = 'Room light'

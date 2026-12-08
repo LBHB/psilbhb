@@ -1,6 +1,7 @@
 {
  "columns": [
   "catch_set",
+  "continuous_np",
   "correct",
   "current_full_rep",
   "duration",
@@ -14,19 +15,23 @@
   "mono_pairs",
   "nogo_attenuation",
   "non_target_set",
+  "np_actual_duration",
   "np_duration",
+  "np_end",
   "np_start",
   "post_silence",
   "pre_silence",
   "primary_channel",
   "ramp",
   "random_seed",
+  "reaction_time",
   "repeat_count",
   "repeat_incorrect",
   "repeat_isi",
   "replace_background",
   "response",
   "response_condition",
+  "response_delay",
   "response_duration",
   "response_end",
   "response_side",
@@ -34,6 +39,7 @@
   "response_time",
   "response_ts",
   "response_window",
+  "reward_delivered",
   "s1_channel",
   "s1_name",
   "s1idx",
@@ -44,6 +50,8 @@
   "snr",
   "sound_path",
   "stim_cat",
+  "stim_complete",
+  "stim_start",
   "switch_channels",
   "tar_to_cat_ratio",
   "target_delay",
@@ -66,6 +74,7 @@
   "catch_set": [
    "04_AW_106"
   ],
+  "continuous_np": true,
   "duration": 0.24,
   "early_np_to_duration": 1.0,
   "hold_duration": 0.0,
@@ -89,6 +98,7 @@
   "repeat_incorrect": 0,
   "repeat_isi": 0.2,
   "replace_background": false,
+  "response_delay": 0,
   "response_duration": 3.0,
   "response_end": 2,
   "response_start": 0,
@@ -102,6 +112,7 @@
   "s2idx": -1,
   "snr": 10,
   "sound_path": "<sounds>/vowels",
+  "stim_complete": false,
   "switch_channels": false,
   "tar_to_cat_ratio": 5,
   "target_delay": 0.5,
@@ -139,11 +150,11 @@
      0.3
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      0.3
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      0.3
     ],
     [
@@ -152,6 +163,10 @@
     ],
     [
      "response_duration_elapsed",
+     3.35
+    ],
+    [
+     "response_end",
      3.35
     ],
     [
@@ -191,16 +206,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.3,
+    "np_end": 0.35,
     "np_start": 0.05,
+    "reaction_time": 0.04999999999999999,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 0.8,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 1,
@@ -267,6 +287,10 @@
      7.799999999999999
     ],
     [
+     "response_end",
+     7.799999999999999
+    ],
+    [
      "trial_end",
      7.799999999999999
     ],
@@ -291,16 +315,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.2999999999999998,
+    "np_end": 4.799999999999999,
     "np_start": 4.499999999999999,
+    "reaction_time": 0.04999999999999982,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 5.249999999999999,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 2,
@@ -367,6 +396,10 @@
      11.25
     ],
     [
+     "response_end",
+     11.25
+    ],
+    [
      "trial_end",
      11.25
     ],
@@ -391,16 +424,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "04_AW_106.wav:0++C",
+    "np_actual_duration": 0.3000000000000016,
+    "np_end": 8.25,
     "np_start": 7.949999999999998,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "04_AW_106.wav:0",
     "s1idx": 2,
     "score": 2,
     "stim_cat": "C",
+    "stim_start": 8.7,
     "this_level": 50,
     "this_name": "04_AW_106.wav:0++C",
     "trial_idx": 3,
@@ -455,11 +493,11 @@
      11.65
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      11.65
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      11.65
     ],
     [
@@ -468,6 +506,10 @@
     ],
     [
      "response_duration_elapsed",
+     14.700000000000001
+    ],
+    [
+     "response_end",
      14.700000000000001
     ],
     [
@@ -507,16 +549,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 11.700000000000001,
     "np_start": 11.4,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 12.15,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 4,
@@ -635,16 +682,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 16.250000000000004,
     "np_start": 15.950000000000003,
+    "reaction_time": 0.05000000000000071,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.10000000000000142,
     "response_ts": 16.300000000000004,
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 16.700000000000003,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 5,
@@ -755,16 +807,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 17.800000000000008,
     "np_start": 17.500000000000007,
+    "reaction_time": 0.05000000000000071,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.10000000000000142,
     "response_ts": 17.85000000000001,
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 18.250000000000007,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 6,
@@ -831,6 +888,10 @@
      22.350000000000012
     ],
     [
+     "response_end",
+     22.350000000000012
+    ],
+    [
      "trial_end",
      22.350000000000012
     ],
@@ -855,16 +916,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 19.350000000000012,
     "np_start": 19.05000000000001,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 19.80000000000001,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 7,
@@ -931,6 +997,10 @@
      25.800000000000015
     ],
     [
+     "response_end",
+     25.800000000000015
+    ],
+    [
      "trial_end",
      25.800000000000015
     ],
@@ -955,16 +1025,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 22.800000000000015,
     "np_start": 22.500000000000014,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 23.250000000000014,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 8,
@@ -1019,11 +1094,11 @@
      26.200000000000017
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      26.200000000000017
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      26.200000000000017
     ],
     [
@@ -1067,16 +1142,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 26.250000000000018,
     "np_start": 25.950000000000017,
+    "reaction_time": 0.05000000000000071,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000000142,
     "response_ts": 26.30000000000002,
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 26.700000000000017,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 9,
@@ -1143,6 +1223,10 @@
      29.800000000000022
     ],
     [
+     "response_end",
+     29.800000000000022
+    ],
+    [
      "trial_end",
      29.800000000000022
     ],
@@ -1167,16 +1251,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 26.800000000000022,
     "np_start": 26.50000000000002,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 27.25000000000002,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 10,
@@ -1231,11 +1320,11 @@
      30.200000000000024
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      30.200000000000024
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      30.200000000000024
     ],
     [
@@ -1244,6 +1333,10 @@
     ],
     [
      "response_duration_elapsed",
+     33.25000000000003
+    ],
+    [
+     "response_end",
      33.25000000000003
     ],
     [
@@ -1283,16 +1376,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 30.250000000000025,
     "np_start": 29.950000000000024,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 30.700000000000024,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 11,
@@ -1347,11 +1445,11 @@
      34.65000000000003
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      34.65000000000003
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      34.65000000000003
     ],
     [
@@ -1395,16 +1493,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 34.700000000000024,
     "np_start": 34.40000000000003,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 34.75000000000002,
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 35.15000000000003,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 12,
@@ -1459,11 +1562,11 @@
      35.20000000000002
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      35.20000000000002
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      35.20000000000002
     ],
     [
@@ -1472,6 +1575,10 @@
     ],
     [
      "np_start",
+     35.30000000000001
+    ],
+    [
+     "response_end",
      35.30000000000001
     ],
     [
@@ -1515,16 +1622,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 35.250000000000014,
     "np_start": 34.95000000000002,
+    "reaction_time": 0.04999999999999716,
     "response": "np",
     "response_condition": 1,
     "response_side": 0,
     "response_time": 0.09999999999999432,
     "response_ts": 35.30000000000001,
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 35.70000000000002,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 13,
@@ -1635,16 +1747,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 36.800000000000004,
     "np_start": 36.50000000000001,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 36.85,
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 37.25000000000001,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 14,
@@ -1699,11 +1816,11 @@
      38.3
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      38.3
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      38.3
     ],
     [
@@ -1747,16 +1864,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 38.349999999999994,
     "np_start": 38.05,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 38.39999999999999,
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 38.8,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 15,
@@ -1811,11 +1933,11 @@
      38.84999999999999
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      38.84999999999999
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      38.84999999999999
     ],
     [
@@ -1824,6 +1946,10 @@
     ],
     [
      "response_duration_elapsed",
+     41.899999999999984
+    ],
+    [
+     "response_end",
      41.899999999999984
     ],
     [
@@ -1863,16 +1989,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 38.899999999999984,
     "np_start": 38.59999999999999,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 39.34999999999999,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 16,
@@ -1983,16 +2114,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 43.34999999999998,
     "np_start": 43.04999999999998,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 43.39999999999998,
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 43.79999999999998,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 17,
@@ -2047,11 +2183,11 @@
      44.84999999999997
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      44.84999999999997
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      44.84999999999997
     ],
     [
@@ -2060,6 +2196,10 @@
     ],
     [
      "response_duration_elapsed",
+     47.89999999999997
+    ],
+    [
+     "response_end",
      47.89999999999997
     ],
     [
@@ -2099,16 +2239,21 @@
     "correct": false,
     "current_full_rep": 1,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 44.89999999999997,
     "np_start": 44.59999999999997,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 45.34999999999997,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 18,
@@ -2163,11 +2308,11 @@
      49.29999999999997
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      49.29999999999997
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      49.29999999999997
     ],
     [
@@ -2211,16 +2356,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 49.349999999999966,
     "np_start": 49.04999999999997,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 49.39999999999996,
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 49.79999999999997,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 19,
@@ -2295,6 +2445,10 @@
      52.99999999999995
     ],
     [
+     "response_end",
+     52.99999999999995
+    ],
+    [
      "trial_end",
      52.99999999999995
     ],
@@ -2319,16 +2473,21 @@
     "correct": true,
     "current_full_rep": 1,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 49.99999999999995,
     "np_start": 49.69999999999995,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 50.44999999999995,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 20,
@@ -2439,16 +2598,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 53.449999999999946,
     "np_start": 53.14999999999995,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 53.49999999999994,
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 53.89999999999995,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 21,
@@ -2503,11 +2667,11 @@
      54.94999999999994
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      54.94999999999994
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      54.94999999999994
     ],
     [
@@ -2516,6 +2680,10 @@
     ],
     [
      "response_duration_elapsed",
+     57.999999999999936
+    ],
+    [
+     "response_end",
      57.999999999999936
     ],
     [
@@ -2555,16 +2723,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 54.999999999999936,
     "np_start": 54.69999999999994,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 55.44999999999994,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 22,
@@ -2631,6 +2804,10 @@
      62.44999999999993
     ],
     [
+     "response_end",
+     62.44999999999993
+    ],
+    [
      "trial_end",
      62.44999999999993
     ],
@@ -2655,16 +2832,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "04_AW_106.wav:0++C",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 59.44999999999993,
     "np_start": 59.149999999999935,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "04_AW_106.wav:0",
     "s1idx": 2,
     "score": 2,
     "stim_cat": "C",
+    "stim_start": 59.899999999999935,
     "this_level": 50,
     "this_name": "04_AW_106.wav:0++C",
     "trial_idx": 23,
@@ -2775,16 +2957,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 62.89999999999993,
     "np_start": 62.59999999999993,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 62.949999999999925,
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 63.34999999999993,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 24,
@@ -2851,6 +3038,10 @@
      67.44999999999992
     ],
     [
+     "response_end",
+     67.44999999999992
+    ],
+    [
      "trial_end",
      67.44999999999992
     ],
@@ -2875,16 +3066,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 64.44999999999992,
     "np_start": 64.14999999999992,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 64.89999999999992,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 25,
@@ -2939,11 +3135,11 @@
      67.84999999999991
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      67.84999999999991
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      67.84999999999991
     ],
     [
@@ -2952,6 +3148,10 @@
     ],
     [
      "response_duration_elapsed",
+     70.8999999999999
+    ],
+    [
+     "response_end",
      70.8999999999999
     ],
     [
@@ -2991,16 +3191,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 67.8999999999999,
     "np_start": 67.59999999999991,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 68.34999999999991,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 26,
@@ -3055,11 +3260,11 @@
      72.2999999999999
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      72.2999999999999
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      72.2999999999999
     ],
     [
@@ -3103,16 +3308,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 72.3499999999999,
     "np_start": 72.0499999999999,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 72.39999999999989,
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 72.7999999999999,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 27,
@@ -3187,6 +3397,10 @@
      75.99999999999987
     ],
     [
+     "response_end",
+     75.99999999999987
+    ],
+    [
      "trial_end",
      75.99999999999987
     ],
@@ -3211,16 +3425,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 72.99999999999987,
     "np_start": 72.69999999999987,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 73.44999999999987,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 28,
@@ -3287,6 +3506,10 @@
      79.44999999999986
     ],
     [
+     "response_end",
+     79.44999999999986
+    ],
+    [
      "trial_end",
      79.44999999999986
     ],
@@ -3311,16 +3534,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 76.44999999999986,
     "np_start": 76.14999999999986,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 76.89999999999986,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 29,
@@ -3375,11 +3603,11 @@
      79.84999999999985
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      79.84999999999985
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      79.84999999999985
     ],
     [
@@ -3388,6 +3616,10 @@
     ],
     [
      "response_duration_elapsed",
+     82.89999999999985
+    ],
+    [
+     "response_end",
      82.89999999999985
     ],
     [
@@ -3427,16 +3659,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 79.89999999999985,
     "np_start": 79.59999999999985,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 80.34999999999985,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 30,
@@ -3511,6 +3748,10 @@
      87.44999999999983
     ],
     [
+     "response_end",
+     87.44999999999983
+    ],
+    [
      "trial_end",
      87.44999999999983
     ],
@@ -3535,16 +3776,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 84.44999999999983,
     "np_start": 84.14999999999984,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 84.89999999999984,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 31,
@@ -3655,16 +3901,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 87.89999999999982,
     "np_start": 87.59999999999982,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 87.94999999999982,
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 88.34999999999982,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 32,
@@ -3731,6 +3982,10 @@
      92.4499999999998
     ],
     [
+     "response_end",
+     92.4499999999998
+    ],
+    [
      "trial_end",
      92.4499999999998
     ],
@@ -3755,16 +4010,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 89.4499999999998,
     "np_start": 89.1499999999998,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 89.8999999999998,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 33,
@@ -3819,11 +4079,11 @@
      92.8499999999998
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      92.8499999999998
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      92.8499999999998
     ],
     [
@@ -3867,16 +4127,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 92.89999999999979,
     "np_start": 92.5999999999998,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 92.94999999999979,
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 93.3499999999998,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 34,
@@ -3931,11 +4196,11 @@
      93.39999999999978
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      93.39999999999978
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      93.39999999999978
     ],
     [
@@ -3944,6 +4209,10 @@
     ],
     [
      "response_duration_elapsed",
+     96.44999999999978
+    ],
+    [
+     "response_end",
      96.44999999999978
     ],
     [
@@ -3983,16 +4252,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 93.44999999999978,
     "np_start": 93.14999999999978,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 93.89999999999978,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 35,
@@ -4047,11 +4321,11 @@
      97.84999999999977
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      97.84999999999977
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      97.84999999999977
     ],
     [
@@ -4095,16 +4369,21 @@
     "correct": true,
     "current_full_rep": 2,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 97.89999999999976,
     "np_start": 97.59999999999977,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 97.94999999999976,
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 98.34999999999977,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 36,
@@ -4159,11 +4438,11 @@
      98.39999999999975
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      98.39999999999975
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      98.39999999999975
     ],
     [
@@ -4172,6 +4451,10 @@
     ],
     [
      "np_start",
+     98.49999999999974
+    ],
+    [
+     "response_end",
      98.49999999999974
     ],
     [
@@ -4215,16 +4498,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 98.44999999999975,
     "np_start": 98.14999999999975,
+    "reaction_time": 0.04999999999999716,
     "response": "np",
     "response_condition": 1,
     "response_side": 0,
     "response_time": 0.09999999999999432,
     "response_ts": 98.49999999999974,
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 98.89999999999975,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 37,
@@ -4287,11 +4575,11 @@
      100.04999999999973
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      100.04999999999973
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      100.04999999999973
     ],
     [
@@ -4300,6 +4588,10 @@
     ],
     [
      "response_duration_elapsed",
+     103.09999999999972
+    ],
+    [
+     "response_end",
      103.09999999999972
     ],
     [
@@ -4339,16 +4631,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 100.09999999999972,
     "np_start": 99.79999999999973,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 100.54999999999973,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 38,
@@ -4459,16 +4756,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 104.54999999999971,
     "np_start": 104.24999999999972,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 104.59999999999971,
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 104.99999999999972,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 39,
@@ -4523,11 +4825,11 @@
      106.0499999999997
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      106.0499999999997
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      106.0499999999997
     ],
     [
@@ -4536,6 +4838,10 @@
     ],
     [
      "response_duration_elapsed",
+     109.0999999999997
+    ],
+    [
+     "response_end",
      109.0999999999997
     ],
     [
@@ -4575,16 +4881,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 106.0999999999997,
     "np_start": 105.7999999999997,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 106.5499999999997,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 40,
@@ -4695,16 +5006,21 @@
     "correct": false,
     "current_full_rep": 2,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 110.54999999999968,
     "np_start": 110.24999999999969,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 110.59999999999968,
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 110.99999999999969,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 41,
@@ -4815,16 +5131,21 @@
     "correct": false,
     "current_full_rep": 3,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 112.09999999999967,
     "np_start": 111.79999999999967,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 112.14999999999966,
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 112.54999999999967,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 42,
@@ -4899,6 +5220,10 @@
      116.74999999999964
     ],
     [
+     "response_end",
+     116.74999999999964
+    ],
+    [
      "trial_end",
      116.74999999999964
     ],
@@ -4923,16 +5248,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 113.74999999999964,
     "np_start": 113.44999999999965,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 114.19999999999965,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 43,
@@ -4999,6 +5329,10 @@
      120.19999999999963
     ],
     [
+     "response_end",
+     120.19999999999963
+    ],
+    [
      "trial_end",
      120.19999999999963
     ],
@@ -5023,16 +5357,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 117.19999999999963,
     "np_start": 116.89999999999964,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 117.64999999999964,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 44,
@@ -5099,6 +5438,10 @@
      123.64999999999962
     ],
     [
+     "response_end",
+     123.64999999999962
+    ],
+    [
      "trial_end",
      123.64999999999962
     ],
@@ -5123,16 +5466,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 120.64999999999962,
     "np_start": 120.34999999999962,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 121.09999999999962,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 45,
@@ -5187,11 +5535,11 @@
      124.04999999999961
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      124.04999999999961
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      124.04999999999961
     ],
     [
@@ -5200,6 +5548,10 @@
     ],
     [
      "response_duration_elapsed",
+     127.09999999999961
+    ],
+    [
+     "response_end",
      127.09999999999961
     ],
     [
@@ -5239,16 +5591,21 @@
     "correct": false,
     "current_full_rep": 3,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 124.09999999999961,
     "np_start": 123.79999999999961,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 124.54999999999961,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 46,
@@ -5323,6 +5680,10 @@
      131.64999999999966
     ],
     [
+     "response_end",
+     131.64999999999966
+    ],
+    [
      "trial_end",
      131.64999999999966
     ],
@@ -5347,16 +5708,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 128.64999999999966,
     "np_start": 128.34999999999965,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 129.09999999999965,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 47,
@@ -5411,11 +5777,11 @@
      132.04999999999967
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      132.04999999999967
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      132.04999999999967
     ],
     [
@@ -5459,16 +5825,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 132.09999999999968,
     "np_start": 131.79999999999967,
+    "reaction_time": 0.05000000000001137,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000002274,
     "response_ts": 132.1499999999997,
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 132.54999999999967,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 48,
@@ -5535,6 +5906,10 @@
      135.64999999999972
     ],
     [
+     "response_end",
+     135.64999999999972
+    ],
+    [
      "trial_end",
      135.64999999999972
     ],
@@ -5559,16 +5934,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 132.64999999999972,
     "np_start": 132.3499999999997,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 133.0999999999997,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 49,
@@ -5623,11 +6003,11 @@
      136.04999999999973
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      136.04999999999973
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      136.04999999999973
     ],
     [
@@ -5671,16 +6051,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 136.09999999999974,
     "np_start": 135.79999999999973,
+    "reaction_time": 0.05000000000001137,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000002274,
     "response_ts": 136.14999999999975,
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 136.54999999999973,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 50,
@@ -5791,16 +6176,21 @@
     "correct": false,
     "current_full_rep": 3,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 136.64999999999978,
     "np_start": 136.34999999999977,
+    "reaction_time": 0.05000000000001137,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.10000000000002274,
     "response_ts": 136.6999999999998,
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 1,
     "stim_cat": "N",
+    "stim_start": 137.09999999999977,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 51,
@@ -5867,6 +6257,10 @@
      141.19999999999982
     ],
     [
+     "response_end",
+     141.19999999999982
+    ],
+    [
      "trial_end",
      141.19999999999982
     ],
@@ -5891,16 +6285,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 138.19999999999982,
     "np_start": 137.8999999999998,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 138.6499999999998,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 52,
@@ -5967,6 +6366,10 @@
      144.64999999999984
     ],
     [
+     "response_end",
+     144.64999999999984
+    ],
+    [
      "trial_end",
      144.64999999999984
     ],
@@ -5991,16 +6394,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 141.64999999999984,
     "np_start": 141.34999999999982,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 142.09999999999982,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 53,
@@ -6055,11 +6463,11 @@
      145.04999999999984
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      145.04999999999984
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      145.04999999999984
     ],
     [
@@ -6068,6 +6476,10 @@
     ],
     [
      "response_duration_elapsed",
+     148.09999999999985
+    ],
+    [
+     "response_end",
      148.09999999999985
     ],
     [
@@ -6107,16 +6519,21 @@
     "correct": false,
     "current_full_rep": 3,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 145.09999999999985,
     "np_start": 144.79999999999984,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 145.54999999999984,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 54,
@@ -6183,6 +6600,10 @@
      149.59999999999988
     ],
     [
+     "response_end",
+     149.59999999999988
+    ],
+    [
      "trial_end",
      149.59999999999988
     ],
@@ -6211,16 +6632,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "07_EE_106.wav:0++N",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 149.54999999999987,
     "np_start": 149.24999999999986,
+    "reaction_time": 0.05000000000001137,
     "response": "np",
     "response_condition": 0,
     "response_side": 0,
     "response_time": 0.10000000000002274,
     "response_ts": 149.59999999999988,
+    "reward_delivered": false,
     "s1_name": "07_EE_106.wav:0",
     "s1idx": 4,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 149.99999999999986,
     "this_level": 50,
     "this_name": "07_EE_106.wav:0++N",
     "trial_idx": 55,
@@ -6283,11 +6709,11 @@
      150.14999999999992
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      150.14999999999992
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      150.14999999999992
     ],
     [
@@ -6331,16 +6757,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 150.19999999999993,
     "np_start": 149.89999999999992,
+    "reaction_time": 0.05000000000001137,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000002274,
     "response_ts": 150.24999999999994,
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 150.64999999999992,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 56,
@@ -6395,11 +6826,11 @@
      150.69999999999996
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      150.69999999999996
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      150.69999999999996
     ],
     [
@@ -6443,16 +6874,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "13_EH_106.wav:0++T",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 150.74999999999997,
     "np_start": 150.44999999999996,
+    "reaction_time": 0.05000000000001137,
     "response": "spout_1",
     "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000002274,
     "response_ts": 150.79999999999998,
+    "reward_delivered": true,
     "s1_name": "13_EH_106.wav:0",
     "s1idx": 8,
     "score": 2,
     "stim_cat": "T",
+    "stim_start": 151.19999999999996,
     "this_level": 60,
     "this_name": "13_EH_106.wav:0++T",
     "trial_idx": 57,
@@ -6507,11 +6943,11 @@
      151.25
     ],
     [
-     "deliver_reward_1",
+     "response_start",
      151.25
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      151.25
     ],
     [
@@ -6520,6 +6956,10 @@
     ],
     [
      "response_duration_elapsed",
+     154.3
+    ],
+    [
+     "response_end",
      154.3
     ],
     [
@@ -6559,16 +6999,21 @@
     "correct": false,
     "current_full_rep": 3,
     "event_name": "01_AE_106.wav:0++T",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 151.3,
     "np_start": 151.0,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
     "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "s1_name": "01_AE_106.wav:0",
     "s1idx": 0,
     "score": 1,
     "stim_cat": "T",
+    "stim_start": 151.75,
     "this_level": 60,
     "this_name": "01_AE_106.wav:0++T",
     "trial_idx": 58,
@@ -6635,6 +7080,10 @@
      158.75000000000003
     ],
     [
+     "response_end",
+     158.75000000000003
+    ],
+    [
      "trial_end",
      158.75000000000003
     ],
@@ -6659,16 +7108,21 @@
     "correct": true,
     "current_full_rep": 3,
     "event_name": "10_OO_106.wav:0++N",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 155.75000000000003,
     "np_start": 155.45000000000002,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
     "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "s1_name": "10_OO_106.wav:0",
     "s1idx": 6,
     "score": 2,
     "stim_cat": "N",
+    "stim_start": 156.20000000000002,
     "this_level": 50,
     "this_name": "10_OO_106.wav:0++N",
     "trial_idx": 59,
@@ -6779,16 +7233,21 @@
     "correct": false,
     "current_full_rep": 3,
     "event_name": "04_AW_106.wav:0++C",
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 159.20000000000005,
     "np_start": 158.90000000000003,
+    "reaction_time": 0.05000000000001137,
     "response": "spout_1",
     "response_condition": 0,
     "response_side": 1,
     "response_time": 0.10000000000002274,
     "response_ts": 159.25000000000006,
+    "reward_delivered": false,
     "s1_name": "04_AW_106.wav:0",
     "s1idx": 2,
     "score": 1,
     "stim_cat": "C",
+    "stim_start": 159.65000000000003,
     "this_level": 50,
     "this_name": "04_AW_106.wav:0++C",
     "trial_idx": 60,

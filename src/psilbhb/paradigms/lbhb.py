@@ -120,8 +120,9 @@ COMMON_PLUGINS = [
 ParadigmDescription(
     'NTD-gonogo-np', '(NTD) Go-nogo tone detection in natural background (initiated)',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_mixins.BaseGoNogoMixin'},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_1',
                    'event_name': 'deliver_reward'}},
         {'manifest': PATH + 'behavior_gonogo.InitiatedBehaviorManifest'},
@@ -132,8 +133,9 @@ ParadigmDescription(
 ParadigmDescription(
     'NTD-passive', '(NTD) Tone in natural background (passive)',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_mixins.BaseGoNogoMixin'},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_1',
                    'event_name': 'deliver_reward'}},
         {'manifest': PATH + 'behavior_gonogo.AutoBehaviorManifest'},
@@ -144,15 +146,16 @@ ParadigmDescription(
 ParadigmDescription(
     'NFB', '(NFB) Two AFC foreground detection in natural background',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_nafc.BehaviorManifest',
          'attrs': {'N_response': 2}},
         {'manifest': PATH + 'wav_set_manifest.WavSetManifest', 'required': True,
          'attrs': {'stim_class_name': 'FgBgSet'}
          },
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_1',
                    'event_name': 'deliver_reward_1'}},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_2',
                    'event_name': 'deliver_reward_2'}},
     ],
@@ -170,6 +173,7 @@ ParadigmDescription(
 ParadigmDescription(
     'NFC', '(NFC) Two AFC foreground detection in continuous natural background',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_nafc.BehaviorManifest',
          'attrs': {'N_response': 2, 'N_output': 2} },
         {'manifest': PATH + 'wav_set_manifest.WavSetManifest', 'required': True,
@@ -181,10 +185,10 @@ ParadigmDescription(
         #{'manifest': PATH + 'wav_set_manifest.WavSetManifest', 'required': True,
         # 'attrs': {'stim_class_name': 'Silence', 'output_type': 'continuous', 'prefix': 'background_'}
         # },
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_1',
                    'event_name': 'deliver_reward_1'}},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_2',
                    'event_name': 'deliver_reward_2'}},
     ],
@@ -207,14 +211,15 @@ ParadigmDescription(
 ParadigmDescription(
     'VOW', '(VOW) Vowel discrimination',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_nafc.BehaviorManifest',
          'attrs': {'N_response': 2}},
         {'manifest': PATH + 'wav_set_manifest.WavSetManifest', 'required': True,
          'attrs': {'stim_class_name': 'VowelSet'}},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_1',
                    'event_name': 'deliver_reward_1'}},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_2',
                    'event_name': 'deliver_reward_2'}},
     ],
@@ -224,11 +229,12 @@ ParadigmDescription(
 ParadigmDescription(
     'VGN', '(VGN) Go/nogo Vowel discrimination',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_nafc.BehaviorManifest',
          'attrs': {'N_response': 1}},
         {'manifest': PATH + 'wav_set_manifest.WavSetManifest', 'required': True,
          'attrs': {'stim_class_name': 'VowelSet'}},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_1',
                    'event_name': 'deliver_reward_1'}},
     ],
@@ -238,9 +244,12 @@ ParadigmDescription(
 ParadigmDescription(
     'STD', '(STD) Go-nogo tone detection in silence',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_gonogo.BehaviorManifest'},
         {'manifest': PATH + 'stimuli.ToneInSilenceGoNogo'},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser'},
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
+         'attrs': {'output_name': 'water_dispense',
+                   'channel_name': 'water_dispense_1'}},
     ],
 )
 
@@ -248,15 +257,16 @@ ParadigmDescription(
 ParadigmDescription(
     'AMF', '(AMF) Amplitude modulation/fusion 2AFC',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_nafc.BehaviorManifest',
          'attrs': {'N_response': 2}},
         {'manifest': PATH + 'wav_set_manifest.WavSetManifest', 'required': True,
          'attrs': {'stim_class_name': 'AMFusion'}
          },
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_1',
                    'event_name': 'deliver_reward_1'}},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_2',
                    'event_name': 'deliver_reward_2'}},
     ],
@@ -265,11 +275,12 @@ ParadigmDescription(
 ParadigmDescription(
     'AMD', '(AMD) Go/nogo AM detect',
     'animal', COMMON_PLUGINS + [
+        {'manifest': PSIBEHAVIOR_PATH + 'timeout.Light'},
         {'manifest': PATH + 'behavior_nafc.BehaviorManifest',
          'attrs': {'N_response': 1}},
         {'manifest': PATH + 'wav_set_manifest.WavSetManifest', 'required': True,
          'attrs': {'stim_class_name': 'AMDetect'}},
-        {'manifest': PATH + 'behavior_mixins.WaterBolusDispenser',
+        {'manifest': PSIBEHAVIOR_PATH + 'reward.WaterBolusDispenser',
          'attrs': {'output_name': 'water_dispense_1',
                    'event_name': 'deliver_reward_1'}},
     ],

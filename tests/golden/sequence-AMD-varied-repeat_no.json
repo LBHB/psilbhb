@@ -1,5 +1,6 @@
 {
  "columns": [
+  "continuous_np",
   "correct",
   "current_full_rep",
   "distractor_am_rate",
@@ -22,17 +23,21 @@
   "nogo_atten",
   "nogo_depth",
   "nogo_frequency",
+  "np_actual_duration",
   "np_duration",
+  "np_end",
   "np_start",
   "post_silence",
   "pre_silence",
   "primary_channel",
   "ramp",
   "random_seed",
+  "reaction_time",
   "repeat_incorrect",
   "replace_background",
   "response",
   "response_condition",
+  "response_delay",
   "response_duration",
   "response_end",
   "response_side",
@@ -41,8 +46,11 @@
   "response_ts",
   "response_window",
   "reward_ambiguous_frac",
+  "reward_delivered",
   "score",
   "snr",
+  "stim_complete",
+  "stim_start",
   "swap_carriers",
   "switch_channels",
   "target_am_rate",
@@ -75,6 +83,7 @@
   "wav_set_idx"
  ],
  "constant": {
+  "continuous_np": true,
   "distractor_am_rate": [
    0
   ],
@@ -120,6 +129,7 @@
   "random_seed": 0,
   "repeat_incorrect": 0,
   "replace_background": false,
+  "response_delay": 0,
   "response_duration": 3.0,
   "response_end": 2,
   "response_start": 0,
@@ -129,6 +139,7 @@
   ],
   "reward_ambiguous_frac": 1.0,
   "snr": 10,
+  "stim_complete": false,
   "swap_carriers": false,
   "switch_channels": true,
   "target_am_rate": [
@@ -230,13 +241,18 @@
     "current_full_rep": 1,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 0.55,
     "np_start": 0.05,
+    "reaction_time": 0.25000000000000006,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.3000000000000001,
     "response_ts": 0.6000000000000001,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 0.8,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -298,11 +314,11 @@
      2.2500000000000004
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      2.2500000000000004
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      2.2500000000000004
     ],
     [
@@ -347,13 +363,18 @@
     "current_full_rep": 1,
     "distractor_name": "1000.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 2.3000000000000003,
     "np_start": 1.8000000000000003,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.2999999999999998,
     "response_ts": 2.35,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 2.5500000000000003,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -415,11 +436,11 @@
      3.0
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      3.0
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      3.0
     ],
     [
@@ -464,13 +485,18 @@
     "current_full_rep": 1,
     "distractor_name": "2000.0:0:0:0",
     "event_name": "2000.0:60:20:100:1+2000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 3.05,
     "np_start": 2.55,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.2999999999999998,
     "response_ts": 3.0999999999999996,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 3.3,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -544,6 +570,10 @@
      3.849999999999999
     ],
     [
+     "response_end",
+     3.849999999999999
+    ],
+    [
      "trial_end",
      3.849999999999999
     ],
@@ -573,13 +603,18 @@
     "current_full_rep": 1,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:0+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 3.7999999999999994,
     "np_start": 3.2999999999999994,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 0,
     "response_time": 0.2999999999999998,
     "response_ts": 3.849999999999999,
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 4.049999999999999,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -649,11 +684,11 @@
      4.599999999999999
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      4.599999999999999
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      4.599999999999999
     ],
     [
@@ -662,6 +697,10 @@
     ],
     [
      "response_duration_elapsed",
+     7.649999999999999
+    ],
+    [
+     "response_end",
      7.649999999999999
     ],
     [
@@ -702,13 +741,18 @@
     "current_full_rep": 1,
     "distractor_name": "2071.0:55:0:0",
     "event_name": "2000.0:60:20:100:1+2071.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 4.649999999999999,
     "np_start": 4.149999999999999,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 4.899999999999999,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2071.0,
@@ -782,6 +826,10 @@
      12.299999999999999
     ],
     [
+     "response_end",
+     12.299999999999999
+    ],
+    [
      "trial_end",
      12.299999999999999
     ],
@@ -807,13 +855,18 @@
     "current_full_rep": 1,
     "distractor_name": "1000.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 9.299999999999999,
     "np_start": 8.799999999999999,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 9.549999999999999,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -875,11 +928,11 @@
      12.899999999999999
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      12.899999999999999
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      12.899999999999999
     ],
     [
@@ -924,13 +977,18 @@
     "current_full_rep": 1,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:0+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 12.95,
     "np_start": 12.45,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.3000000000000007,
     "response_ts": 13.0,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 13.2,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -992,11 +1050,11 @@
      13.65
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      13.65
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      13.65
     ],
     [
@@ -1041,13 +1099,18 @@
     "current_full_rep": 1,
     "distractor_name": "1000.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 13.700000000000001,
     "np_start": 13.200000000000001,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.3000000000000007,
     "response_ts": 13.750000000000002,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 13.950000000000001,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1000.0,
@@ -1109,11 +1172,11 @@
      14.400000000000002
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      14.400000000000002
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      14.400000000000002
     ],
     [
@@ -1158,13 +1221,18 @@
     "current_full_rep": 1,
     "distractor_name": "2000.0:55:0:1",
     "event_name": "2000.0:60:20:100:0+2000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 14.450000000000003,
     "np_start": 13.950000000000003,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.3000000000000007,
     "response_ts": 14.500000000000004,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 14.700000000000003,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 2000.0,
@@ -1226,11 +1294,11 @@
      15.150000000000004
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      15.150000000000004
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      15.150000000000004
     ],
     [
@@ -1275,13 +1343,18 @@
     "current_full_rep": 1,
     "distractor_name": "2000.0:55:0:0",
     "event_name": "2000.0:60:20:100:1+2000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 15.200000000000005,
     "np_start": 14.700000000000005,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.3000000000000007,
     "response_ts": 15.250000000000005,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 15.450000000000005,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -1343,11 +1416,11 @@
      15.900000000000006
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      15.900000000000006
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      15.900000000000006
     ],
     [
@@ -1356,6 +1429,10 @@
     ],
     [
      "response_duration_elapsed",
+     18.950000000000006
+    ],
+    [
+     "response_end",
      18.950000000000006
     ],
     [
@@ -1396,13 +1473,18 @@
     "current_full_rep": 1,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 15.950000000000006,
     "np_start": 15.450000000000006,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 16.200000000000006,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -1521,13 +1603,18 @@
     "current_full_rep": 1,
     "distractor_name": "1000.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 20.60000000000001,
     "np_start": 20.10000000000001,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.3000000000000007,
     "response_ts": 20.65000000000001,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 20.85000000000001,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1000.0,
@@ -1630,13 +1717,18 @@
     "current_full_rep": 1,
     "distractor_name": "1035.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1035.0:55:0:0",
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 22.150000000000013,
     "np_start": 21.850000000000012,
+    "reaction_time": 0.05000000000000071,
     "response": "early_np",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": 0.05000000000000071,
     "response_ts": 22.150000000000013,
+    "reward_delivered": false,
     "score": 0,
+    "stim_start": 22.600000000000012,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1035.0,
@@ -1755,13 +1847,18 @@
     "current_full_rep": 1,
     "distractor_name": "1035.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1035.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 23.800000000000015,
     "np_start": 23.300000000000015,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.3000000000000007,
     "response_ts": 23.850000000000016,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 24.050000000000015,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1035.0,
@@ -1823,11 +1920,11 @@
      25.500000000000018
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      25.500000000000018
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      25.500000000000018
     ],
     [
@@ -1872,13 +1969,18 @@
     "current_full_rep": 1,
     "distractor_name": "1035.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1035.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 25.55000000000002,
     "np_start": 25.05000000000002,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.3000000000000007,
     "response_ts": 25.60000000000002,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 25.80000000000002,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1035.0,
@@ -1940,11 +2042,11 @@
      26.25000000000002
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      26.25000000000002
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      26.25000000000002
     ],
     [
@@ -1953,6 +2055,10 @@
     ],
     [
      "response_duration_elapsed",
+     29.300000000000022
+    ],
+    [
+     "response_end",
      29.300000000000022
     ],
     [
@@ -1993,13 +2099,18 @@
     "current_full_rep": 1,
     "distractor_name": "2071.0:55:0:1",
     "event_name": "2000.0:60:20:100:0+2071.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 26.300000000000022,
     "np_start": 25.800000000000022,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 26.550000000000022,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 2071.0,
@@ -2061,11 +2172,11 @@
      30.900000000000023
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      30.900000000000023
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      30.900000000000023
     ],
     [
@@ -2074,6 +2185,10 @@
     ],
     [
      "response_duration_elapsed",
+     33.950000000000024
+    ],
+    [
+     "response_end",
      33.950000000000024
     ],
     [
@@ -2114,13 +2229,18 @@
     "current_full_rep": 1,
     "distractor_name": "1035.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1035.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 30.950000000000024,
     "np_start": 30.450000000000024,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 31.200000000000024,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1035.0,
@@ -2182,11 +2302,11 @@
      35.550000000000026
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      35.550000000000026
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      35.550000000000026
     ],
     [
@@ -2195,6 +2315,10 @@
     ],
     [
      "response_duration_elapsed",
+     38.60000000000002
+    ],
+    [
+     "response_end",
      38.60000000000002
     ],
     [
@@ -2235,13 +2359,18 @@
     "current_full_rep": 2,
     "distractor_name": "2000.0:0:0:0",
     "event_name": "2000.0:60:20:100:0+2000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 35.60000000000002,
     "np_start": 35.10000000000002,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 35.85000000000002,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -2303,11 +2432,11 @@
      40.200000000000024
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      40.200000000000024
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      40.200000000000024
     ],
     [
@@ -2352,13 +2481,18 @@
     "current_full_rep": 2,
     "distractor_name": "2000.0:0:0:0",
     "event_name": "2000.0:60:20:100:1+2000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 40.25000000000002,
     "np_start": 39.75000000000002,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 40.30000000000002,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 40.50000000000002,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -2428,11 +2562,11 @@
      41.05000000000001
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      41.05000000000001
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      41.05000000000001
     ],
     [
@@ -2441,6 +2575,10 @@
     ],
     [
      "response_duration_elapsed",
+     44.10000000000001
+    ],
+    [
+     "response_end",
      44.10000000000001
     ],
     [
@@ -2481,13 +2619,18 @@
     "current_full_rep": 2,
     "distractor_name": "1000.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 41.10000000000001,
     "np_start": 40.60000000000001,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 41.35000000000001,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1000.0,
@@ -2549,11 +2692,11 @@
      45.70000000000001
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      45.70000000000001
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      45.70000000000001
     ],
     [
@@ -2562,6 +2705,10 @@
     ],
     [
      "response_duration_elapsed",
+     48.75000000000001
+    ],
+    [
+     "response_end",
      48.75000000000001
     ],
     [
@@ -2602,13 +2749,18 @@
     "current_full_rep": 2,
     "distractor_name": "2071.0:55:0:1",
     "event_name": "2000.0:60:20:100:0+2071.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 45.75000000000001,
     "np_start": 45.25000000000001,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 46.00000000000001,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 2071.0,
@@ -2727,13 +2879,18 @@
     "current_full_rep": 2,
     "distractor_name": "1000.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 50.400000000000006,
     "np_start": 49.900000000000006,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 50.45,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 50.650000000000006,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1000.0,
@@ -2795,11 +2952,11 @@
      52.1
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      52.1
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      52.1
     ],
     [
@@ -2808,6 +2965,10 @@
     ],
     [
      "np_start",
+     52.199999999999996
+    ],
+    [
+     "response_end",
      52.199999999999996
     ],
     [
@@ -2852,13 +3013,18 @@
     "current_full_rep": 2,
     "distractor_name": "2000.0:55:0:1",
     "event_name": "2000.0:60:20:100:0+2000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 52.15,
     "np_start": 51.65,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 52.199999999999996,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 52.4,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 2000.0,
@@ -2977,13 +3143,18 @@
     "current_full_rep": 2,
     "distractor_name": "1035.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1035.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 53.89999999999999,
     "np_start": 53.39999999999999,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 53.94999999999999,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 54.14999999999999,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1035.0,
@@ -3057,6 +3228,10 @@
      58.649999999999984
     ],
     [
+     "response_end",
+     58.649999999999984
+    ],
+    [
      "trial_end",
      58.649999999999984
     ],
@@ -3082,13 +3257,18 @@
     "current_full_rep": 2,
     "distractor_name": "1035.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1035.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 55.649999999999984,
     "np_start": 55.149999999999984,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 55.899999999999984,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1035.0,
@@ -3150,11 +3330,11 @@
      59.249999999999986
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      59.249999999999986
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      59.249999999999986
     ],
     [
@@ -3163,6 +3343,10 @@
     ],
     [
      "response_duration_elapsed",
+     62.29999999999998
+    ],
+    [
+     "response_end",
      62.29999999999998
     ],
     [
@@ -3203,13 +3387,18 @@
     "current_full_rep": 2,
     "distractor_name": "1035.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1035.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 59.29999999999998,
     "np_start": 58.79999999999998,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 59.54999999999998,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1035.0,
@@ -3271,11 +3460,11 @@
      63.899999999999984
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      63.899999999999984
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      63.899999999999984
     ],
     [
@@ -3320,13 +3509,18 @@
     "current_full_rep": 2,
     "distractor_name": "2000.0:55:0:0",
     "event_name": "2000.0:60:20:100:1+2000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 63.94999999999998,
     "np_start": 63.44999999999998,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 63.99999999999998,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 64.19999999999999,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -3396,11 +3590,11 @@
      64.74999999999997
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      64.74999999999997
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      64.74999999999997
     ],
     [
@@ -3445,13 +3639,18 @@
     "current_full_rep": 2,
     "distractor_name": "1000.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 64.79999999999997,
     "np_start": 64.29999999999997,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 64.84999999999997,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 65.04999999999997,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -3513,11 +3712,11 @@
      65.49999999999996
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      65.49999999999996
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      65.49999999999996
     ],
     [
@@ -3526,6 +3725,10 @@
     ],
     [
      "np_start",
+     65.59999999999995
+    ],
+    [
+     "response_end",
      65.59999999999995
     ],
     [
@@ -3570,13 +3773,18 @@
     "current_full_rep": 2,
     "distractor_name": "2000.0:0:0:0",
     "event_name": "2000.0:60:20:100:0+2000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 65.54999999999995,
     "np_start": 65.04999999999995,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 65.59999999999995,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 65.79999999999995,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -3638,11 +3846,11 @@
      67.24999999999994
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      67.24999999999994
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      67.24999999999994
     ],
     [
@@ -3651,6 +3859,10 @@
     ],
     [
      "np_start",
+     67.34999999999994
+    ],
+    [
+     "response_end",
      67.34999999999994
     ],
     [
@@ -3695,13 +3907,18 @@
     "current_full_rep": 2,
     "distractor_name": "1035.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1035.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 67.29999999999994,
     "np_start": 66.79999999999994,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 67.34999999999994,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 67.54999999999994,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1035.0,
@@ -3783,6 +4000,10 @@
      72.14999999999992
     ],
     [
+     "response_end",
+     72.14999999999992
+    ],
+    [
      "trial_end",
      72.14999999999992
     ],
@@ -3808,13 +4029,18 @@
     "current_full_rep": 2,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 69.14999999999992,
     "np_start": 68.64999999999992,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 69.39999999999992,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -3876,11 +4102,11 @@
      72.74999999999991
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      72.74999999999991
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      72.74999999999991
     ],
     [
@@ -3889,6 +4115,10 @@
     ],
     [
      "response_duration_elapsed",
+     75.79999999999991
+    ],
+    [
+     "response_end",
      75.79999999999991
     ],
     [
@@ -3929,13 +4159,18 @@
     "current_full_rep": 2,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:0+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 72.79999999999991,
     "np_start": 72.29999999999991,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 73.04999999999991,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -4009,6 +4244,10 @@
      77.4999999999999
     ],
     [
+     "response_end",
+     77.4999999999999
+    ],
+    [
      "trial_end",
      77.4999999999999
     ],
@@ -4038,13 +4277,18 @@
     "current_full_rep": 2,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:0+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 77.4499999999999,
     "np_start": 76.9499999999999,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 77.4999999999999,
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 77.6999999999999,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -4106,11 +4350,11 @@
      78.14999999999989
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      78.14999999999989
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      78.14999999999989
     ],
     [
@@ -4155,13 +4399,18 @@
     "current_full_rep": 2,
     "distractor_name": "2071.0:55:0:0",
     "event_name": "2000.0:60:20:100:1+2071.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 78.19999999999989,
     "np_start": 77.69999999999989,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 78.24999999999989,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 78.44999999999989,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2071.0,
@@ -4223,11 +4472,11 @@
      78.89999999999988
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      78.89999999999988
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      78.89999999999988
     ],
     [
@@ -4236,6 +4485,10 @@
     ],
     [
      "np_start",
+     78.99999999999987
+    ],
+    [
+     "response_end",
      78.99999999999987
     ],
     [
@@ -4280,13 +4533,18 @@
     "current_full_rep": 2,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 78.94999999999987,
     "np_start": 78.44999999999987,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 78.99999999999987,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 79.19999999999987,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -4360,6 +4618,10 @@
      83.69999999999986
     ],
     [
+     "response_end",
+     83.69999999999986
+    ],
+    [
      "trial_end",
      83.69999999999986
     ],
@@ -4385,13 +4647,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 80.69999999999986,
     "np_start": 80.19999999999986,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 80.94999999999986,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -4453,11 +4720,11 @@
      84.29999999999986
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      84.29999999999986
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      84.29999999999986
     ],
     [
@@ -4466,6 +4733,10 @@
     ],
     [
      "np_start",
+     84.39999999999985
+    ],
+    [
+     "response_end",
      84.39999999999985
     ],
     [
@@ -4510,13 +4781,18 @@
     "current_full_rep": 3,
     "distractor_name": "2000.0:0:0:0",
     "event_name": "2000.0:60:20:100:1+2000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 84.34999999999985,
     "np_start": 83.84999999999985,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 84.39999999999985,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 84.59999999999985,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -4643,13 +4919,18 @@
     "current_full_rep": 3,
     "distractor_name": "1035.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1035.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 86.19999999999983,
     "np_start": 85.69999999999983,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 86.24999999999983,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 86.44999999999983,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1035.0,
@@ -4711,11 +4992,11 @@
      87.89999999999982
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      87.89999999999982
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      87.89999999999982
     ],
     [
@@ -4724,6 +5005,10 @@
     ],
     [
      "response_duration_elapsed",
+     90.94999999999982
+    ],
+    [
+     "response_end",
      90.94999999999982
     ],
     [
@@ -4764,13 +5049,18 @@
     "current_full_rep": 3,
     "distractor_name": "1035.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1035.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 87.94999999999982,
     "np_start": 87.44999999999982,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 88.19999999999982,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1035.0,
@@ -4832,11 +5122,11 @@
      92.54999999999981
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      92.54999999999981
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      92.54999999999981
     ],
     [
@@ -4845,6 +5135,10 @@
     ],
     [
      "np_start",
+     92.6499999999998
+    ],
+    [
+     "response_end",
      92.6499999999998
     ],
     [
@@ -4889,13 +5183,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:0+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 92.59999999999981,
     "np_start": 92.09999999999981,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 92.6499999999998,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 92.84999999999981,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -5014,13 +5313,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:0+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 94.3499999999998,
     "np_start": 93.8499999999998,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 94.39999999999979,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 94.5999999999998,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -5082,11 +5386,11 @@
      96.04999999999978
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      96.04999999999978
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      96.04999999999978
     ],
     [
@@ -5095,6 +5399,10 @@
     ],
     [
      "response_duration_elapsed",
+     99.09999999999978
+    ],
+    [
+     "response_end",
      99.09999999999978
     ],
     [
@@ -5135,13 +5443,18 @@
     "current_full_rep": 3,
     "distractor_name": "2071.0:55:0:1",
     "event_name": "2000.0:60:20:100:0+2071.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 96.09999999999978,
     "np_start": 95.59999999999978,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 96.34999999999978,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 2071.0,
@@ -5211,11 +5524,11 @@
      100.79999999999977
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      100.79999999999977
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      100.79999999999977
     ],
     [
@@ -5224,6 +5537,10 @@
     ],
     [
      "np_start",
+     100.89999999999976
+    ],
+    [
+     "response_end",
      100.89999999999976
     ],
     [
@@ -5268,13 +5585,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 100.84999999999977,
     "np_start": 100.34999999999977,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 100.89999999999976,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 101.09999999999977,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -5336,11 +5658,11 @@
      102.54999999999976
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      102.54999999999976
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      102.54999999999976
     ],
     [
@@ -5349,6 +5671,10 @@
     ],
     [
      "np_start",
+     102.64999999999975
+    ],
+    [
+     "response_end",
      102.64999999999975
     ],
     [
@@ -5393,13 +5719,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 102.59999999999975,
     "np_start": 102.09999999999975,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 102.64999999999975,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 102.84999999999975,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1000.0,
@@ -5461,11 +5792,11 @@
      104.29999999999974
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      104.29999999999974
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      104.29999999999974
     ],
     [
@@ -5510,13 +5841,18 @@
     "current_full_rep": 3,
     "distractor_name": "2000.0:0:0:0",
     "event_name": "2000.0:60:20:100:0+2000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 104.34999999999974,
     "np_start": 103.84999999999974,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 104.39999999999974,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 104.59999999999974,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -5635,13 +5971,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 105.09999999999972,
     "np_start": 104.59999999999972,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 105.14999999999972,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 105.34999999999972,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -5723,6 +6064,10 @@
      109.9499999999997
     ],
     [
+     "response_end",
+     109.9499999999997
+    ],
+    [
      "trial_end",
      109.9499999999997
     ],
@@ -5748,13 +6093,18 @@
     "current_full_rep": 3,
     "distractor_name": "1035.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1035.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 106.9499999999997,
     "np_start": 106.4499999999997,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 107.1999999999997,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1035.0,
@@ -5816,11 +6166,11 @@
      110.5499999999997
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      110.5499999999997
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      110.5499999999997
     ],
     [
@@ -5865,13 +6215,18 @@
     "current_full_rep": 3,
     "distractor_name": "2000.0:55:0:1",
     "event_name": "2000.0:60:20:100:0+2000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 110.5999999999997,
     "np_start": 110.0999999999997,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 110.6499999999997,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 110.8499999999997,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 2000.0,
@@ -5933,11 +6288,11 @@
      111.29999999999968
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      111.29999999999968
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      111.29999999999968
     ],
     [
@@ -5982,13 +6337,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 111.34999999999968,
     "np_start": 110.84999999999968,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 111.39999999999968,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 111.59999999999968,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -6050,11 +6410,11 @@
      112.04999999999967
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      112.04999999999967
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      112.04999999999967
     ],
     [
@@ -6099,13 +6459,18 @@
     "current_full_rep": 3,
     "distractor_name": "2000.0:55:0:0",
     "event_name": "2000.0:60:20:100:1+2000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 112.09999999999967,
     "np_start": 111.59999999999967,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 112.14999999999966,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 112.34999999999967,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2000.0,
@@ -6167,11 +6532,11 @@
      112.79999999999966
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      112.79999999999966
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      112.79999999999966
     ],
     [
@@ -6180,6 +6545,10 @@
     ],
     [
      "response_duration_elapsed",
+     115.84999999999965
+    ],
+    [
+     "response_end",
      115.84999999999965
     ],
     [
@@ -6220,13 +6589,18 @@
     "current_full_rep": 3,
     "distractor_name": "2071.0:55:0:0",
     "event_name": "2000.0:60:20:100:1+2071.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 112.84999999999965,
     "np_start": 112.34999999999965,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 113.09999999999965,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2071.0,
@@ -6300,6 +6674,10 @@
      117.54999999999964
     ],
     [
+     "response_end",
+     117.54999999999964
+    ],
+    [
      "trial_end",
      117.54999999999964
     ],
@@ -6329,13 +6707,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 117.49999999999964,
     "np_start": 116.99999999999964,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 117.54999999999964,
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 117.74999999999964,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -6409,6 +6792,10 @@
      118.29999999999963
     ],
     [
+     "response_end",
+     118.29999999999963
+    ],
+    [
      "trial_end",
      118.29999999999963
     ],
@@ -6438,13 +6825,18 @@
     "current_full_rep": 3,
     "distractor_name": "1000.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 118.24999999999963,
     "np_start": 117.74999999999963,
+    "reaction_time": 0.25,
     "response": "np",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 0,
     "response_time": 0.29999999999999716,
     "response_ts": 118.29999999999963,
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 118.49999999999963,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1000.0,
@@ -6506,11 +6898,11 @@
      118.94999999999962
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      118.94999999999962
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      118.94999999999962
     ],
     [
@@ -6519,6 +6911,10 @@
     ],
     [
      "response_duration_elapsed",
+     121.99999999999962
+    ],
+    [
+     "response_end",
      121.99999999999962
     ],
     [
@@ -6559,13 +6955,18 @@
     "current_full_rep": 4,
     "distractor_name": "1035.0:55:0:1",
     "event_name": "1000.0:60:20:100:0+1035.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 118.99999999999962,
     "np_start": 118.49999999999962,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 119.24999999999962,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 1035.0,
@@ -6668,13 +7069,18 @@
     "current_full_rep": 4,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:0+1000.0:0:0:0",
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 123.4499999999996,
     "np_start": 123.14999999999961,
+    "reaction_time": 0.04999999999999716,
     "response": "early_np",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": 0.04999999999999716,
     "response_ts": 123.4499999999996,
+    "reward_delivered": false,
     "score": 0,
+    "stim_start": 123.89999999999961,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -6744,11 +7150,11 @@
      125.1499999999996
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      125.1499999999996
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      125.1499999999996
     ],
     [
@@ -6793,13 +7199,18 @@
     "current_full_rep": 4,
     "distractor_name": "1035.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1035.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 125.19999999999959,
     "np_start": 124.69999999999959,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.29999999999999716,
     "response_ts": 125.24999999999959,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 125.44999999999959,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1035.0,
@@ -6873,6 +7284,10 @@
      128.9499999999996
     ],
     [
+     "response_end",
+     128.9499999999996
+    ],
+    [
      "trial_end",
      128.9499999999996
     ],
@@ -6898,13 +7313,18 @@
     "current_full_rep": 4,
     "distractor_name": "1000.0:55:0:0",
     "event_name": "1000.0:60:20:100:1+1000.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 125.94999999999958,
     "np_start": 125.44999999999958,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 126.19999999999958,
     "target_name": "1000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -6966,11 +7386,11 @@
      129.54999999999959
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      129.54999999999959
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      129.54999999999959
     ],
     [
@@ -6979,6 +7399,10 @@
     ],
     [
      "response_duration_elapsed",
+     132.5999999999996
+    ],
+    [
+     "response_end",
      132.5999999999996
     ],
     [
@@ -7019,13 +7443,18 @@
     "current_full_rep": 4,
     "distractor_name": "2000.0:55:0:1",
     "event_name": "2000.0:60:20:100:0+2000.0:55:0:1",
+    "np_actual_duration": 0.5,
+    "np_end": 129.5999999999996,
     "np_start": 129.0999999999996,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 129.8499999999996,
     "target_name": "2000.0:60:20:100:0",
     "this_distractor_channel": 1,
     "this_distractor_frequency": 2000.0,
@@ -7087,11 +7516,11 @@
      134.1999999999996
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      134.1999999999996
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      134.1999999999996
     ],
     [
@@ -7136,13 +7565,18 @@
     "current_full_rep": 4,
     "distractor_name": "1000.0:0:0:0",
     "event_name": "1000.0:60:20:100:0+1000.0:0:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 134.2499999999996,
     "np_start": 133.7499999999996,
+    "reaction_time": 0.25,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.30000000000001137,
     "response_ts": 134.2999999999996,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 134.4999999999996,
     "target_name": "1000.0:60:20:100:0",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 1000.0,
@@ -7204,11 +7638,11 @@
      134.94999999999962
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      134.94999999999962
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      134.94999999999962
     ],
     [
@@ -7217,6 +7651,10 @@
     ],
     [
      "response_duration_elapsed",
+     137.99999999999963
+    ],
+    [
+     "response_end",
      137.99999999999963
     ],
     [
@@ -7257,13 +7695,18 @@
     "current_full_rep": 4,
     "distractor_name": "2071.0:55:0:0",
     "event_name": "2000.0:60:20:100:1+2071.0:55:0:0",
+    "np_actual_duration": 0.5,
+    "np_end": 134.99999999999963,
     "np_start": 134.49999999999963,
+    "reaction_time": 0.25,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 135.24999999999963,
     "target_name": "2000.0:60:20:100:1",
     "this_distractor_channel": 0,
     "this_distractor_frequency": 2071.0,

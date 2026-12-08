@@ -1,5 +1,6 @@
 {
  "columns": [
+  "continuous_np",
   "correct",
   "current_full_rep",
   "distractor_am_rate",
@@ -22,17 +23,21 @@
   "nogo_atten",
   "nogo_depth",
   "nogo_frequency",
+  "np_actual_duration",
   "np_duration",
+  "np_end",
   "np_start",
   "post_silence",
   "pre_silence",
   "primary_channel",
   "ramp",
   "random_seed",
+  "reaction_time",
   "repeat_incorrect",
   "replace_background",
   "response",
   "response_condition",
+  "response_delay",
   "response_duration",
   "response_end",
   "response_side",
@@ -41,8 +46,11 @@
   "response_ts",
   "response_window",
   "reward_ambiguous_frac",
+  "reward_delivered",
   "score",
   "snr",
+  "stim_complete",
+  "stim_start",
   "swap_carriers",
   "switch_channels",
   "target_am_rate",
@@ -75,6 +83,7 @@
   "wav_set_idx"
  ],
  "constant": {
+  "continuous_np": true,
   "distractor_am_rate": [
    0
   ],
@@ -120,6 +129,7 @@
   "random_seed": 0,
   "repeat_incorrect": 2,
   "replace_background": false,
+  "response_delay": 0,
   "response_duration": 3.0,
   "response_end": 2,
   "response_start": 0,
@@ -129,6 +139,7 @@
   ],
   "reward_ambiguous_frac": 1.0,
   "snr": 10,
+  "stim_complete": false,
   "swap_carriers": false,
   "switch_channels": false,
   "target_am_rate": [
@@ -181,11 +192,11 @@
      0.3
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      0.3
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      0.3
     ],
     [
@@ -194,6 +205,10 @@
     ],
     [
      "response_duration_elapsed",
+     3.35
+    ],
+    [
+     "response_end",
      3.35
     ],
     [
@@ -232,13 +247,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 1,
+    "np_actual_duration": 0.3,
+    "np_end": 0.35,
     "np_start": 0.05,
+    "reaction_time": 0.04999999999999999,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 0.8,
     "trial_idx": 1,
     "trial_is_repeat": 0,
     "trial_number": 1,
@@ -292,11 +312,11 @@
      4.749999999999999
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      4.749999999999999
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      4.749999999999999
     ],
     [
@@ -339,13 +359,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 1,
+    "np_actual_duration": 0.2999999999999998,
+    "np_end": 4.799999999999999,
     "np_start": 4.499999999999999,
+    "reaction_time": 0.04999999999999982,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999964,
     "response_ts": 4.849999999999999,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 5.249999999999999,
     "trial_idx": 2,
     "trial_is_repeat": 1,
     "trial_number": 2,
@@ -411,6 +436,10 @@
      8.349999999999998
     ],
     [
+     "response_end",
+     8.349999999999998
+    ],
+    [
      "trial_end",
      8.349999999999998
     ],
@@ -434,13 +463,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 2,
+    "np_actual_duration": 0.2999999999999998,
+    "np_end": 5.349999999999998,
     "np_start": 5.049999999999998,
+    "reaction_time": 0.04999999999999982,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 5.799999999999998,
     "trial_idx": 3,
     "trial_is_repeat": 0,
     "trial_number": 3,
@@ -506,6 +540,10 @@
      11.799999999999999
     ],
     [
+     "response_end",
+     11.799999999999999
+    ],
+    [
      "trial_end",
      11.799999999999999
     ],
@@ -529,13 +567,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 2,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 8.799999999999999,
     "np_start": 8.499999999999998,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 9.249999999999998,
     "trial_idx": 4,
     "trial_is_repeat": 0,
     "trial_number": 4,
@@ -597,11 +640,11 @@
      12.3
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      12.3
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      12.3
     ],
     [
@@ -610,6 +653,10 @@
     ],
     [
      "response_duration_elapsed",
+     15.350000000000001
+    ],
+    [
+     "response_end",
      15.350000000000001
     ],
     [
@@ -648,13 +695,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 3,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 12.350000000000001,
     "np_start": 12.05,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 12.8,
     "trial_idx": 5,
     "trial_is_repeat": 0,
     "trial_number": 5,
@@ -708,11 +760,11 @@
      16.750000000000004
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      16.750000000000004
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      16.750000000000004
     ],
     [
@@ -721,6 +773,10 @@
     ],
     [
      "response_duration_elapsed",
+     19.800000000000004
+    ],
+    [
+     "response_end",
      19.800000000000004
     ],
     [
@@ -759,13 +815,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 3,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 16.800000000000004,
     "np_start": 16.500000000000004,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 17.250000000000004,
     "trial_idx": 6,
     "trial_is_repeat": 1,
     "trial_number": 6,
@@ -819,11 +880,11 @@
      21.200000000000006
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      21.200000000000006
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      21.200000000000006
     ],
     [
@@ -866,13 +927,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 3,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 21.250000000000007,
     "np_start": 20.950000000000006,
+    "reaction_time": 0.05000000000000071,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000000142,
     "response_ts": 21.300000000000008,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 21.700000000000006,
     "trial_idx": 7,
     "trial_is_repeat": 1,
     "trial_number": 7,
@@ -926,11 +992,11 @@
      21.75000000000001
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      21.75000000000001
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      21.75000000000001
     ],
     [
@@ -973,13 +1039,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 3,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 21.80000000000001,
     "np_start": 21.50000000000001,
+    "reaction_time": 0.05000000000000071,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000000142,
     "response_ts": 21.850000000000012,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 22.25000000000001,
     "trial_idx": 8,
     "trial_is_repeat": 0,
     "trial_number": 8,
@@ -1045,6 +1116,10 @@
      25.350000000000016
     ],
     [
+     "response_end",
+     25.350000000000016
+    ],
+    [
      "trial_end",
      25.350000000000016
     ],
@@ -1068,13 +1143,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 4,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 22.350000000000016,
     "np_start": 22.050000000000015,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 22.800000000000015,
     "trial_idx": 9,
     "trial_is_repeat": 0,
     "trial_number": 9,
@@ -1128,11 +1208,11 @@
      25.750000000000018
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      25.750000000000018
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      25.750000000000018
     ],
     [
@@ -1175,13 +1255,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 4,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 25.80000000000002,
     "np_start": 25.500000000000018,
+    "reaction_time": 0.05000000000000071,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000000142,
     "response_ts": 25.85000000000002,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 26.250000000000018,
     "trial_idx": 10,
     "trial_is_repeat": 0,
     "trial_number": 10,
@@ -1290,13 +1375,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 5,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 26.350000000000023,
     "np_start": 26.050000000000022,
+    "reaction_time": 0.05000000000000071,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.10000000000000142,
     "response_ts": 26.400000000000023,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 26.800000000000022,
     "trial_idx": 11,
     "trial_is_repeat": 0,
     "trial_number": 11,
@@ -1362,6 +1452,10 @@
      30.900000000000027
     ],
     [
+     "response_end",
+     30.900000000000027
+    ],
+    [
      "trial_end",
      30.900000000000027
     ],
@@ -1385,13 +1479,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 5,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 27.900000000000027,
     "np_start": 27.600000000000026,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 28.350000000000026,
     "trial_idx": 12,
     "trial_is_repeat": 1,
     "trial_number": 12,
@@ -1457,6 +1556,10 @@
      31.40000000000003
     ],
     [
+     "response_end",
+     31.40000000000003
+    ],
+    [
      "trial_end",
      31.40000000000003
     ],
@@ -1484,13 +1587,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 5,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 31.35000000000003,
     "np_start": 31.05000000000003,
+    "reaction_time": 0.05000000000000071,
     "response": "np",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 0,
     "response_time": 0.10000000000000142,
     "response_ts": 31.40000000000003,
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 31.80000000000003,
     "trial_idx": 13,
     "trial_is_repeat": 0,
     "trial_number": 13,
@@ -1544,11 +1652,11 @@
      31.850000000000033
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      31.850000000000033
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      31.850000000000033
     ],
     [
@@ -1557,6 +1665,10 @@
     ],
     [
      "response_duration_elapsed",
+     34.900000000000034
+    ],
+    [
+     "response_end",
      34.900000000000034
     ],
     [
@@ -1595,13 +1707,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 6,
+    "np_actual_duration": 0.3000000000000007,
+    "np_end": 31.900000000000034,
     "np_start": 31.600000000000033,
+    "reaction_time": 0.05000000000000071,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 32.35000000000004,
     "trial_idx": 14,
     "trial_is_repeat": 0,
     "trial_number": 14,
@@ -1655,11 +1772,11 @@
      36.30000000000003
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      36.30000000000003
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      36.30000000000003
     ],
     [
@@ -1702,13 +1819,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 6,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 36.35000000000003,
     "np_start": 36.05000000000003,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 36.40000000000003,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 36.80000000000003,
     "trial_idx": 15,
     "trial_is_repeat": 1,
     "trial_number": 15,
@@ -1817,13 +1939,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 6,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 36.90000000000002,
     "np_start": 36.60000000000002,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 36.95000000000002,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 37.35000000000002,
     "trial_idx": 16,
     "trial_is_repeat": 0,
     "trial_number": 16,
@@ -1932,13 +2059,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 6,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 38.45000000000001,
     "np_start": 38.15000000000001,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 38.50000000000001,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 38.90000000000001,
     "trial_idx": 17,
     "trial_is_repeat": 1,
     "trial_number": 17,
@@ -2047,13 +2179,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 6,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 40.0,
     "np_start": 39.7,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 40.05,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 40.45,
     "trial_idx": 18,
     "trial_is_repeat": 1,
     "trial_number": 18,
@@ -2119,6 +2256,10 @@
      44.54999999999999
     ],
     [
+     "response_end",
+     44.54999999999999
+    ],
+    [
      "trial_end",
      44.54999999999999
     ],
@@ -2142,13 +2283,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 6,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 41.54999999999999,
     "np_start": 41.24999999999999,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 41.99999999999999,
     "trial_idx": 19,
     "trial_is_repeat": 1,
     "trial_number": 19,
@@ -2210,11 +2356,11 @@
      45.04999999999998
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      45.04999999999998
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      45.04999999999998
     ],
     [
@@ -2257,13 +2403,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 7,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 45.09999999999998,
     "np_start": 44.79999999999998,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 45.14999999999998,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 45.54999999999998,
     "trial_idx": 20,
     "trial_is_repeat": 0,
     "trial_number": 20,
@@ -2372,13 +2523,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 7,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 45.64999999999997,
     "np_start": 45.34999999999997,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 45.69999999999997,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 46.09999999999997,
     "trial_idx": 21,
     "trial_is_repeat": 0,
     "trial_number": 21,
@@ -2487,13 +2643,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 7,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 47.19999999999996,
     "np_start": 46.89999999999996,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 47.24999999999996,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 47.64999999999996,
     "trial_idx": 22,
     "trial_is_repeat": 1,
     "trial_number": 22,
@@ -2559,6 +2720,10 @@
      51.74999999999995
     ],
     [
+     "response_end",
+     51.74999999999995
+    ],
+    [
      "trial_end",
      51.74999999999995
     ],
@@ -2582,13 +2747,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 7,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 48.74999999999995,
     "np_start": 48.44999999999995,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 49.19999999999995,
     "trial_idx": 23,
     "trial_is_repeat": 1,
     "trial_number": 23,
@@ -2642,11 +2812,11 @@
      52.14999999999995
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      52.14999999999995
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      52.14999999999995
     ],
     [
@@ -2655,6 +2825,10 @@
     ],
     [
      "response_duration_elapsed",
+     55.199999999999946
+    ],
+    [
+     "response_end",
      55.199999999999946
     ],
     [
@@ -2693,13 +2867,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 8,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 52.199999999999946,
     "np_start": 51.89999999999995,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 52.64999999999995,
     "trial_idx": 24,
     "trial_is_repeat": 0,
     "trial_number": 24,
@@ -2753,11 +2932,11 @@
      56.599999999999945
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      56.599999999999945
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      56.599999999999945
     ],
     [
@@ -2800,13 +2979,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 8,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 56.64999999999994,
     "np_start": 56.349999999999945,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 56.69999999999994,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 57.099999999999945,
     "trial_idx": 25,
     "trial_is_repeat": 1,
     "trial_number": 25,
@@ -2915,13 +3099,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 8,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 57.19999999999993,
     "np_start": 56.899999999999935,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 57.24999999999993,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 57.649999999999935,
     "trial_idx": 26,
     "trial_is_repeat": 0,
     "trial_number": 26,
@@ -2987,6 +3176,10 @@
      61.74999999999992
     ],
     [
+     "response_end",
+     61.74999999999992
+    ],
+    [
      "trial_end",
      61.74999999999992
     ],
@@ -3010,13 +3203,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 8,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 58.74999999999992,
     "np_start": 58.449999999999925,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 59.199999999999925,
     "trial_idx": 27,
     "trial_is_repeat": 1,
     "trial_number": 27,
@@ -3078,11 +3276,11 @@
      62.249999999999915
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      62.249999999999915
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      62.249999999999915
     ],
     [
@@ -3125,13 +3323,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 9,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 62.29999999999991,
     "np_start": 61.999999999999915,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 62.34999999999991,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 62.749999999999915,
     "trial_idx": 28,
     "trial_is_repeat": 0,
     "trial_number": 28,
@@ -3185,11 +3388,11 @@
      62.799999999999905
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      62.799999999999905
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      62.799999999999905
     ],
     [
@@ -3198,6 +3401,10 @@
     ],
     [
      "response_duration_elapsed",
+     65.84999999999991
+    ],
+    [
+     "response_end",
      65.84999999999991
     ],
     [
@@ -3236,13 +3443,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 9,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 62.8499999999999,
     "np_start": 62.549999999999905,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 63.299999999999905,
     "trial_idx": 29,
     "trial_is_repeat": 0,
     "trial_number": 29,
@@ -3296,11 +3508,11 @@
      67.2499999999999
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      67.2499999999999
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      67.2499999999999
     ],
     [
@@ -3309,6 +3521,10 @@
     ],
     [
      "response_duration_elapsed",
+     70.2999999999999
+    ],
+    [
+     "response_end",
      70.2999999999999
     ],
     [
@@ -3347,13 +3563,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 9,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 67.2999999999999,
     "np_start": 66.9999999999999,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 67.7499999999999,
     "trial_idx": 30,
     "trial_is_repeat": 1,
     "trial_number": 30,
@@ -3415,11 +3636,11 @@
      71.79999999999988
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      71.79999999999988
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      71.79999999999988
     ],
     [
@@ -3462,13 +3683,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 9,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 71.84999999999988,
     "np_start": 71.54999999999988,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 71.89999999999988,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 72.29999999999988,
     "trial_idx": 31,
     "trial_is_repeat": 1,
     "trial_number": 31,
@@ -3577,13 +3803,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 10,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 72.39999999999986,
     "np_start": 72.09999999999987,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 72.44999999999986,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 72.84999999999987,
     "trial_idx": 32,
     "trial_is_repeat": 0,
     "trial_number": 32,
@@ -3649,6 +3880,10 @@
      76.94999999999985
     ],
     [
+     "response_end",
+     76.94999999999985
+    ],
+    [
      "trial_end",
      76.94999999999985
     ],
@@ -3672,13 +3907,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 10,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 73.94999999999985,
     "np_start": 73.64999999999985,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 74.39999999999985,
     "trial_idx": 33,
     "trial_is_repeat": 1,
     "trial_number": 33,
@@ -3732,11 +3972,11 @@
      77.34999999999984
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      77.34999999999984
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      77.34999999999984
     ],
     [
@@ -3779,13 +4019,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 10,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 77.39999999999984,
     "np_start": 77.09999999999984,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 77.44999999999983,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 77.84999999999984,
     "trial_idx": 34,
     "trial_is_repeat": 0,
     "trial_number": 34,
@@ -3851,6 +4096,10 @@
      80.94999999999982
     ],
     [
+     "response_end",
+     80.94999999999982
+    ],
+    [
      "trial_end",
      80.94999999999982
     ],
@@ -3874,13 +4123,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 11,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 77.94999999999982,
     "np_start": 77.64999999999982,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 78.39999999999982,
     "trial_idx": 35,
     "trial_is_repeat": 0,
     "trial_number": 35,
@@ -3934,11 +4188,11 @@
      81.34999999999981
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      81.34999999999981
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      81.34999999999981
     ],
     [
@@ -3981,13 +4235,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 11,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 81.3999999999998,
     "np_start": 81.09999999999981,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 81.4499999999998,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 81.84999999999981,
     "trial_idx": 36,
     "trial_is_repeat": 0,
     "trial_number": 36,
@@ -4053,6 +4312,10 @@
      81.99999999999979
     ],
     [
+     "response_end",
+     81.99999999999979
+    ],
+    [
      "trial_end",
      81.99999999999979
     ],
@@ -4080,13 +4343,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 81.94999999999979,
     "np_start": 81.64999999999979,
+    "reaction_time": 0.04999999999999716,
     "response": "np",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 0,
     "response_time": 0.09999999999999432,
     "response_ts": 81.99999999999979,
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 82.39999999999979,
     "trial_idx": 37,
     "trial_is_repeat": 0,
     "trial_number": 37,
@@ -4148,11 +4416,11 @@
      82.54999999999977
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      82.54999999999977
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      82.54999999999977
     ],
     [
@@ -4161,6 +4429,10 @@
     ],
     [
      "response_duration_elapsed",
+     85.59999999999977
+    ],
+    [
+     "response_end",
      85.59999999999977
     ],
     [
@@ -4199,13 +4471,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 82.59999999999977,
     "np_start": 82.29999999999977,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 83.04999999999977,
     "trial_idx": 38,
     "trial_is_repeat": 0,
     "trial_number": 38,
@@ -4259,11 +4536,11 @@
      86.99999999999976
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      86.99999999999976
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      86.99999999999976
     ],
     [
@@ -4272,6 +4549,10 @@
     ],
     [
      "response_duration_elapsed",
+     90.04999999999976
+    ],
+    [
+     "response_end",
      90.04999999999976
     ],
     [
@@ -4310,13 +4591,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 87.04999999999976,
     "np_start": 86.74999999999976,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 87.49999999999976,
     "trial_idx": 39,
     "trial_is_repeat": 1,
     "trial_number": 39,
@@ -4370,11 +4656,11 @@
      91.44999999999975
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      91.44999999999975
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      91.44999999999975
     ],
     [
@@ -4383,6 +4669,10 @@
     ],
     [
      "response_duration_elapsed",
+     94.49999999999974
+    ],
+    [
+     "response_end",
      94.49999999999974
     ],
     [
@@ -4421,13 +4711,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 91.49999999999974,
     "np_start": 91.19999999999975,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 91.94999999999975,
     "trial_idx": 40,
     "trial_is_repeat": 1,
     "trial_number": 40,
@@ -4481,11 +4776,11 @@
      95.89999999999974
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      95.89999999999974
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      95.89999999999974
     ],
     [
@@ -4494,6 +4789,10 @@
     ],
     [
      "response_duration_elapsed",
+     98.94999999999973
+    ],
+    [
+     "response_end",
      98.94999999999973
     ],
     [
@@ -4532,13 +4831,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 95.94999999999973,
     "np_start": 95.64999999999974,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 96.39999999999974,
     "trial_idx": 41,
     "trial_is_repeat": 1,
     "trial_number": 41,
@@ -4592,11 +4896,11 @@
      100.34999999999972
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      100.34999999999972
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      100.34999999999972
     ],
     [
@@ -4605,6 +4909,10 @@
     ],
     [
      "response_duration_elapsed",
+     103.39999999999972
+    ],
+    [
+     "response_end",
      103.39999999999972
     ],
     [
@@ -4643,13 +4951,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 100.39999999999972,
     "np_start": 100.09999999999972,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 100.84999999999972,
     "trial_idx": 42,
     "trial_is_repeat": 1,
     "trial_number": 42,
@@ -4711,11 +5024,11 @@
      104.89999999999971
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      104.89999999999971
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      104.89999999999971
     ],
     [
@@ -4724,6 +5037,10 @@
     ],
     [
      "response_duration_elapsed",
+     107.9499999999997
+    ],
+    [
+     "response_end",
      107.9499999999997
     ],
     [
@@ -4762,13 +5079,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 104.9499999999997,
     "np_start": 104.64999999999971,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 105.39999999999971,
     "trial_idx": 43,
     "trial_is_repeat": 1,
     "trial_number": 43,
@@ -4822,11 +5144,11 @@
      109.3499999999997
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      109.3499999999997
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      109.3499999999997
     ],
     [
@@ -4835,6 +5157,10 @@
     ],
     [
      "response_duration_elapsed",
+     112.3999999999997
+    ],
+    [
+     "response_end",
      112.3999999999997
     ],
     [
@@ -4873,13 +5199,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 109.3999999999997,
     "np_start": 109.0999999999997,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 109.8499999999997,
     "trial_idx": 44,
     "trial_is_repeat": 1,
     "trial_number": 44,
@@ -4933,11 +5264,11 @@
      113.79999999999968
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      113.79999999999968
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      113.79999999999968
     ],
     [
@@ -4980,13 +5311,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 12,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 113.84999999999968,
     "np_start": 113.54999999999968,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 113.89999999999968,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 114.29999999999968,
     "trial_idx": 45,
     "trial_is_repeat": 1,
     "trial_number": 45,
@@ -5095,13 +5431,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 13,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 114.39999999999966,
     "np_start": 114.09999999999967,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 114.44999999999966,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 114.84999999999967,
     "trial_idx": 46,
     "trial_is_repeat": 0,
     "trial_number": 46,
@@ -5175,6 +5516,10 @@
      119.04999999999964
     ],
     [
+     "response_end",
+     119.04999999999964
+    ],
+    [
      "trial_end",
      119.04999999999964
     ],
@@ -5198,13 +5543,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 13,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 116.04999999999964,
     "np_start": 115.74999999999964,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 116.49999999999964,
     "trial_idx": 47,
     "trial_is_repeat": 1,
     "trial_number": 47,
@@ -5258,11 +5608,11 @@
      119.44999999999963
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      119.44999999999963
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      119.44999999999963
     ],
     [
@@ -5305,13 +5655,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 13,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 119.49999999999963,
     "np_start": 119.19999999999963,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 119.54999999999963,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 119.94999999999963,
     "trial_idx": 48,
     "trial_is_repeat": 0,
     "trial_number": 48,
@@ -5377,6 +5732,10 @@
      123.04999999999961
     ],
     [
+     "response_end",
+     123.04999999999961
+    ],
+    [
      "trial_end",
      123.04999999999961
     ],
@@ -5400,13 +5759,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 14,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 120.04999999999961,
     "np_start": 119.74999999999962,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 120.49999999999962,
     "trial_idx": 49,
     "trial_is_repeat": 0,
     "trial_number": 49,
@@ -5460,11 +5824,11 @@
      123.4499999999996
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      123.4499999999996
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      123.4499999999996
     ],
     [
@@ -5507,13 +5871,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 14,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 123.4999999999996,
     "np_start": 123.1999999999996,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 123.5499999999996,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 123.9499999999996,
     "trial_idx": 50,
     "trial_is_repeat": 0,
     "trial_number": 50,
@@ -5622,13 +5991,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 15,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 124.04999999999959,
     "np_start": 123.74999999999959,
+    "reaction_time": 0.04999999999999716,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.09999999999999432,
     "response_ts": 124.09999999999958,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 124.49999999999959,
     "trial_idx": 51,
     "trial_is_repeat": 0,
     "trial_number": 51,
@@ -5694,6 +6068,10 @@
      128.59999999999957
     ],
     [
+     "response_end",
+     128.59999999999957
+    ],
+    [
      "trial_end",
      128.59999999999957
     ],
@@ -5717,13 +6095,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 15,
+    "np_actual_duration": 0.29999999999999716,
+    "np_end": 125.59999999999957,
     "np_start": 125.29999999999957,
+    "reaction_time": 0.04999999999999716,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 126.04999999999957,
     "trial_idx": 52,
     "trial_is_repeat": 1,
     "trial_number": 52,
@@ -5777,11 +6160,11 @@
      128.99999999999957
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      128.99999999999957
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      128.99999999999957
     ],
     [
@@ -5790,6 +6173,10 @@
     ],
     [
      "response_duration_elapsed",
+     132.04999999999959
+    ],
+    [
+     "response_end",
      132.04999999999959
     ],
     [
@@ -5828,13 +6215,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 15,
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 129.04999999999959,
     "np_start": 128.74999999999957,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 129.49999999999957,
     "trial_idx": 53,
     "trial_is_repeat": 0,
     "trial_number": 53,
@@ -5888,11 +6280,11 @@
      133.4499999999996
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      133.4499999999996
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      133.4499999999996
     ],
     [
@@ -5901,6 +6293,10 @@
     ],
     [
      "response_duration_elapsed",
+     136.4999999999996
+    ],
+    [
+     "response_end",
      136.4999999999996
     ],
     [
@@ -5939,13 +6335,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 15,
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 133.4999999999996,
     "np_start": 133.1999999999996,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 133.9499999999996,
     "trial_idx": 54,
     "trial_is_repeat": 1,
     "trial_number": 54,
@@ -5999,11 +6400,11 @@
      137.8999999999996
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      137.8999999999996
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      137.8999999999996
     ],
     [
@@ -6012,6 +6413,10 @@
     ],
     [
      "np_start",
+     137.99999999999963
+    ],
+    [
+     "response_end",
      137.99999999999963
     ],
     [
@@ -6054,13 +6459,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 15,
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 137.94999999999962,
     "np_start": 137.6499999999996,
+    "reaction_time": 0.05000000000001137,
     "response": "np",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 0,
     "response_time": 0.10000000000002274,
     "response_ts": 137.99999999999963,
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 138.3999999999996,
     "trial_idx": 55,
     "trial_is_repeat": 1,
     "trial_number": 55,
@@ -6122,11 +6532,11 @@
      139.54999999999967
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      139.54999999999967
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      139.54999999999967
     ],
     [
@@ -6169,13 +6579,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 15,
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 139.59999999999968,
     "np_start": 139.29999999999967,
+    "reaction_time": 0.05000000000001137,
     "response": "spout_1",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": 1,
     "response_time": 0.10000000000002274,
     "response_ts": 139.6499999999997,
+    "reward_delivered": true,
     "score": 2,
+    "stim_start": 140.04999999999967,
     "trial_idx": 56,
     "trial_is_repeat": 1,
     "trial_number": 56,
@@ -6241,6 +6656,10 @@
      143.14999999999972
     ],
     [
+     "response_end",
+     143.14999999999972
+    ],
+    [
      "trial_end",
      143.14999999999972
     ],
@@ -6264,13 +6683,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 16,
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 140.14999999999972,
     "np_start": 139.8499999999997,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 140.5999999999997,
     "trial_idx": 57,
     "trial_is_repeat": 0,
     "trial_number": 57,
@@ -6379,13 +6803,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 16,
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 143.59999999999974,
     "np_start": 143.29999999999973,
+    "reaction_time": 0.05000000000001137,
     "response": "spout_1",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": 1,
     "response_time": 0.10000000000002274,
     "response_ts": 143.64999999999975,
+    "reward_delivered": false,
     "score": 1,
+    "stim_start": 144.04999999999973,
     "trial_idx": 58,
     "trial_is_repeat": 0,
     "trial_number": 58,
@@ -6451,6 +6880,10 @@
      148.14999999999978
     ],
     [
+     "response_end",
+     148.14999999999978
+    ],
+    [
      "trial_end",
      148.14999999999978
     ],
@@ -6474,13 +6907,18 @@
    "log": {
     "correct": true,
     "current_full_rep": 16,
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 145.14999999999978,
     "np_start": 144.84999999999977,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
-    "response_condition": false,
+    "response_condition": 0,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": false,
     "score": 2,
+    "stim_start": 145.59999999999977,
     "trial_idx": 59,
     "trial_is_repeat": 1,
     "trial_number": 59,
@@ -6534,11 +6972,11 @@
      148.54999999999978
     ],
     [
-     "deliver_reward_True",
+     "response_start",
      148.54999999999978
     ],
     [
-     "response_start",
+     "deliver_reward_1",
      148.54999999999978
     ],
     [
@@ -6547,6 +6985,10 @@
     ],
     [
      "response_duration_elapsed",
+     151.5999999999998
+    ],
+    [
+     "response_end",
      151.5999999999998
     ],
     [
@@ -6585,13 +7027,18 @@
    "log": {
     "correct": false,
     "current_full_rep": 17,
+    "np_actual_duration": 0.30000000000001137,
+    "np_end": 148.5999999999998,
     "np_start": 148.29999999999978,
+    "reaction_time": 0.05000000000001137,
     "response": "no_response",
-    "response_condition": true,
+    "response_condition": 1,
     "response_side": "nan",
     "response_time": "nan",
     "response_ts": "nan",
+    "reward_delivered": true,
     "score": 1,
+    "stim_start": 149.04999999999978,
     "trial_idx": 60,
     "trial_is_repeat": 0,
     "trial_number": 60,

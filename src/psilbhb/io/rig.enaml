@@ -10,8 +10,7 @@ paradigms look for, so they are the same on every booth.
 from enaml.workbench.api import Extension
 from enaml.workbench.core.api import Command
 
-from psi.controller.api import (ADC, ContinuousInput, ExperimentAction,
-                                Toggle, Trigger)
+from psi.controller.api import ADC, ContinuousInput, ExperimentAction
 from psi.controller.engines.nidaq import (NIDAQEngine,
                                           NIDAQHardwareAIChannel,
                                           NIDAQHardwareAOChannel,
@@ -156,35 +155,21 @@ enamldef RigEngine(NIDAQEngine): rig:
         sample_clock = rig.sync_trigger_clock
         fs = rig.fs
 
+    # The water valves. Each paradigm's reward dispensers (psibehavior's
+    # `reward.WaterBolusDispenser`) add the trigger that opens them.
     NIDAQSoftwareDOChannel:
         name = 'water_dispense_1'
         channel = rig.water_dispense_1
-
-        # The go/nogo paradigms use the `water_dispense` trigger and the NAFC
-        # ones `water_dispense_1` (and `water_dispense_2`), so this valve
-        # has both.
-        Trigger:
-            name = 'water_dispense'
-
-        Trigger:
-            name = 'water_dispense_1'
 
     NIDAQSoftwareDOChannel:
         name = 'water_dispense_2'
         channel = rig.water_dispense_2
 
-        # The second spout, for the NAFC paradigms.
-        Trigger:
-            name = 'water_dispense_2'
-
     NIDAQSoftwareDOChannel:
+        # The paradigms' timeout light (psibehavior's `timeout.Light`) adds
+        # the toggle that switches it.
         name = 'room_light'
         channel = 'Dev1/port0/line1'
-
-        Toggle:
-            # The room light plugin looks for this output by name.
-            name = 'room_light_toggle'
-            label = 'Room light'
 
     IRChannel:
         # go/nogo

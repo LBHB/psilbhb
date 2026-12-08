@@ -35,6 +35,7 @@ import numpy as np
 import pytest
 
 import harness
+from psilbhb.util import update_preferences as up
 
 
 GOLDEN = Path(__file__).parent / 'golden'
@@ -137,8 +138,20 @@ SESSIONS = {
 #: Paradigms with a continuous background, and how much of it is kept.
 BACKGROUND_DURATION = 2.5
 
-#: psilbhb's repeat_incorrect choices.
+#: The repeat_incorrect choices, as psilbhb named them (and the golden files
+#: still do). The paradigms now use psibehavior's names (see
+#: `repeat_label`).
 REPEAT_MODES = ['No', 'Early only', 'Yes']
+
+
+def repeat_label(paradigm, repeat_mode):
+    '''
+    psibehavior's name of `repeat_mode` (one of REPEAT_MODES) in `paradigm`.
+    '''
+    if repeat_mode not in up.REPEAT_LABELS:
+        return repeat_mode
+    one, more = up.REPEAT_LABELS[repeat_mode]
+    return one if up.nafc_paradigms()[paradigm] == 1 else more
 
 
 def session_name(paradigm, variant, repeat_mode=None):
@@ -186,7 +199,7 @@ def load(paradigm, variant, monkeypatch, sounds, repeat_mode=None):
     parameters = {k: v.format(sounds=sounds.as_posix())
                   for k, v in SESSIONS[paradigm, variant].items()}
     if repeat_mode is not None:
-        parameters['repeat_incorrect'] = repeat_mode
+        parameters['repeat_incorrect'] = repeat_label(paradigm, repeat_mode)
     return harness.load_paradigm(paradigm, monkeypatch, parameters)
 
 

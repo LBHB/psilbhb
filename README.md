@@ -288,7 +288,7 @@ do, so the paradigms find what they expect:
   timing a rig records.
 * **Water and lights:** the water dispensers (`water_dispense`,
   `water_dispense_1`, `water_dispense_2`) and the room light
-  (`room_light_toggle`) are only logged, by the logger
+  (`room_light`) are only logged, by the logger
   `psi.controller.engines.keyboard`.
 
 ### Things to know

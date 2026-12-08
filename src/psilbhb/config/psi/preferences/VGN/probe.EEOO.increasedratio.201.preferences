@@ -107,7 +107,7 @@ context:
         rove: false
       repeat_incorrect:
         rove: false
-        selected: 'Yes'
+        selected: 'All'
       response_duration:
         expression: '10.0'
         rove: false

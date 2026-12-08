@@ -1991,7 +1991,9 @@ class AMDetect(WavSet):
 
         row = self.stim_row(trial_idx=trial_idx, wav_set_idx=wav_set_idx)
 
-        response_condition = row['go_trial']
+        # 1 (spout 1) for a go trial, 0 (the nose-poke) for a nogo trial. The
+        # controller names the reward after it (`deliver_reward_1`).
+        response_condition = int(row['go_trial'])
 
         tar_name = f"{row['tar_freq']}:{row['tar_level']}:{int(row['tar_am'])}:{int(row['tar_depth'])}:{row['tar_channel']}"
         dis_name = f"{row['dis_freq']}:{row['dis_level']}:0:{row['dis_channel']}"

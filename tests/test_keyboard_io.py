@@ -23,17 +23,18 @@ def app():
     return QApplication.instance() or QtApplication()
 
 
-@pytest.fixture
-def io(app):
+def connect(*manifests):
     '''
-    The manifest's engines, channels, outputs and inputs, connected as psi
-    connects them.
+    The keyboard manifest's engines, channels, outputs and inputs, with those
+    `manifests` (e.g., reward dispensers) add, connected as psi connects
+    them.
     '''
     with enaml.imports():
         from psilbhb.config.psi.io.keyboard import IOManifest
-    manifest = IOManifest()
+    manifests = [IOManifest(), *manifests]
     point = SimpleNamespace(extensions=[
-        e for e in manifest.extensions if e.point == 'psi.controller.io'
+        e for m in manifests for e in m.extensions
+        if e.point == 'psi.controller.io'
     ])
     io = IOManager()
     io.engines, io.master_engine = find_engines(point)
@@ -43,6 +44,11 @@ def io(app):
     io.connect_outputs()
     io.connect_inputs()
     return io
+
+
+@pytest.fixture
+def io(app):
+    return connect()
 
 
 @pytest.mark.parametrize('rig', ['weasel', 'badger'])
@@ -126,6 +132,23 @@ def test_sync_trigger_is_recorded(io):
 
 
 def test_digital_outputs_are_logged(io):
-    names = {'water_dispense', 'water_dispense_1', 'water_dispense_2',
-             'room_light_toggle'}
-    assert names <= set(io.outputs)
+    assert {'sw_do::water_dispense_1', 'sw_do::water_dispense_2',
+            'sw_do::room_light'} <= set(io.channels)
+
+
+def test_reward_dispensers_find_the_valves(app):
+    # The paradigms' dispensers (psibehavior's) add the triggers that open
+    # the valves: the NAFC paradigms one per spout, the go/nogo paradigms
+    # `water_dispense` on the first valve (see psilbhb.paradigms.lbhb).
+    with enaml.imports():
+        from psibehavior.paradigms.reward import WaterBolusDispenser
+    io = connect(
+        WaterBolusDispenser(output_name='water_dispense_1'),
+        WaterBolusDispenser(output_name='water_dispense_2'),
+        WaterBolusDispenser(output_name='water_dispense',
+                            channel_name='water_dispense_1'),
+    )
+    for output, channel in [('water_dispense_1', 'water_dispense_1'),
+                            ('water_dispense_2', 'water_dispense_2'),
+                            ('water_dispense', 'water_dispense_1')]:
+        assert io.outputs[output].channel.name == channel

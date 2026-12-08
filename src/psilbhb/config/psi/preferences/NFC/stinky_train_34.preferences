@@ -216,7 +216,7 @@ context:
         rove: false
       repeat_incorrect:
         rove: false
-        selected: 'Yes'
+        selected: 'All trials'
       response_duration:
         expression: duration+2.0
         rove: false

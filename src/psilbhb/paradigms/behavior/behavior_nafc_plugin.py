@@ -1,486 +1,239 @@
+'''
+psilbhb's N-AFC (and go/nogo with one response port) controller: psibehavior's
+`BehaviorPlugin`, with psilbhb's trials (`WavSetTrialManager`).
+
+The trials are those psilbhb's own copy of the controller ran: the WavSet
+chooses the stimulus and response condition of each trial, the trial plays on
+both speakers with a sync trigger, and responses are scored as psilbhb
+scored them. The event names, trial log columns and their values are kept.
+psibehavior's controller adds a few events and columns (see psilbhb's
+CHANGELOG).
+'''
 import logging
 log = logging.getLogger(__name__)
 
 import enum
 
-from atom.api import Bool, Dict, List, Int, Str, Typed
-from enaml.application import timed_call
-from enaml.core.api import d_
-import numpy as np
+from atom.api import Int, List, Typed, Value
 
+from psibehavior.paradigms.behavior_nafc_plugin import (
+    BehaviorPlugin as BaseNAFCPlugin, NAFCTrialState,
+)
+from psibehavior.paradigms.trial_manager_plugin import (
+    BaseTrialManager, TrialOutcome,
+)
 from psilbhb.stim.wav_set import WavSet
-from psi.controller.api import EpochWaveform
-from .behavior_mixins import (BaseBehaviorPlugin, TrialState)
 
-################################################################################
-# Supporting
-################################################################################
-class NAFCTrialScore(enum.Enum):
+
+class NAFCTrialScore(enum.IntEnum):
     '''
-    Defines the different types of scores for each trial in a behavioral
-    experiment
+    The trial log's `score` (logged as the number).
     '''
     invalid = 0
     incorrect = 1
     correct = 2
 
 
-class NAFCResponse(enum.Enum):
-
-    no_response = 'no_response'
-    early_np = 'early_np'
-    np = 'np'
-
-    # Add 
-    _ignore_ = 'NAFCResponse i'
-    NAFCResponse = vars()
-    for i in range(2):
-        NAFCResponse[f'spout_{i+1}'] = f'spout_{i+1}'
-        NAFCResponse[f'early_{i+1}'] = f'early_{i+1}'
-
-
-class NAFCTrialState(TrialState):
+class WavSetTrialManager(BaseTrialManager):
     '''
-    Defines the possible states that the experiment can be in. We use an Enum to
-    minimize problems that arise from typos by the programmer (e.g., they may
-    accidentally set the state to "waiting_for_timeout" rather than
-    "waiting_for_to").
+    The trials of a psilbhb WavSet (the controller's `wavset`, set when the
+    experiment is prepared; see `WavSetManifest`).
+
+    Trial `i` (numbered from 1) plays `wavset.trial_waveform(i)` on
+    `output_1` and `output_2`, and logs `wavset.trial_parameters(i)`. Its
+    `response_condition` is the port that is correct: 0 for the nose-poke
+    (a nogo trial with one response port), -1 for any port.
     '''
-    waiting_for_resume = 'waiting for resume'
-    waiting_for_trial_start = 'waiting trial start'
-    waiting_for_np_start = 'waiting nose-poke start'
-    waiting_for_np_duration = 'waiting nose-poke duration'
-    waiting_for_hold = 'waiting for hold'
-    waiting_for_response = 'waiting for response'
-    waiting_for_to = 'waiting for timeout'
-    waiting_for_iti = 'waiting intertrial interval'
-    waiting_for_reward_end = 'waiting break spout contact'
 
+    def __init__(self, controller, prefix='', *, N_response):
+        super().__init__(controller, prefix, N_response=N_response)
+        #: The prepared (or current) trial's waveforms, one per speaker.
+        self.waveforms = []
+        #: The prepared (or current) trial's response condition.
+        self.side = -1
+        #: True once the prepared trial has started.
+        self.started = False
 
-class NAFCEvent(enum.Enum):
-    '''
-    Defines the possible events that may occur during the course of the
-    experiment.
-    '''
-    hold_start = ('hold', 'start')
-    hold_duration_elapsed = ('hold', 'elapse')
+    @property
+    def wavset(self):
+        return self.controller.wavset
 
-    response_start = ('response', 'start')
-    response_end = ('response', 'end')
-    response_duration_elapsed = ('response', 'elapsed')
+    @property
+    def trial(self):
+        '''
+        The number of the prepared (or current) trial, from 1.
+        '''
+        return self.trial_number + 1
 
-    _ignore_ = 'NAFCEvent i'
-    NAFCEvent = vars()
-    for i in range(2):
-        # The third value in the tuple is the spout the animal is responding to.
-        # The fourth value indicates whether it was manually triggered by the user
-        # via the GUI (True) or by the animal (False).
-        NAFCEvent[f'response_{i+1}_start'] = ('response', 'start', i+1, False)
-        NAFCEvent[f'response_{i+1}_end'] = ('response', 'end', i+1, False)
-        NAFCEvent[f'digital_response_{i+1}_start'] = ('response', 'start', i+1, True)
-        NAFCEvent[f'digital_response_{i+1}_end'] = ('response', 'end', i+1, True)
+    def prepare_trial(self, remind_requested=False):
+        # psilbhb has no remind trials. A requested remind starts the
+        # prepared trial at once (see the plugin's `_request_remind`).
+        self.fulfills_remind_request = remind_requested
+        trial = self.trial
 
-    # Same rules apply as above, but for the nose-poke port.
-    np_start = ('np', 'start', False, 0, False)
-    np_end = ('np', 'end', False, 0, False)
-    digital_np_start = ('np', 'start', 0, True)
-    digital_np_end = ('np', 'end', 0, True)
-
-    np_duration_elapsed = ('np', 'elapsed')
-    to_start = ('to', 'start')
-    to_end = ('to', 'end')
-    to_duration_elapsed = ('to', 'elapsed')
-
-    iti_start = ('iti', 'start')
-    iti_end = ('iti', 'end')
-    iti_duration_elapsed = ('iti', 'elapsed')
-
-    trial_start = ('trial', 'start')
-    trial_end = ('trial', 'end')
-
-
-################################################################################
-# Plugin
-################################################################################
-class BehaviorPlugin(BaseBehaviorPlugin):
-    '''
-    Plugin for controlling appetitive experiments that are based on a reward.
-    Eventually this should become generic enough that it can be used with
-    aversive experiments as well (it may already be sufficiently generic).
-    '''
-    #: Used by the trial sequence selector to randomly select between go/nogo.
-    rng = Typed(np.random.RandomState)
-
-    #: True if the user is controlling when the trials begin (e.g., in
-    #: training).
-    manual_control = d_(Bool(), writable=False)
-
-    #: True if we're running in random behavior mode for debugging purposes,
-    #: False otherwise.
-    random_behavior_mode = Bool(False)
-
-    next_trial_state = Str()
-
-    wavset = Typed(WavSet)
-    continuous_wavset = Typed(WavSet)
-
-    side = Int(-1)
-
-    #: Number of response options (e.g., 1 for go-nogo and 2 for 2AFC). Code is
-    #: written such that we can eventually add additional choices.
-    N_response = Int(1)
-
-    #: Mapping of the rising/falling edges detected on digital channels to an event.
-    event_map = Dict()
-
-    #: True if nose-poke is active
-    np_active = Bool(False)
-
-    waveforms = List(Typed(EpochWaveform))
-
-    def handle_event(self, event, timestamp=None):
-        if event in (NAFCEvent.np_start, NAFCEvent.digital_np_start):
-            self.np_active = True
-        elif event in (NAFCEvent.np_end, NAFCEvent.digital_np_end):
-            self.np_active = False
-        super().handle_event(event, timestamp)
-
-    def request_trial(self):
-        log.info('Requesting trial')
-        self.prepare_trial(auto_start=True)
-
-    def _default_rng(self):
-        return np.random.RandomState()
-
-    def _default_trial_state(self):
-        return NAFCTrialState.waiting_for_resume
-
-    def _default_event_map(self):
-        event_map = {
-            ('rising', 'np_contact'): NAFCEvent.np_start,
-            ('falling', 'np_contact'): NAFCEvent.np_end,
-        }
-        for i in range(self.N_response):
-            event_map['rising', f'spout_contact_{i+1}'] = getattr(NAFCEvent, f'response_{i+1}_start')
-            event_map['falling', f'spout_contact_{i+1}'] = getattr(NAFCEvent, f'response_{i+1}_end')
-        return event_map
-
-    def can_modify(self):
-        return self.trial_state in (
-            NAFCTrialState.waiting_for_resume,
-            NAFCTrialState.waiting_for_trial_start,
-            NAFCTrialState.waiting_for_np_start,
-            NAFCTrialState.waiting_for_iti,
-            NAFCTrialState.waiting_for_reward_end,
-        )
-
-    def apply_changes(self):
-        if self.can_modify():
-            self._apply_changes()
-            return True
-        return False
-
-    def prepare_trial(self, auto_start=False):
-        log.info('Preparing for next trial (auto_start %r)', auto_start)
-        # Figure out next trial and set up selector.
-        self.trial += 1
-        self.manual_control = self.context.get_value('manual_control')
-        self.trial_info = {
-            'response_start': np.nan,
-            'response_ts': np.nan,
-            'trial_number': self.trial,
-        }
-        self.trial_state = NAFCTrialState.waiting_for_trial_start
-
-        # This generates the waveforms that get sent to each output. We have
-        # not implemented mulitchannel outputs, so we still have to set the`
-        # waveform on each output individually. This does not actually play the
-        # waveform yet. It's just ready once all other conditions have been met
-        # (see `start_trial` where we actually start playing the waveform).
-        w = self.wavset.trial_waveform(self.trial)
-        o1 = self.get_output('output_1')
-        o2 = self.get_output('output_2')
-
+        outputs = [self.controller.get_output(f'output_{i+1}')
+                   for i in range(2)]
         if self.context.get_value('replace_background'):
             # Values are in msec
             ramp = self.context.get_value('ramp') * 1e-3
         else:
             ramp = None
 
-        with o1.engine.lock:
-            w1 = o1.add_waveform(w[0], ramp_time=ramp)
-            w2 = o2.add_waveform(w[1], ramp_time=ramp)
-            self.waveforms = [w1, w2]
+        # Generate the trial before discarding a trial prepared earlier
+        # (e.g., before settings were applied), so that it is still there if
+        # this fails.
+        w = self.wavset.trial_waveform(trial)
+        with outputs[0].engine.lock:
+            for waveform in self.waveforms:
+                waveform.cancel()
+            self.waveforms = [o.add_waveform(w[i], ramp_time=ramp)
+                              for i, o in enumerate(outputs)]
+        self.started = False
 
-        # All parameters in this dictionary get logged to the trial log.
-        #context = self.context.get_values()
-        #self.wavset.set_context(**context)
-
-        wavset_info = self.wavset.trial_parameters(self.trial)
-
+        wavset_info = self.wavset.trial_parameters(trial)
         # Override dispense durations
         for i in range(self.N_response):
-            if f'dispense_{i+1}_duration' in wavset_info:
-                if wavset_info[f'dispense_{i+1}_duration'] > 0:
-                    self.context.set_value(f'water_dispense_{i+1}_duration', wavset_info[f'dispense_{i+1}_duration'])
-            if 'dispense_duration' in wavset_info:
-                if wavset_info[f'dispense_duration'] > 0:
-                    self.context.set_value(f'water_dispense_{i+1}_duration', wavset_info[f'dispense_duration'])
+            duration = wavset_info.get(f'dispense_{i+1}_duration', 0)
+            if duration > 0:
+                self.context.set_value(f'water_dispense_{i+1}_duration',
+                                       duration)
+            duration = wavset_info.get('dispense_duration', 0)
+            if duration > 0:
+                self.context.set_value(f'water_dispense_{i+1}_duration',
+                                       duration)
 
-        self.trial_info.update(wavset_info)
-        self.side = self.trial_info['response_condition']
+        # Logged with the trial (the plugin starts `trial_info` afresh each
+        # time a trial is prepared).
+        self.controller.trial_info['trial_number'] = trial
+        self.controller.trial_info.update(wavset_info)
+        self.side = wavset_info['response_condition']
+        self.controller.trial = trial
+        self.controller.side = self.side
+        self.controller.waveforms = self.waveforms
+        self.state_str = f'Trial {trial} (respond on {self.side})'
 
-        # Now trigger any callbacks that are listening for the trial_ready
-        # event.
-        log.info('Detected nose poke state is %r', self.np_active)
-        self.invoke_actions('trial_ready')
-        if auto_start:
-            self.start_trial()
-        elif self.np_active:
-            # If animal is already poking and ITI is over, go ahead and start
-            # trial.
-            self.trial_info['np_start'] = self.get_ts()
-            self.start_trial()
-        else:
-            self.trial_state = NAFCTrialState.waiting_for_np_start
+    def start_trial(self, delay):
+        st = self.controller.get_output('sync_trigger')
+        with self.controller.get_output('output_1').engine.lock:
+            ts = self.controller.get_ts()
+            for waveform in self.waveforms:
+                waveform.start(ts + delay, True)
+            st.trigger(ts + delay, 0.5)
+        self.started = True
+        return ts
 
-    def handle_waiting_for_trial_start(self, event, timestamp):
-        pass
+    def end_trial(self, delay=0):
+        # Stop the stimulus (e.g., the animal withdrew from the nose-poke).
+        with self.controller.get_output('output_1').engine.lock:
+            for waveform in self.waveforms:
+                waveform.cancel()
 
-    def handle_waiting_for_np_start(self, event, timestamp):
-        if event.value[:2] == ('np', 'start'):
-            # Animal has nose-poked in an attempt to initiate a trial.
-            self.trial_state = NAFCTrialState.waiting_for_np_duration
-            self.start_event_timer('np_duration', NAFCEvent.np_duration_elapsed)
-            # If the animal does not maintain the nose-poke long enough,
-            # this value will be deleted.
-            self.trial_info['np_start'] = timestamp
+    def training_reward_port(self):
+        # In training mode, the correct port is rewarded when the response
+        # window opens (none when any port, or the nose-poke, is correct).
+        if self.side > 0:
+            return self.side
+        return None
 
-    def handle_waiting_for_np_duration(self, event, timestamp):
-        if event.value[:2] == ('np', 'end'):
-            # Animal has withdrawn from nose-poke too early. Cancel the timer
-            # so that it does not fire a 'event_np_duration_elapsed'.
-            log.debug('Animal withdrew too early')
-            self.stop_event_timer()
-            self.trial_state = NAFCTrialState.waiting_for_np_start
-            del self.trial_info['np_start']
-        elif event.value[:2] == ('np', 'elapsed'):
-            log.debug('Animal initiated trial')
-            self.start_trial()
+    def score_response(self, response, side):
+        S = NAFCTrialScore
+        if response == 'early_np':
+            return TrialOutcome(
+                S.invalid, False,
+                timeout=self.context.get_value('early_np_to_duration'),
+                stop_stim=True)
 
-    def start_trial(self):
-        log.info('Starting next trial')
-        target_delay = self.context.get_value('target_delay')
-        # This is broken into a separate method from
-        # handle_waiting_for_np_duration to allow us to trigger this method
-        # from a toolbar button for training purposes.
-        o1 = self.get_output('output_1')
-        o2 = self.get_output('output_2')
-        st = self.get_output('sync_trigger')
-        with o1.engine.lock:
-            ts = self.get_ts()
-            self.waveforms[0].start(ts + target_delay, True)
-            self.waveforms[1].start(ts + target_delay, True)
-            st.trigger(ts + target_delay, 0.5)
+        if self.N_response == 1 and response in ('np', 'no_response'):
+            # Go/nogo: a nose-poke during the response window, or no
+            # response, means the animal did not hear a target.
+            correct = self.side == 0
+            return self._outcome(correct, reward=False)
 
-        self.invoke_actions('trial_start', ts)
-        # Notify the state machine that we are now in the hold phase of trial.
-        # This means that the next time any event occurs (e.g., such as one
-        # detected on the digital lines), it will call
-        # `handle_waiting_for_hold` with the event and timestamp the event
-        # occurred at.
-        self.advance_state('hold', ts)
-        self.trial_info['trial_start'] = ts
+        if response == 'np':
+            # With more than one response port, a nose-poke is not a
+            # response.
+            return None
 
-    def handle_waiting_for_hold(self, event, timestamp):
-        if event.value[:2] == ('np', 'end'):
-            self.invoke_actions('response_end', timestamp)
-            self.trial_info['response_ts'] = timestamp
-            self.trial_info['response_side'] = np.nan
-            self.end_trial(NAFCResponse.early_np, NAFCTrialScore.invalid)
-        elif event == NAFCEvent.hold_duration_elapsed:
-            log.info('Hold duration over')
-            # If we are in training mode, deliver a reward preemptively
-            if self.context.get_value('training_mode') and (self.side > 0):
-                self.invoke_actions(f'deliver_reward_{self.side}', timestamp)
-            self.advance_state('response', timestamp)
-            self.trial_info['response_start'] = timestamp
+        if response == 'no_response':
+            return TrialOutcome(
+                S.invalid, False,
+                timeout=self.context.get_value('early_np_to_duration'),
+                stop_stim=True)
 
-    def handle_waiting_for_response(self, event, timestamp):
-        # Event is a tuple of 'response', 'start', side, True/False where False
-        # indicates animal initiated event and True indicates human initiated
-        # event via button. See the definbition of the NAFCEvent enum.
-        log.info(f'Waiting for response. Received {event} at {timestamp}')
-        if (self.N_response == 1) and (event.value[:2] == ('np', 'start')):
-            # This is a special-case section for scoring go-nogo, which is
-            # defined when the number of response inputs are 1. A repoke into
-            # the nose port or no response will be scored as a "no" response
-            # (i.e., the subject did not hear the target). A response at the
-            # single response input will be socred as a "yes" response.
-            self.trial_info['response_ts'] = timestamp
-            self.trial_info['response_side'] = 0
-            score = NAFCTrialScore.correct if self.side == 0 else NAFCTrialScore.incorrect
-            response = NAFCResponse.np
-            self.end_trial(response, score)
-        elif (self.N_response == 1) and (event.value[:2] == ('response', 'elapsed')):
-            self.trial_info['response_ts'] = np.nan
-            self.trial_info['response_side'] = np.nan
-            score = NAFCTrialScore.correct if self.side == 0 else NAFCTrialScore.incorrect
-            response = NAFCResponse.no_response
-            self.end_trial(response, score)
-        elif event.value[:2] == ('response', 'start'):
-            side = event.value[2]
-            self.invoke_actions('response_end', timestamp)
-            self.trial_info['response_ts'] = timestamp
-            self.trial_info['response_side'] = side
-            if self.side == -1:
-                score = NAFCTrialScore.correct
-                if not self.context.get_value('training_mode'):
-                    self.invoke_actions(f'deliver_reward_{side}', timestamp)
-            elif self.trial_info['response_side'] == self.side:
-                score = NAFCTrialScore.correct
-                # If we are in training mode, the reward has already been
-                # delivered.
-                if not self.context.get_value('training_mode'):
-                    self.invoke_actions(f'deliver_reward_{side}', timestamp)
-            else:
-                score = NAFCTrialScore.incorrect
-            response = getattr(NAFCResponse, f'spout_{side}')
-            self.end_trial(response, score)
-        elif event == NAFCEvent.response_duration_elapsed:
-            self.invoke_actions('response_end', timestamp)
-            self.trial_info['response_ts'] = np.nan
-            self.trial_info['response_side'] = np.nan
-            self.end_trial(NAFCResponse.no_response, NAFCTrialScore.invalid)
+        # A response port.
+        correct = self.side == -1 or side == self.side
+        return self._outcome(correct, reward=correct)
 
-    def end_trial(self, response, score):
-        self.stop_event_timer()
-        ts = self.get_ts()
+    def _outcome(self, correct, reward):
+        S = NAFCTrialScore
+        if correct:
+            return TrialOutcome(S.correct, True, reward=reward)
+        return TrialOutcome(S.incorrect, False,
+                            timeout=self.context.get_value('to_duration'))
+
+    def _repeat_mode(self, score):
+        '''
+        `repeat_incorrect` as the WavSet's `score_response` takes it (0: never
+        repeat, 1: repeat invalid trials, 2: repeat invalid and incorrect
+        trials).
+        '''
+        mode = self.context.get_value('repeat_incorrect')
+        if mode == 3:
+            # False alarm (nogo) only, with one response port: repeat a nogo
+            # trial the animal responded on.
+            false_alarm = self.side == 0 and score == NAFCTrialScore.incorrect
+            return 2 if false_alarm else 0
+        return mode
+
+    def trial_complete(self, response, score, info):
         actual_ts = [w.actual_ts for w in self.waveforms]
-        #for ts in actual_ts[1:]:
-        #    if ts != actual_ts[0]:
-        #        log.error('Timestamps %r', actual_ts)
-        #        raise ValueError("Timestamps don't match for stim")
         # In case code is looking for `ts_stim` and not one of the other stim.
-        self.trial_info['ts_stim'] = actual_ts[0]
-        self.trial_info['ts_stim_1'] = actual_ts[0]
-        self.trial_info['ts_stim_2'] = actual_ts[1]
-
-        log.info(f'Ending trial with {response} scored as {score}')
-
-        response_time = self.trial_info['response_ts']-self.trial_info['trial_start']
-        self.trial_info.update({
-            'response': response.value,
-            'score': score.value,
-            'correct': score == NAFCTrialScore.correct,
-            'response_time': response_time,
-        })
-        self.trial_info.update(self.context.get_values())
-        self.invoke_actions('trial_end', ts, kw={'result': self.trial_info.copy()})
-
-        if score == NAFCTrialScore.incorrect:
-            # Call timeout actions. If the animal is on the spout, the
-            # timeout runs once it withdraws.
-            self.invoke_actions('to_start', ts)
-            if response.value.startswith('spout'):
-                self.start_wait_for_reward_end(ts, 'to')
-            else:
-                self.start_timeout('to_duration')
-
-        elif score == NAFCTrialScore.invalid:
-            # Early withdraw from nose-poke
-            # want to stop sound and start TO
-            o1 = self.get_output('output_1')
-            o2 = self.get_output('output_2')
-            with o1.engine.lock:
-                self.waveforms[0].cancel()
-                self.waveforms[1].cancel()
-            self.invoke_actions('to_start', ts)
-            self.start_timeout('early_np_to_duration')
-        elif (score == NAFCTrialScore.correct) and response.value.startswith('spout'):
-            # If the correct response is not a nose-poke, then this means that
-            # the animal will still be on the spout. Need to wait for animal to
-            # withdraw before continuing with the trial.
-            self.start_wait_for_reward_end(ts, 'iti')
-        else:
-            self.advance_state('iti', ts)
-
-        self.wavset.score_response(score.value,
-                                   repeat_incorrect=self.context.get_value('repeat_incorrect'),
+        info['ts_stim'] = actual_ts[0]
+        info['ts_stim_1'] = actual_ts[0]
+        info['ts_stim_2'] = actual_ts[1]
+        # psibehavior's columns for the stimulus (as its NAFCTrialManager).
+        info['stim_start'] = actual_ts[0]
+        info['stim_complete'] = all(w.complete for w in self.waveforms)
+        # The trial log's score is the number.
+        info['score'] = int(score)
+        self.wavset.score_response(int(score),
+                                   repeat_incorrect=self._repeat_mode(score),
                                    trial_idx=self.trial)
+        self.trial_number += 1
+        self.waveforms = []
+        self.started = False
 
-        # Apply pending changes that way any parameters (such as repeat_FA or
-        # go_probability) are reflected in determining the next trial type.
-        if self._apply_requested:
-            self._apply_changes(False)
 
-    def advance_state(self, state, timestamp):
-        log.info(f'Advancing to {state}')
-        self.trial_state = getattr(NAFCTrialState, f'waiting_for_{state}')
-        self.invoke_actions(f'{state}_start', timestamp)
-        elapsed_event = getattr(NAFCEvent, f'{state}_duration_elapsed')
-        self.start_event_timer(f'{state}_duration', elapsed_event)
+class BehaviorPlugin(BaseNAFCPlugin):
+    '''
+    psibehavior's N-AFC controller with psilbhb's trials, port names
+    (`spout_contact_1`, ...) and event names (`response_1_start`, ...).
+    '''
+    #: The WavSet that chooses the trials (see `WavSetManifest`).
+    wavset = Typed(WavSet)
 
-    def start_timeout(self, duration):
-        '''
-        Run the timeout for `duration` (the name of the parameter). The
-        timeout actions (`to_start`) have already been called.
-        '''
-        self.trial_state = NAFCTrialState.waiting_for_to
-        self.start_event_timer(duration, NAFCEvent.to_duration_elapsed)
+    #: A continuous background (e.g., NFC's).
+    continuous_wavset = Typed(WavSet)
 
-    def start_wait_for_reward_end(self, timestamp, next_state):
-        self.trial_state = NAFCTrialState.waiting_for_reward_end
-        self.next_trial_state = next_state
+    #: Number of the prepared (or current) trial, from 1.
+    trial = Int(0)
 
-    def handle_waiting_for_reward_end(self, event, timestamp):
-        if event.value[:2] == ('response', 'end'):
-            if self.next_trial_state == 'to':
-                # The timeout started when the trial ended.
-                self.start_timeout('to_duration')
-            else:
-                self.advance_state(self.next_trial_state, timestamp)
+    #: Response condition of the prepared (or current) trial (see
+    #: `WavSetTrialManager`).
+    side = Value(-1)
 
-    def handle_waiting_for_to(self, event, timestamp):
-        if event == NAFCEvent.to_duration_elapsed:
-            # Turn the light back on
-            self.invoke_actions('to_end', timestamp)
-            self.advance_state('iti', timestamp)
-        elif event.value[:2] == ('response', 'start'):
-            # Cancel timeout timer and wait for animal to disconnect from lick
-            # spout.
-            self.stop_event_timer()
-            self.start_wait_for_reward_end(timestamp, 'to')
+    #: The prepared (or current) trial's waveforms, one per speaker.
+    waveforms = List()
 
-    def handle_waiting_for_iti(self, event, timestamp):
-        if event.value[:2] == ('response', 'start'):
-            # Animal attempted to get reward. Reset ITI interval.
-            self.stop_event_timer()
-            self.start_wait_for_reward_end(timestamp, 'iti')
-        elif event == NAFCEvent.iti_duration_elapsed:
-            self.invoke_actions(NAFCEvent.iti_end.name, timestamp)
-            if self._pause_requested:
-                self.pause_experiment()
-                self.trial_state = NAFCTrialState.waiting_for_resume
-            else:
-                self.prepare_trial()
+    def _default_response_name(self):
+        return 'spout'
 
-    def start_random_behavior(self):
-        log.info('Starting random behavior mode')
-        self.random_behavior_mode = True
-        timed_call(500, self.random_behavior_cb, NAFCEvent.digital_np_start)
+    def _default_response_event_prefix(self):
+        return 'response'
 
-    def stop_random_behavior(self):
-        self.random_behavior_mode = False
+    def _default_trial_manager(self):
+        return WavSetTrialManager(self, N_response=self.N_response)
 
-    def random_behavior_cb(self, event):
-        if self.random_behavior_mode:
-            log.info('Handling event %r', event)
-            self.handle_event(event)
-            ms = np.random.uniform(100, 3000)
-            if event == NAFCEvent.digital_np_start:
-                next_event = NAFCEvent.digital_np_end
-            else:
-                next_event = NAFCEvent.digital_np_start
-            log.info('Starting next event for %d ms from now', ms)
-            timed_call(ms, self.random_behavior_cb, next_event)
+
+__all__ = ['BehaviorPlugin', 'NAFCTrialScore', 'NAFCTrialState',
+           'WavSetTrialManager']

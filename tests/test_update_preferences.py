@@ -99,3 +99,44 @@ def test_saved_preferences_are_up_to_date(path):
     # Files copied in from a rig need the script run on them first:
     # python -m psilbhb.util.update_preferences
     assert up.update_file(path, dry_run=True) == []
+
+
+REPEAT = '''\
+context:
+  parameters:
+    repeat_incorrect:
+      selected: {}
+    other:
+      selected: Yes
+'''
+
+
+@pytest.mark.parametrize('paradigm, old, new', [
+    ('NFC', 'Yes', 'All trials'),             # two response ports
+    ('VGN', 'Yes', 'All'),                    # one response port
+    ('NFC', 'Early only', 'Early withdraw only'),
+    ('VGN', 'Early only', 'Early withdraw only'),
+    ('NFC', "'Yes'", "'All trials'"),         # quotes kept
+    ('NFC', 'No', 'No'),                      # same name in psibehavior
+    ('NFC', 'All trials', 'All trials'),      # already updated
+])
+def test_repeat_incorrect_renamed(paradigm, old, new):
+    text, changes = up.update_text(REPEAT.format(old), paradigm)
+    assert text == REPEAT.format(new)
+    assert len(changes) == (old != new)
+    # Running it again changes nothing.
+    assert up.update_text(text, paradigm)[1] == []
+
+
+def test_repeat_incorrect_left_alone_elsewhere():
+    # Paradigms not on the N-AFC manifest, or no paradigm given.
+    text = REPEAT.format('Yes')
+    assert up.update_text(text, 'NTD-gonogo-np') == (text, [])
+    assert up.update_text(text) == (text, [])
+
+
+def test_nafc_paradigms():
+    found = up.nafc_paradigms()
+    assert found['VGN'] == 1
+    assert found['NFC'] == 2
+    assert 'STD' not in found

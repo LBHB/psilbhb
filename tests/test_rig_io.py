@@ -66,8 +66,8 @@ def channels(manifest):
 def test_has_what_every_booth_has(rig):
     names = io_names(load_io(rig))
     for name in ['speaker_1', 'speaker_2', 'speaker_1_monitor',
-                 'sync_monitor', 'sync_trigger', 'water_dispense',
-                 'water_dispense_1', 'water_dispense_2', 'room_light_toggle',
+                 'sync_monitor', 'sync_trigger',
+                 'water_dispense_1', 'water_dispense_2', 'room_light',
                  'reward_contact', 'np_contact', 'spout_contact_1',
                  'spout_contact_2', 'microphone']:
         assert name in names

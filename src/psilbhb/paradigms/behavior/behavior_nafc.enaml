@@ -1,52 +1,34 @@
+'''
+psilbhb's N-AFC (and go/nogo with one response port) paradigms: psibehavior's
+`BehaviorManifest`, with psilbhb's names (`spout`, `response_1_start`, ...),
+IR sensor inputs, outputs (two speakers, continuous backgrounds, sync
+trigger), settings and defaults.
+
+The event names, trial log columns and saved data files are those psilbhb's
+own manifest had. psibehavior's adds a few columns, and saves the speaker 1
+monitor (see psilbhb's CHANGELOG).
+'''
 import logging
 log = logging.getLogger(__name__)
 
 from enaml.application import deferred_call
-from enaml.core.api import Looper
-from enaml.widgets.api import Action, Label, ToolBar
 from enaml.workbench.api import Extension
-from enaml.workbench.core.api import Command
 
-from psi.context.api import (
-    BoolParameter, EnumParameter, ContextGroup, ContextRow, Parameter, Result
+from psi.context.api import Parameter
+from psi.controller.api import ContinuousInput, TimedTrigger
+
+from psibehavior.paradigms.behavior_nafc import (
+    BehaviorManifest as BaseBehaviorManifest
 )
-from psi.controller.api import (
-    ContinuousInput, ContinuousOutput, ControllerManifest, EpochOutput,
-    WaveformOutput,
-    ExperimentAction, ExperimentEvent, ExperimentState, TimedTrigger
-)
-from psi.experiment.api import StatusItem
-from psi.data.plots import (TimeContainer, ChannelPlot, ViewBox)
-from psi.data.sinks.api import BinaryStore
 
-from .behavior_nafc_plugin import BehaviorPlugin, NAFCEvent
-from .microphones import check_microphones, microphone_color
+from .behavior_nafc_plugin import BehaviorPlugin
+from .microphones import check_microphones
 
 
-def get_status(trial, trial_state, experiment_state, side):
-    # Experiment not running
-    if experiment_state == 'paused':
-        return 'Experiment paused'
-    elif experiment_state == 'initialized':
-        return 'Waiting to start'
-    elif experiment_state == 'stopped':
-        return 'Experiment complete'
-    state = '' if trial_state is None else trial_state.value
-    return 'Trial {} - {} (respond on {})'.format(trial, state, side)
-
-
-def process_et(event):
-    plugin = event.workbench.get_plugin('psi.controller')
-    name = event.parameters['name']
-    events = event.parameters['data'].events
-    for _, (edge, ts) in events[['event', 'ts']].iterrows():
-        plugin.et_callback(name, edge, ts)
-
-
-enamldef BehaviorManifest(ControllerManifest): manifest:
+enamldef BehaviorManifest(BaseBehaviorManifest): manifest:
     '''
-    Defines the core settings that any behavior experiment may require. Does
-    not include timeout/reward settings as those are provided by plugins.
+    psibehavior's N-AFC controller and manifest with psilbhb's trials (see
+    `WavSetManifest`), names, IR sensor inputs, outputs and settings.
     '''
     initialized ::
         deferred_call(check_microphones, workbench, manifest)
@@ -55,381 +37,62 @@ enamldef BehaviorManifest(ControllerManifest): manifest:
     #: check_microphones).
     attr microphones = []
     attr microphone_channels = []
+    microphone_names << microphones
 
-    # Number of response inputs (i.e., lick spouts or food hoppers). 1 =
-    # go/nogo. 2+ = NAFC.
-    attr N_response = 1
-
-    # Number of speaker outputs
-    attr N_output = 2
+    N_output = 2
+    response_name = 'spout'
+    response_event_prefix = 'response'
     factory = lambda: BehaviorPlugin(N_response=N_response)
 
-    Extension:
-        id = manifest.id + '.status'
-        point = 'psi.experiment.status'
+    # The speakers have no loopback inputs: the IO has a monitor of speaker 1
+    # (declared below), which is plotted, and saved with the microphones
+    # (psibehavior's `soundcard_inputs`).
+    output_loopback = False
+    loopback_names = ['speaker_1_monitor']
+    loopback_y_max = 5
 
-        StatusItem:
-            label = 'Experiment state'
-            Label:
-                text << get_status(
-                    workbench.get_plugin('psi.controller').trial,
-                    workbench.get_plugin('psi.controller').trial_state,
-                    workbench.get_plugin('psi.controller').experiment_state,
-                    workbench.get_plugin('psi.controller').side,
-                )
+    # The continuous backgrounds (e.g., NFC's) are set as the continuous
+    # outputs' sources (see `WavSetManifest`).
+    continuous_output_type = 'source'
 
-    Extension:
-        id = manifest.id + '.behavior_commands'
-        point = 'enaml.workbench.core.commands'
-        Command:
-            id = 'psi.controller.process_et'
-            handler = process_et
-        Command:
-            id = 'psi.controller.prepare_trial'
-            handler = lambda x: controller.prepare_trial()
-        Command:
-            id = 'psi.controller.start_trial'
-            handler = lambda x: controller.start_trial
+    # The IR sensors saved are psilbhb's filtered 1 kHz signals (`_analog`),
+    # not psibehavior's `_raw` ones, which the rigs' IO doesn't declare.
+    behavior_inputs = ['np_contact_analog'] + \
+        [f'spout_contact_{i+1}_analog' for i in range(N_response)]
 
-    Extension:
-        id = manifest.id + '.nafc_events'
-        point = 'psi.controller.actions'
+    # The rigs' IR sensors are 0 to 5 V.
+    ir_y_max = 5
 
-        ExperimentState:
-            name = 'trial'
-
-        ExperimentState:
-            name = 'digital_reward'
-        ExperimentState:
-            name = 'reward'
-        ExperimentState:
-            name = 'iti'
-        ExperimentState:
-            name = 'response'
-        ExperimentState:
-            name = 'to'
-        ExperimentEvent:
-            name = 'response_duration_elapsed'
-
-        ExperimentEvent:
-            name = 'iti_duration_elapsed'
-        ExperimentEvent:
-            name = 'to_duration_elapsed'
-
-        ExperimentEvent:
-            name = 'trial_ready'
-
-        Looper:
-            # Set up the actions and events for each lick spout that the animal
-            # will provide a response at.
-            iterable = range(N_response)
-
-            ExperimentAction:
-                event = f'spout_contact_{loop_item+1}_digital_acquired'
-                command = 'psi.controller.process_et'
-                kwargs = {'name': f'spout_contact_{loop_item+1}'}
-
-            ExperimentEvent:
-                name = f'deliver_reward_{loop_item+1}'
-
-        ExperimentAction:
-            event = 'np_contact_digital_acquired'
-            command = 'psi.controller.process_et'
-            kwargs = {'name': 'np_contact'}
-
-        ExperimentAction:
-            event = 'engines_configured'
-            command = 'psi.controller.prepare_trial'
-
-        ExperimentAction:
-            event = 'engines_started'
-            command = 'room_light_toggle.on'
-
-        ExperimentAction:
-            event = 'to_start'
-            command = 'room_light_toggle.toggle'
-            kwargs = {'state': C.lookup('keep_lights_on')}
-
-        ExperimentAction:
-            event = 'to_end'
-            command = 'room_light_toggle.on'
-
-        # This action is mandatory and must be executed before any other
-        # commands that require some information from context. By default, an
-        # infinite number of cycles are specified.
-        ExperimentAction:
-            event = 'experiment_initialize'
-            command = 'psi.context.initialize'
-            kwargs = {'selector': None}
+    # psilbhb's defaults, where they differ from psibehavior's. Repeat
+    # incorrect/invalid trials was 'Yes' (psibehavior's 'All trials', or
+    # 'All' with one response port).
+    context_defaults = {
+        'repeat_incorrect': 'All trials' if N_response > 1 else 'All',
+        'continuous_np': True,
+        'early_np_to_duration': 1.0,
+    }
 
     Extension:
-        id = manifest.id + '.data'
-        point = 'psi.data.sinks'
-        BinaryStore:
-            # Make sure we save all the spout contact data
-            name = 'initiated_data'
-            continuous_inputs << (
-                ['np_contact_analog'] + manifest.microphones
-                + [f'spout_contact_{i+1}_analog' for i in range(N_response)]
-            )
-
-    Extension:
-        id = 'io'
+        id = manifest.id + '.lbhb_io'
         point = 'psi.controller.io'
-
-        Looper:
-            iterable = range(N_output)
-
-            ContinuousOutput:
-                name = f'continuous_output_{loop_item+1}'
-                label = f'Continuous Output {loop_item+1}'
-                target_name = f'hw_ao::speaker_{loop_item+1}'
-                configurable = False
-
-            # Important, this must come last for the ramp to overwrite the
-            # signal.
-            WaveformOutput:
-                name = f'output_{loop_item+1}'
-                label = f'Output {loop_item+1}'
-                target_name = f'hw_ao::speaker_{loop_item+1}'
-                configurable = False
-
-        #ContinuousInput:
-        #    name = 'microphone'
-        #    source_name = 'microphone_calibration'
-
-        #ContinuousInput:
-        #    name = 'microphone2'
-        #    source_name = 'microphone_2'
 
         ContinuousInput:
             name = 'speaker_1_monitor'
             source_name = 'hw_ai::speaker_1_monitor'
 
-        #ContinuousInput:
-        #    name = 'speaker_2_monitor'
-        #    source_name = 'hw_ai::speaker_2_monitor'
-
         TimedTrigger:
-            # This is a hardware-timed trigger that allows us to schedule a
-            # trigger to occur at a very precise time (as opposed to Trigger,
-            # which is software-timed and accuracy of timing is not
-            # guaranteed).
+            # A hardware-timed trigger, which can be scheduled to occur at a
+            # precise time (unlike Trigger, which is software-timed). Marks
+            # the start of each trial's stimulus.
             name = 'sync_trigger'
             target_name = 'hw_do::sync_trigger'
 
     Extension:
-        id = manifest.id + '.items'
+        id = manifest.id + '.lbhb_items'
         point = 'psi.context.items'
 
-        ContextGroup:
-            name = 'trial'
-            label = 'Trial'
-
-            EnumParameter:
-                name = 'repeat_incorrect'
-                label = 'Repeat incorrect/invalid trials?'
-                compact_label = 'repeat_incorrect'
-                default = 'Yes'
-                choices = {'No': 0, 'Early only': 1, 'Yes': 2}
-            Parameter:
-                name = 'snr'
-                label = 'SNR (dB)'
-                default = 10
-            Parameter:
-                name = 'iti_duration'
-                label = 'Intertrial interval (s)'
-                compact_label = 'ITI'
-                default = 0.1
-            Parameter:
-                name = 'to_duration'
-                label = 'Timeout duration (s)'
-                compact_label = 'TO'
-                default = 1.0
-            Parameter:
-                name = 'early_np_to_duration'
-                label = 'Early NP timeout duration (s)'
-                compact_label = 'TO (NP)'
-                default = 1.0
-            Parameter:
-                name = 'response_duration'
-                label = 'Response duration (s)'
-                compact_label = 'Resp'
-                default = 3.0
-            Parameter:
-                name = 'target_delay'
-                label = 'Target delay (s)'
-                default = 0.5
-            Parameter:
-                name = 'np_duration'
-                label = 'Nose-poke start duration (s)'
-                compact_label = 'NP'
-                default = 0.25
-            Parameter:
-                name = 'hold_duration'
-                label = 'Nose-poke hold duration (s)'
-                compact_label = 'Hold'
-                default = 0.0
-            BoolParameter:
-                name = 'training_mode'
-                label = 'Training mode'
-                scope = 'arbitrary'
-                default = True
-            BoolParameter:
-                name = 'manual_control'
-                label = 'Manual control?'
-                scope = 'arbitrary'
-                default = False
-            BoolParameter:
-                name = 'keep_lights_on'
-                label = 'Lights on during TO?'
-                scope = 'arbitrary'
-                default = False
-
-        ContextGroup:
-            name = 'results'
-            label = 'Trial results'
-
-            Result:
-                name = 'response'
-                compact_label = 'Resp.'
-                dtype = 'S32'
-            Result:
-                name = 'trial_type'
-                compact_label = 'Type'
-                dtype = 'S32'
-            Result:
-                name = 'score'
-                dtype = 'S32'
-            Result:
-                name = 'correct'
-                compact_label = 'C'
-                dtype = 'bool'
-            Result:
-                name = 'response_ts'
-                label = 'Response timestamp'
-                compact_label = 'R|'
-                dtype = 'float64'
-            Result:
-                name = 'trial_start'
-                compact_label = 'T/'
-                dtype = 'float64'
-            Result:
-                name = 'response_time'
-                compact_label = 'Resp. time'
-                dtype = 'float64'
-
-    Extension:
-        id = manifest.id + '.toolbar'
-        point = 'psi.experiment.toolbar'
-
-        ToolBar:
-            Action:
-                text = 'Request Remind'
-                triggered ::
-                    controller.request_remind()
-                enabled << controller.experiment_state  == 'running'
-            Action:
-                text = 'Start Trial'
-                triggered ::
-                    controller.request_trial()
-                enabled << controller.experiment_state == 'running' \
-                    and controller.manual_control
-            Action:
-                separator = True
-            Action:
-                text = 'Simulate poke'
-                checkable = True
-                toggled ::
-                    if checked:
-                        controller.handle_event(NAFCEvent.digital_np_start)
-                    else:
-                        controller.handle_event(NAFCEvent.digital_np_end)
-                enabled << controller.experiment_state not in ('initialized', 'stopped')
-            Looper:
-                iterable = range(N_response)
-                Action:
-                    text = f'Simulate spout {loop_item+1}'
-                    checkable = True
-                    toggled ::
-                        if checked:
-                            event = getattr(NAFCEvent, f'digital_response_{loop_item+1}_start')
-                        else:
-                            event = getattr(NAFCEvent, f'digital_response_{loop_item+1}_end')
-                        controller.handle_event(event)
-                    enabled << controller.experiment_state not in ('initialized', 'stopped')
-            Action:
-                separator = True
-            Action:
-                text = 'Pause'
-                enabled << controller.experiment_state not in ('initialized', 'stopped')
-                checkable = True
-                toggled ::
-                    if checked:
-                        log.info('Requesting pause')
-                        controller.request_pause()
-                    else:
-                        log.info('Requesting resume')
-                        controller.request_resume()
-            Action:
-                text = 'Random poke generator'
-                checkable = True
-                triggered ::
-                    if checked:
-                        controller.start_random_behavior()
-                    else:
-                        controller.stop_random_behavior()
-
-    Extension:
-        id = 'plots'
-        point = 'psi.data.plots'
-
-        TimeContainer:
-            name = 'trial_plot_container'
-            label = 'Trial timing'
-            span = 10
-
-            Looper:
-                iterable << manifest.microphones
-
-                ViewBox:
-                    name = loop_item
-                    y_min = -0.05
-                    y_max = 0.05
-
-                    ChannelPlot:
-                        source_name = loop_item
-                        pen_color = microphone_color(loop_index)
-
-            ViewBox:
-                name = 'loopback'
-                y_min = -5
-                y_max = 5
-
-                ChannelPlot:
-                    source_name = 'speaker_1_monitor'
-                    pen_color = 'red'
-
-
-                #ChannelPlot:
-                #   source_name = 'sync_trigger_monitor'
-                #   pen_color = 'green'
-
-            ViewBox:
-                name = 'IR_sensors'
-                y_min = 0
-                y_max = 5
-
-                Looper: looper:
-                    attr colors = ['blue', 'red', 'yellow', 'orange']
-                    iterable = range(N_response)
-
-                    ChannelPlot:
-                        decimate_mode = 'none'
-                        source_name = f'spout_contact_{loop_item+1}'
-                        pen_color = looper.colors[loop_item]
-
-                ChannelPlot:
-                    decimate_mode = 'none'
-                    source_name = 'np_contact_analog'
-                    pen_color = 'green'
+        Parameter:
+            name = 'snr'
+            label = 'SNR (dB)'
+            default = 10
+            group_name = 'trial'

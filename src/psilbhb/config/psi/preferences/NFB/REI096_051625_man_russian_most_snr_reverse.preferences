@@ -144,7 +144,7 @@ context:
         rove: false
       repeat_incorrect:
         rove: false
-        selected: Early only
+        selected: Early withdraw only
       response_duration:
         expression: duration+3.0
         rove: false
