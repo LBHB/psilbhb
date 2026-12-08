@@ -95,6 +95,16 @@ Code-only changes that do none of these are not listed.
 
 ### Data
 
+- **badger's spout 1 IR sensor is strobed.** To check that a strobed
+  sensor adds no artifact to the ephys recordings, spout 1's emitter (also
+  the go/nogo reward spout's, on ai0) is driven with a 500 Hz square wave
+  on Dev1/port0/line4 (cftscal's `StrobedIR` waveform), and the beam is detected from the receiver's power at
+  500 Hz (cftscal's `StrobedIRInput`). The events and file names are
+  unchanged, but on badger `spout_contact_1_analog` (and `reward_contact_analog`)
+  now hold that power, scaled so the unbroken beam is about 1, instead of
+  the receiver's filtered voltage. The other sensors and booths are as
+  before.
+
 - **Sound folders are relative to `PSILBHB_SOUNDS_ROOT`.** The sound
   folder settings (FgBgSet's `fg_path`, `bg_path` and `prb_bg_path`;
   VowelSet's and BigNat's `sound_path`; the NTD background's

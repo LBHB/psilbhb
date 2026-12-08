@@ -1,22 +1,65 @@
 '''
 badger: one NI-DAQ (Dev1), with the calibration microphone on ai6.
 
+Spout 1's IR emitter (also the go/nogo reward spout's) is strobed at
+`IR_STROBE` Hz by a hardware-timed digital output (port0/line4), to check
+that a strobed sensor adds no artifact to the ephys recordings. The other IR
+sensors are steady.
+
 What every booth has is in psilbhb.io.rig.
 '''
-from enaml.workbench.api import Extension
+from functools import partial
 
-from psi.controller.api import ContinuousInput
+from enaml.workbench.api import Extension
+from enaml.workbench.core.api import Command
+
+from cftscal.paradigms.ir_sensor import configure_wavegen
+from psi.controller.api import (ContinuousCallbackOutput, ContinuousInput,
+                                ExperimentAction)
+from psi.controller.engines.nidaq import NIDAQHardwareDOChannel
 
 from psilbhb.io.rig import RigAIChannel, RigEngine, RigManifest
+
+
+#: The frequency (Hz) spout 1's IR emitter is strobed at.
+IR_STROBE = 500
 
 
 enamldef IOManifest(RigManifest): manifest:
 
     Extension:
+        id = 'badger_commands'
+        point = 'enaml.workbench.core.commands'
+
+        Command:
+            id = 'badger.strobe_ir_emitter'
+            # A square wave, since the emitter is on a digital line.
+            handler = partial(configure_wavegen, ['ir_emitter'], IR_STROBE)
+
+    Extension:
+        id = 'badger_actions'
+        point = 'psi.controller.actions'
+
+        ExperimentAction:
+            event = 'experiment_prepare'
+            command = 'badger.strobe_ir_emitter'
+
+    Extension:
         id = 'backend'
         point = 'psi.controller.io'
 
-        RigEngine:
+        RigEngine: rig:
+            # Spout 1 and the go/nogo reward spout are the same sensor (ai0).
+            ir_strobe = {'spout_contact_1': IR_STROBE,
+                         'reward_contact': IR_STROBE}
+
+            NIDAQHardwareDOChannel:
+                label = 'Spout 1 IR emitter (strobed)'
+                name = 'ir_emitter'
+                channel = '/Dev1/port0/line4'
+                sample_clock = rig.sync_trigger_clock
+                fs = rig.fs
+
             RigAIChannel:
                 label = 'Calibration Microphone'
                 name = 'microphone_calibration'
@@ -31,6 +74,10 @@ enamldef IOManifest(RigManifest): manifest:
 
                 ContinuousInput:
                     name = 'microphone'
+
+        ContinuousCallbackOutput:
+            name = 'ir_emitter_wavegen'
+            target_name = 'hw_do::ir_emitter'
 
         # badger has no input of its own for the sync trigger, so the sync
         # monitor stands in for it (see weasel).

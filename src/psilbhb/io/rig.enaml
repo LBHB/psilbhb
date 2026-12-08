@@ -7,6 +7,7 @@ threshold, wiring) and declaring only the channels it alone has (its
 microphones and sync-trigger monitor). The channel names are the ones the
 paradigms look for, so they are the same on every booth.
 '''
+from enaml.core.api import Conditional
 from enaml.workbench.api import Extension
 from enaml.workbench.core.api import Command
 
@@ -19,6 +20,8 @@ from psi.controller.engines.nidaq import (NIDAQEngine,
                                           connect_trigger)
 from psi.core.enaml.api import ExperimentManifest
 from psiaudio.calibration import FlatCalibration
+
+from cftscal.paradigms.ir_sensor import StrobedIRInput
 
 
 #: Sampling rate. The requested rate must be an integer divisor of the
@@ -67,14 +70,30 @@ enamldef RigAIChannel(NIDAQHardwareAIChannel):
 
 enamldef IRChannel(RigAIChannel): irc:
     '''
-    An infrared beam (nose-poke or spout), detected by thresholding.
+    An infrared beam (nose-poke or spout). A steady emitter's beam is
+    detected by thresholding the receiver's voltage. A strobed emitter's
+    (`strobe_frequency` above 0) is detected by the power at the strobe
+    frequency (cftscal's `StrobedIRInput`), so the receiver ignores light
+    that isn't strobed. Either way, the beam gives `<name>_analog` and
+    `<name>_digital`.
     '''
-    #: The voltage above which the beam counts as broken.
+    #: The voltage above which a steady emitter's beam counts as broken.
     attr threshold = 2.5
 
-    ADC:
-        name << irc.name
-        threshold << irc.threshold
+    #: The frequency (Hz) the emitter is strobed at, or 0 for a steady one.
+    attr strobe_frequency = 0
+
+    Conditional:
+        condition << not irc.strobe_frequency
+        ADC:
+            name << irc.name
+            threshold << irc.threshold
+
+    Conditional:
+        condition << bool(irc.strobe_frequency)
+        StrobedIRInput:
+            base_name << irc.name
+            frequency << irc.strobe_frequency
 
 
 enamldef RigAOChannel(NIDAQHardwareAOChannel):
@@ -109,6 +128,9 @@ enamldef RigEngine(NIDAQEngine): rig:
     attr sync_trigger_clock = '/Dev1/ao/SampleClock'
     #: See `IRChannel.threshold`.
     attr ir_threshold = 2.5
+    #: The strobe frequency of each IR input whose emitter is strobed (see
+    #: `IRChannel.strobe_frequency`). The others' emitters are steady.
+    attr ir_strobe = {}
 
     # Wiring, which some booth setups change.
     attr reward_contact = 'Dev1/ai0'
@@ -179,6 +201,7 @@ enamldef RigEngine(NIDAQEngine): rig:
         fs = rig.fs
         reference_clock = rig.reference_clock
         threshold = rig.ir_threshold
+        strobe_frequency = rig.ir_strobe.get('reward_contact', 0)
 
     IRChannel:
         # go/nogo and NAFC
@@ -188,6 +211,7 @@ enamldef RigEngine(NIDAQEngine): rig:
         fs = rig.fs
         reference_clock = rig.reference_clock
         threshold = rig.ir_threshold
+        strobe_frequency = rig.ir_strobe.get('np_contact', 0)
 
     IRChannel:
         # NAFC
@@ -197,6 +221,7 @@ enamldef RigEngine(NIDAQEngine): rig:
         fs = rig.fs
         reference_clock = rig.reference_clock
         threshold = rig.ir_threshold
+        strobe_frequency = rig.ir_strobe.get('spout_contact_1', 0)
 
     IRChannel:
         # NAFC
@@ -206,6 +231,7 @@ enamldef RigEngine(NIDAQEngine): rig:
         fs = rig.fs
         reference_clock = rig.reference_clock
         threshold = rig.ir_threshold
+        strobe_frequency = rig.ir_strobe.get('spout_contact_2', 0)
 
 
 ################################################################################

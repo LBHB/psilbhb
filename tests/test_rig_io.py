@@ -24,13 +24,17 @@ RIGS = ['badger', 'weasel', 'weasel_NTD', 'weasel_NTD_reversed',
 
 def load_io(name):
     '''
-    Build the IO manifest config/psi/io/<name>.enaml.
+    Build the IO manifest config/psi/io/<name>.enaml, and initialize it as
+    psi's workbench does when it registers it (which expands, e.g., the IR
+    sensors' `Conditional` blocks).
     '''
     try:
         import PyDAQmx  # noqa: F401
     except Exception:
         sys.modules['PyDAQmx'] = mock.MagicMock()
-    return load_io_manifest(str(IO_DIR / f'{name}.enaml'))()
+    manifest = load_io_manifest(str(IO_DIR / f'{name}.enaml'))()
+    manifest.initialize()
+    return manifest
 
 
 def io_objects(manifest):
@@ -107,7 +111,7 @@ def test_booth_settings(rig, settings):
     assert found['np_contact'].reference_clock == settings['reference_clock']
     assert found['sync_trigger'].sample_clock == settings['sync_clock']
     thresholds = {o.threshold for o in io_objects(manifest)
-                  if type(o).__name__ == 'Threshold'}
+                  if type(o).__name__ == 'ADC'}
     assert thresholds == {settings['threshold']}
 
 
@@ -143,3 +147,42 @@ def test_sampling_rate(rig, fs):
     found = channels(load_io(rig))
     rates = {c.fs for c in found.values() if isinstance(c, HardwareMixin)}
     assert rates == {fs}
+
+
+def objects_of(manifest, type_name):
+    return [o for o in io_objects(manifest) if type(o).__name__ == type_name]
+
+
+def test_badger_strobes_spout_1_ir():
+    # Spout 1's IR sensor (also the go/nogo reward spout's, on ai0) has a
+    # strobed emitter, on port0/line4. The other IR sensors are steady.
+    manifest = load_io('badger')
+    strobed = objects_of(manifest, 'StrobedIRInput')
+    assert {o.base_name for o in strobed} == {'spout_contact_1',
+                                              'reward_contact'}
+    assert {o.frequency for o in strobed} == {500}
+    assert {o.name for o in objects_of(manifest, 'ADC')} ==         {'np_contact', 'spout_contact_2'}
+
+    found = channels(manifest)
+    assert found['ir_emitter'].channel == '/Dev1/port0/line4'
+    assert found['ir_emitter'].sample_clock ==         found['sync_trigger'].sample_clock
+    # cftscal's configure_wavegen plays the strobe on ir_emitter_wavegen.
+    emitter, = [o for o in io_objects(manifest)
+                if getattr(o, 'name', '') == 'ir_emitter_wavegen']
+    assert emitter.target_name == 'hw_do::ir_emitter'
+    actions = [a for e in manifest.extensions
+               if e.point == 'psi.controller.actions' for a in e.children]
+    assert any(a.event == 'experiment_prepare' and
+               a.command == 'badger.strobe_ir_emitter' for a in actions)
+
+    # The paradigms find the same inputs as on a steady sensor.
+    names = io_names(manifest)
+    for name in ['spout_contact_1', 'reward_contact']:
+        assert {f'{name}_analog', f'{name}_digital'} <= names
+
+
+@pytest.mark.parametrize('rig', [r for r in RIGS if r != 'badger'])
+def test_other_booths_ir_is_steady(rig):
+    manifest = load_io(rig)
+    assert not objects_of(manifest, 'StrobedIRInput')
+    assert 'ir_emitter_wavegen' not in io_names(manifest)
