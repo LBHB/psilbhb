@@ -56,6 +56,13 @@ Code-only changes that do none of these are not listed.
 
 ### Fixes
 
+- **VGN, NFB and NFC start without saved settings.** The default sound
+  folders of VowelSet (`vowels/v5`) and FgBgSet (`vocalizations/v4`,
+  `backgrounds/v3`) were not valid settings (psi reads a setting as an
+  expression, so `vowels/v5` meant `vowels` divided by `v5`), and a
+  paradigm started without saved settings failed. Saved settings were not
+  affected.
+
 - **BNT, NFC and NFC-passive load their saved settings.** Settings saved
   before BigNat's binaural crossover choice `None` was renamed `none`
   (March 2025) failed to load, since psi refuses a saved choice that no

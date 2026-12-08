@@ -549,7 +549,13 @@ class WavSet:
                 values[d['name']] = eval(d['expression'])
                 setattr(self, d['name'], eval(d['expression']))
             else:
-                values[d['name']] = d['default']
+                value = d['default']
+                if d.get('type', 'Parameter') == 'Parameter' and \
+                        isinstance(value, str):
+                    # psi evaluates a Parameter's default as an expression
+                    # (e.g., "'BigNat/v2'" is the folder BigNat/v2).
+                    value = eval(value)
+                values[d['name']] = value
         return values
 
     def stim_row(self, trial_idx=None, wav_set_idx=None):
@@ -758,8 +764,8 @@ class FgBgSet(WavSet):
     prefix = ''
 
     default_parameters = [
-        {'name': 'fg_path', 'label': 'FG path', 'default': 'vocalizations/v4', 'dtype': 'str'},
-        {'name': 'bg_path', 'label': 'BG path', 'default': 'backgrounds/v3', 'dtype': 'str'},
+        {'name': 'fg_path', 'label': 'FG path', 'default': "'vocalizations/v4'", 'dtype': 'str'},
+        {'name': 'bg_path', 'label': 'BG path', 'default': "'backgrounds/v3'", 'dtype': 'str'},
         # {'name': 'prb_fg_path', 'label': 'Probe FG path', 'default': '', 'dtype': 'str'},
         # The default is an expression for the empty string (no probes). A
         # blank expression cannot be evaluated, so psi refuses to apply it.
@@ -2022,7 +2028,7 @@ class AMDetect(WavSet):
 class VowelSet(WavSet):
 
     default_parameters = [
-        {'name': 'sound_path', 'label': 'folder', 'default': 'vowels/v5',
+        {'name': 'sound_path', 'label': 'folder', 'default': "'vowels/v5'",
          'dtype': 'str', 'scope': 'experiment'},
         {'name': 'target_set', 'label': 'Target names (list)',
          'expression': '["EH_106"]', 'dtype': 'object', 'scope': 'experiment'},
